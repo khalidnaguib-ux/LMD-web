@@ -3,7 +3,7 @@
 <html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8">
-<title>LMD web v71</title>
+<title>LMD web v72</title>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
@@ -139,7 +139,7 @@ td.t.VDS{font-size:11px}
 </head>
 <body>
 <header>
-<div class="top"><button id="pv">‹</button><div><b id="ttl"></b><div style="font-size:11px;color:var(--mu);margin-top:2px">LMD web v71</div></div><button id="nx">›</button></div>
+<div class="top"><button id="pv">‹</button><div><b id="ttl"></b><div style="font-size:11px;color:var(--mu);margin-top:2px">LMD web v72</div></div><button id="nx">›</button></div>
 <div class="pal" id="pal"></div>
 <div class="hint"><span id="st">…</span></div><div id="bkn" class="hint" style="display:none;color:#d2691e"></div>
 </header>
@@ -148,7 +148,7 @@ td.t.VDS{font-size:11px}
 <div class="bar" id="tbar"><button id="un" disabled style="opacity:.4">↶ Undo</button><button id="bk">⬇ Backup</button><button id="pd">Month PDF</button><button id="p2">Overtime PDF</button><button id="mm">📊 LMD Monthly</button><button id="fx">🗂 Create form</button><button id="nm">Names</button><button id="cb">Contacts</button><button id="rc">📒 Roll-call</button><button id="rp">📥 Shift report</button><button id="fu">📊 Follow-up</button><button id="al">🗓 Landmark archive</button><button id="ar">🔒 Archive</button><button id="xl">📗 Excel</button><button id="tr">📋 Track forms</button><button id="py">💰 Payroll</button><button id="hs">📲 Home Screen</button><button id="tbs">✎ Arrange icons</button><button id="tbr">↺ Original order</button><div id="tbh" style="display:none">Tap one icon, then tap another to swap them. Tap “Done” when finished.</div></div>
 <div id="er"></div><div id="sh"></div>
 <nav id="tab"><button data-t="today" class="on"><b>🏠</b>Today</button><button data-t="roster"><b>📅</b>Roster</button><button data-q="py"><b>💰</b>Pay</button><button data-q="fx"><b>🗂</b>Forms</button></nav>
-<div id="lg"><div><b>LMD web v71</b><p>Sign in with Google to open your shift sheets.<br>تسجيل الدخول للوصول إلى البيانات</p><button id="lgb" disabled>Loading…</button><div id="lgm"></div></div></div>
+<div id="lg"><div><b>LMD web v72</b><p>Sign in with Google to open your shift sheets.<br>تسجيل الدخول للوصول إلى البيانات</p><button id="lgb" disabled>Loading…</button><div id="lgm"></div></div></div>
 <script>
 var $=function(i){return document.getElementById(i)};
 var K=[["D","نهاري"],["N","ليلي"],["DS","تطبيق"],["V","إجازة"],["Z","مرضي"],["C","عارضة"],["A","غياب"],["S","طبي"],["SM","راحه تبديل ورديه"],["VDS","راحه بدل تطبيق"]];
@@ -709,7 +709,7 @@ function gModels(key){if(GMOK)return GMOK;GMOK=fetch("https://generativelanguage
 function gCall(key,body,i){return gModels(key).then(function(){return gCall0(key,body,i)})}
 function gCall0(key,body,i){var n=i%GMODELS.length,tr=Math.floor(i/GMODELS.length);
   return fetch("https://generativelanguage.googleapis.com/v1beta/models/"+GMODELS[n]+":generateContent",{method:"POST",headers:{"Content-Type":"application/json","x-goog-api-key":key},body:JSON.stringify(body)}).then(function(r){return r.json().then(function(j){if(!r.ok){var e=new Error((j.error&&j.error.message)||"api");e.st=r.status;throw e}return j})}).catch(function(e){
-    if(e&&e.st&&[429,500,502,503,504,404].indexOf(e.st)>=0&&i<GMODELS.length*2-1){if(i%GMODELS.length==GMODELS.length-1)idMsg("Google is busy - trying again…","#8a8a82",8000);return new Promise(function(ok){setTimeout(ok,i%GMODELS.length==GMODELS.length-1?4000:600)}).then(function(){return gCall(key,body,i+1)})}
+    if(e&&e.st&&[429,500,502,503,504,404].indexOf(e.st)>=0&&i<GMODELS.length*3-1){if(i%GMODELS.length==GMODELS.length-1)idMsg("Google is busy - trying again…","#8a8a82",8000);return new Promise(function(ok){setTimeout(ok,i%GMODELS.length==GMODELS.length-1?4000:600)}).then(function(){return gCall(key,body,i+1)})}
     throw e})}
 function idMsg(m,c,t){var d=$("idm");if(d){d.textContent=m;d.style.color=c&&c!="#8a8a82"?c:"var(--mu)"}err(m,c,t||9000);var e=$("er");if(e)e.style.zIndex=99999}
 function idRead(id,manual){
@@ -727,7 +727,7 @@ function idRead(id,manual){
         var inf=idInfo(fi.value);
         if(fx&&!fx.value&&(R.name||inf)){fx.value=[R.name?"Name on ID: "+R.name:"",inf?"Born "+fd(inf.dob)+" · "+(inf.male?"Male":"Female")+(inf.gov?" · "+inf.gov:""):""].filter(Boolean).join(" · ");got.push("details")}
         idMsg(got.length?"Read: "+got.join(", ")+(!ad&&fa2&&!fa2.value?" · address not readable, type it":"")+" - check, then Save":"Could not read the card - try a clearer photo","#2f9e5b",6000)})})
-  }).catch(function(e){if(e&&(e.st==400||e.st==403)&&/key|API/i.test(e.message||"")){GKEY=null;try{localStorage.removeItem("lmd_gkey")}catch(x){}idMsg("Google refused the key: "+String(e.message||"").slice(0,140)+" - tap Read ID to enter a new one","#d64545",15000)}else if(e&&e.st==429)idMsg("Google free limit reached - try again in a minute");else if(e&&e.st)idMsg("Google said "+e.st+": "+String(e.message||"").slice(0,110),"#d64545",9000);else idMsg("No connection to Google ("+String(e&&e.message||e).slice(0,60)+")","#d64545",7000)}).then(function(){OCRB=false;var b2=$("dcrd");if(b2){b2.disabled=false;b2.textContent="🔎 Read ID"}})
+  }).catch(function(e){if(e&&(e.st==400||e.st==403)&&/key|API/i.test(e.message||"")){GKEY=null;try{localStorage.removeItem("lmd_gkey")}catch(x){}idMsg("Google refused the key: "+String(e.message||"").slice(0,140)+" - tap Read ID to enter a new one","#d64545",15000)}else if(e&&e.st==429)idMsg("Google free limit reached - try again in a minute");else if(e&&[500,502,503,504].indexOf(e.st)>=0)idMsg("Google is busy right now - tap Read ID again in a minute","#d64545",9000);else if(e&&e.st)idMsg("Google said "+e.st+": "+String(e.message||"").slice(0,110),"#d64545",9000);else idMsg("No connection to Google ("+String(e&&e.message||e).slice(0,60)+")","#d64545",7000)}).then(function(){OCRB=false;var b2=$("dcrd");if(b2){b2.disabled=false;b2.textContent="🔎 Read ID"}})
 }
 
 function docsView(id,j){docsGet(id).then(function(a){if(!a[j])return;var o=document.createElement("div");o.style.cssText="position:fixed;inset:0;background:rgba(0,0,0,.88);z-index:99999;display:flex;align-items:center;justify-content:center;padding:12px";o.innerHTML='<img src="'+a[j]+'" alt="" style="max-width:100%;max-height:100%;border-radius:8px;background:#fff">';o.onclick=function(){o.remove()};document.body.appendChild(o)})}
