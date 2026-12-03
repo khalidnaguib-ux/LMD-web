@@ -3,7 +3,7 @@
 <html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8">
-<title>LMD web v69</title>
+<title>LMD web v70</title>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
@@ -139,7 +139,7 @@ td.t.VDS{font-size:11px}
 </head>
 <body>
 <header>
-<div class="top"><button id="pv">‹</button><div><b id="ttl"></b><div style="font-size:11px;color:var(--mu);margin-top:2px">LMD web v69</div></div><button id="nx">›</button></div>
+<div class="top"><button id="pv">‹</button><div><b id="ttl"></b><div style="font-size:11px;color:var(--mu);margin-top:2px">LMD web v70</div></div><button id="nx">›</button></div>
 <div class="pal" id="pal"></div>
 <div class="hint"><span id="st">…</span></div><div id="bkn" class="hint" style="display:none;color:#d2691e"></div>
 </header>
@@ -148,7 +148,7 @@ td.t.VDS{font-size:11px}
 <div class="bar" id="tbar"><button id="un" disabled style="opacity:.4">↶ Undo</button><button id="bk">⬇ Backup</button><button id="pd">Month PDF</button><button id="p2">Overtime PDF</button><button id="mm">📊 LMD Monthly</button><button id="fx">🗂 Create form</button><button id="nm">Names</button><button id="cb">Contacts</button><button id="rc">📒 Roll-call</button><button id="rp">📥 Shift report</button><button id="fu">📊 Follow-up</button><button id="al">🗓 Landmark archive</button><button id="ar">🔒 Archive</button><button id="xl">📗 Excel</button><button id="tr">📋 Track forms</button><button id="py">💰 Payroll</button><button id="hs">📲 Home Screen</button><button id="tbs">✎ Arrange icons</button><button id="tbr">↺ Original order</button><div id="tbh" style="display:none">Tap one icon, then tap another to swap them. Tap “Done” when finished.</div></div>
 <div id="er"></div><div id="sh"></div>
 <nav id="tab"><button data-t="today" class="on"><b>🏠</b>Today</button><button data-t="roster"><b>📅</b>Roster</button><button data-q="py"><b>💰</b>Pay</button><button data-q="fx"><b>🗂</b>Forms</button></nav>
-<div id="lg"><div><b>LMD web v69</b><p>Sign in with Google to open your shift sheets.<br>تسجيل الدخول للوصول إلى البيانات</p><button id="lgb" disabled>Loading…</button><div id="lgm"></div></div></div>
+<div id="lg"><div><b>LMD web v70</b><p>Sign in with Google to open your shift sheets.<br>تسجيل الدخول للوصول إلى البيانات</p><button id="lgb" disabled>Loading…</button><div id="lgm"></div></div></div>
 <script>
 var $=function(i){return document.getElementById(i)};
 var K=[["D","نهاري"],["N","ليلي"],["DS","تطبيق"],["V","إجازة"],["Z","مرضي"],["C","عارضة"],["A","غياب"],["S","طبي"],["SM","راحه تبديل ورديه"],["VDS","راحه بدل تطبيق"]];
@@ -431,6 +431,7 @@ $("sh").onclick=function(e){
   if(a=="dc_cam"){$("cdc").click();return}
   if(a=="dc_add"){$("cdg").click();return}
   if(a=="dc_rd"){idRead(SID,true);return}
+  if(a=="gk_c"){var sv={};["fn","fi","fk","fa","fdc","fd","frs","fm","fx"].forEach(function(k){sv[k]=$(k)&&$(k).value});window._gks=sv;gkAsk(SID);return}
   if(a=="gk_s"){gkSave();return}
   if(a=="gk_x"){cardE(SID);gkRest();return}
   if(a=="dc_view"){docsView(SID,+b.dataset.i);return}
@@ -520,7 +521,7 @@ function docsShrink(f){return new Promise(function(ok,no){var u=URL.createObject
 function docsDraw(id){var bx=$("cdocs");if(!bx)return;docsGet(id).then(function(a){bx=$("cdocs");if(!bx||SID!=id)return;
   var h='<div class="lb" style="font-size:12px;margin-top:12px"><b>Documents (مستندات)</b> · '+a.length+'/1 · the ID scan kept on this card</div><div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:6px">';
   a.forEach(function(u,j){h+='<div style="position:relative"><img src="'+u+'" data-a="dc_view" data-i="'+j+'" alt="" style="height:76px;border-radius:8px;border:1px solid var(--bd);display:block"><button data-a="dc_rm" data-i="'+j+'" aria-label="Remove" style="position:absolute;top:-6px;inset-inline-end:-6px;padding:0 7px;border-radius:50%;line-height:20px">✕</button></div>'});
-  h+='</div><div class="bar">'+'<button data-a="dc_add">'+(a.length?'🔄 Replace the ID scan':'🖼 Add ID scan (photo / file)')+'</button>'+(a.length?'<button data-a="dc_rd" id="dcrd">🔎 Read ID</button>':'')+'</div><input id="cdg" type="file" accept="image/*" hidden><div id="idm" class="lb" style="font-size:13px;margin:6px 0;font-weight:600"></div><div class="lb" style="font-size:12px">'+'One ID scan per card (a new scan replaces the old one). Scan it with the iPhone scanner, or pick a photo and drag the blue corners to crop. The Read ID button reads the card with Google Gemini (free key, the photo goes to Google). Check the details, then Save.'+'</div>';
+  h+='</div><div class="bar">'+'<button data-a="dc_add">'+(a.length?'🔄 Replace the ID scan':'🖼 Add ID scan (photo / file)')+'</button>'+(a.length?'<button data-a="dc_rd" id="dcrd">🔎 Read ID</button><button data-a="gk_c">🔑 Change key</button>':'')+'</div><input id="cdg" type="file" accept="image/*" hidden><div id="idm" class="lb" style="font-size:13px;margin:6px 0;font-weight:600"></div><div class="lb" style="font-size:12px">'+'One ID scan per card (a new scan replaces the old one). Scan it with the iPhone scanner, or pick a photo and drag the blue corners to crop. The Read ID button reads the card with Google Gemini (free key, the photo goes to Google). Check the details, then Save.'+'</div>';
   bx.innerHTML=h})}
 function shrinkBig(f){return new Promise(function(ok,no){var u=URL.createObjectURL(f),im=new Image();im.onload=function(){var k=Math.min(1,2600/Math.max(im.width,im.height)),cv=document.createElement("canvas");cv.width=Math.round(im.width*k);cv.height=Math.round(im.height*k);cv.getContext("2d").drawImage(im,0,0,cv.width,cv.height);URL.revokeObjectURL(u);cv.toBlob(function(b){b?ok(b):no(new Error("img"))},"image/jpeg",.92)};im.onerror=function(){no(new Error("img"))};im.src=u})}
 function docRead(files,id){if(!SM||!SMI)return Promise.resolve();var st0=err('Reading the scan…','#8a8a82',60000);
