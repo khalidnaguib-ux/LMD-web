@@ -3,7 +3,7 @@
 <html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8">
-<title>LMD web v65</title>
+<title>LMD web v66</title>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
@@ -139,7 +139,7 @@ td.t.VDS{font-size:11px}
 </head>
 <body>
 <header>
-<div class="top"><button id="pv">‹</button><div><b id="ttl"></b><div style="font-size:11px;color:var(--mu);margin-top:2px">LMD web v65</div></div><button id="nx">›</button></div>
+<div class="top"><button id="pv">‹</button><div><b id="ttl"></b><div style="font-size:11px;color:var(--mu);margin-top:2px">LMD web v66</div></div><button id="nx">›</button></div>
 <div class="pal" id="pal"></div>
 <div class="hint"><span id="st">…</span></div><div id="bkn" class="hint" style="display:none;color:#d2691e"></div>
 </header>
@@ -148,7 +148,7 @@ td.t.VDS{font-size:11px}
 <div class="bar" id="tbar"><button id="un" disabled style="opacity:.4">↶ Undo</button><button id="bk">⬇ Backup</button><button id="pd">Month PDF</button><button id="p2">Overtime PDF</button><button id="mm">📊 LMD Monthly</button><button id="fx">🗂 Create form</button><button id="nm">Names</button><button id="cb">Contacts</button><button id="rc">📒 Roll-call</button><button id="rp">📥 Shift report</button><button id="fu">📊 Follow-up</button><button id="al">🗓 Landmark archive</button><button id="ar">🔒 Archive</button><button id="xl">📗 Excel</button><button id="tr">📋 Track forms</button><button id="py">💰 Payroll</button><button id="hs">📲 Home Screen</button><button id="tbs">✎ Arrange icons</button><button id="tbr">↺ Original order</button><div id="tbh" style="display:none">Tap one icon, then tap another to swap them. Tap “Done” when finished.</div></div>
 <div id="er"></div><div id="sh"></div>
 <nav id="tab"><button data-t="today" class="on"><b>🏠</b>Today</button><button data-t="roster"><b>📅</b>Roster</button><button data-q="py"><b>💰</b>Pay</button><button data-q="fx"><b>🗂</b>Forms</button></nav>
-<div id="lg"><div><b>LMD web v65</b><p>Sign in with Google to open your shift sheets.<br>تسجيل الدخول للوصول إلى البيانات</p><button id="lgb" disabled>Loading…</button><div id="lgm"></div></div></div>
+<div id="lg"><div><b>LMD web v66</b><p>Sign in with Google to open your shift sheets.<br>تسجيل الدخول للوصول إلى البيانات</p><button id="lgb" disabled>Loading…</button><div id="lgm"></div></div></div>
 <script>
 var $=function(i){return document.getElementById(i)};
 var K=[["D","نهاري"],["N","ليلي"],["DS","تطبيق"],["V","إجازة"],["Z","مرضي"],["C","عارضة"],["A","غياب"],["S","طبي"],["SM","راحه تبديل ورديه"],["VDS","راحه بدل تطبيق"]];
@@ -730,7 +730,8 @@ function bkLoad(i){var f=i.files&&i.files[0];if(!f)return;var rd=new FileReader(
 function impAA(){
   var o;try{o=JSON.parse($("cj").value)}catch(e){err("That is not a valid backup");return}
   var ms=(o&&o.months)||{},ks=Object.keys(ms),r=o&&o.roster;
-  if(!ks.length&&!r){err("The backup is empty");return}
+  var dz=(o&&o.docs)||{},dk=Object.keys(dz).filter(function(k){return k.indexOf("docs-")==0}),sA=0,sK=0;
+  if(!ks.length&&!r&&!dk.length){err("The backup is empty");return}
   if(r){RO.h=r.h||{};RO.g=r.g||{};RO.a=r.a||[];RO.e=r.e||{};RO.o=r.o||{};
     if(r.c)RO.c=Object.assign({},RO.c,r.c);
     if(r.f)RO.f=Object.assign({},RO.f,r.f);
@@ -738,7 +739,14 @@ function impAA(){
     if(r.fm&&r.fm.length){var hs={};(RO.fm||[]).forEach(function(q){hs[q.h]=1});RO.fm=(RO.fm||[]).concat(r.fm.filter(function(q){return !hs[q.h]}))}}
   var p=Promise.resolve();
   ks.forEach(function(m){var cl=ms[m]||{};p=p.then(function(){return DB.collection("data/users/"+UID).doc("p-"+m).set({c:cl})})});
-  p.then(function(){saveRO();return load()}).then(function(){render();sheet('<b>Restored '+ks.length+' month(s)</b><div class="bar"><button data-a="x">Close</button></div>')}).catch(function(){err("Restore failed - try again")});
+  /* v66: ID scans from an LMD Gemini backup (or scans part). A person who already has a scan keeps it; only people without one get the scan. */
+  var gr={};dk.forEach(function(k){var b=k.split("~")[0];(gr[b]=gr[b]||[]).push(k)});
+  Object.keys(gr).forEach(function(b){p=p.then(function(){return DB.collection("data/users/"+UID).doc(b).get().then(function(q){
+    if(q.exists){sK++;return}
+    var cs=gr[b].filter(function(k){return k!=b}),ps=cs.map(function(k){return DB.collection("data/users/"+UID).doc(k).set(dz[k])});
+    return Promise.all(ps).then(function(){return dz[b]?DB.collection("data/users/"+UID).doc(b).set(dz[b]):0}).then(function(){sA++})})})});
+  p=p.then(function(){DOCS={}});
+  p.then(function(){if(r||ks.length)saveRO();return load()}).then(function(){render();sheet('<b>'+(ks.length?'Restored '+ks.length+' month(s)':(dk.length?'ID scans restored':'Restored'))+'</b>'+(dk.length?'<div class="lb" style="font-size:13px;margin-top:6px">ID scans added: '+sA+'<br>Kept the existing scan (not replaced): '+sK+'</div>':'')+'<div class="bar"><button data-a="x">Close</button></div>')}).catch(function(e){err("Restore failed - try again")});
 }
 function ageOf(dob){var p=dob.split("-"),n=new Date(),a=n.getFullYear()-+p[0];if(n.getMonth()+1<+p[1]||(n.getMonth()+1==+p[1]&&n.getDate()<+p[2]))a--;return a}
 function callFB(m){
