@@ -3,7 +3,7 @@
 <html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8">
-<title>LMD web v70</title>
+<title>LMD web v71</title>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
@@ -139,7 +139,7 @@ td.t.VDS{font-size:11px}
 </head>
 <body>
 <header>
-<div class="top"><button id="pv">‹</button><div><b id="ttl"></b><div style="font-size:11px;color:var(--mu);margin-top:2px">LMD web v70</div></div><button id="nx">›</button></div>
+<div class="top"><button id="pv">‹</button><div><b id="ttl"></b><div style="font-size:11px;color:var(--mu);margin-top:2px">LMD web v71</div></div><button id="nx">›</button></div>
 <div class="pal" id="pal"></div>
 <div class="hint"><span id="st">…</span></div><div id="bkn" class="hint" style="display:none;color:#d2691e"></div>
 </header>
@@ -148,7 +148,7 @@ td.t.VDS{font-size:11px}
 <div class="bar" id="tbar"><button id="un" disabled style="opacity:.4">↶ Undo</button><button id="bk">⬇ Backup</button><button id="pd">Month PDF</button><button id="p2">Overtime PDF</button><button id="mm">📊 LMD Monthly</button><button id="fx">🗂 Create form</button><button id="nm">Names</button><button id="cb">Contacts</button><button id="rc">📒 Roll-call</button><button id="rp">📥 Shift report</button><button id="fu">📊 Follow-up</button><button id="al">🗓 Landmark archive</button><button id="ar">🔒 Archive</button><button id="xl">📗 Excel</button><button id="tr">📋 Track forms</button><button id="py">💰 Payroll</button><button id="hs">📲 Home Screen</button><button id="tbs">✎ Arrange icons</button><button id="tbr">↺ Original order</button><div id="tbh" style="display:none">Tap one icon, then tap another to swap them. Tap “Done” when finished.</div></div>
 <div id="er"></div><div id="sh"></div>
 <nav id="tab"><button data-t="today" class="on"><b>🏠</b>Today</button><button data-t="roster"><b>📅</b>Roster</button><button data-q="py"><b>💰</b>Pay</button><button data-q="fx"><b>🗂</b>Forms</button></nav>
-<div id="lg"><div><b>LMD web v70</b><p>Sign in with Google to open your shift sheets.<br>تسجيل الدخول للوصول إلى البيانات</p><button id="lgb" disabled>Loading…</button><div id="lgm"></div></div></div>
+<div id="lg"><div><b>LMD web v71</b><p>Sign in with Google to open your shift sheets.<br>تسجيل الدخول للوصول إلى البيانات</p><button id="lgb" disabled>Loading…</button><div id="lgm"></div></div></div>
 <script>
 var $=function(i){return document.getElementById(i)};
 var K=[["D","نهاري"],["N","ليلي"],["DS","تطبيق"],["V","إجازة"],["Z","مرضي"],["C","عارضة"],["A","غياب"],["S","طبي"],["SM","راحه تبديل ورديه"],["VDS","راحه بدل تطبيق"]];
@@ -432,6 +432,9 @@ $("sh").onclick=function(e){
   if(a=="dc_add"){$("cdg").click();return}
   if(a=="dc_rd"){idRead(SID,true);return}
   if(a=="gk_c"){var sv={};["fn","fi","fk","fa","fdc","fd","frs","fm","fx"].forEach(function(k){sv[k]=$(k)&&$(k).value});window._gks=sv;gkAsk(SID);return}
+  if(a=="pd_c"){$("cdp").click();return}
+  if(a=="pd_x"){cardE(SID);gkRest();return}
+  if(a=="pdp"){pdfUse(+b.dataset.i);return}
   if(a=="gk_s"){gkSave();return}
   if(a=="gk_x"){cardE(SID);gkRest();return}
   if(a=="dc_view"){docsView(SID,+b.dataset.i);return}
@@ -521,7 +524,7 @@ function docsShrink(f){return new Promise(function(ok,no){var u=URL.createObject
 function docsDraw(id){var bx=$("cdocs");if(!bx)return;docsGet(id).then(function(a){bx=$("cdocs");if(!bx||SID!=id)return;
   var h='<div class="lb" style="font-size:12px;margin-top:12px"><b>Documents (مستندات)</b> · '+a.length+'/1 · the ID scan kept on this card</div><div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:6px">';
   a.forEach(function(u,j){h+='<div style="position:relative"><img src="'+u+'" data-a="dc_view" data-i="'+j+'" alt="" style="height:76px;border-radius:8px;border:1px solid var(--bd);display:block"><button data-a="dc_rm" data-i="'+j+'" aria-label="Remove" style="position:absolute;top:-6px;inset-inline-end:-6px;padding:0 7px;border-radius:50%;line-height:20px">✕</button></div>'});
-  h+='</div><div class="bar">'+'<button data-a="dc_add">'+(a.length?'🔄 Replace the ID scan':'🖼 Add ID scan (photo / file)')+'</button>'+(a.length?'<button data-a="dc_rd" id="dcrd">🔎 Read ID</button><button data-a="gk_c">🔑 Change key</button>':'')+'</div><input id="cdg" type="file" accept="image/*" hidden><div id="idm" class="lb" style="font-size:13px;margin:6px 0;font-weight:600"></div><div class="lb" style="font-size:12px">'+'One ID scan per card (a new scan replaces the old one). Scan it with the iPhone scanner, or pick a photo and drag the blue corners to crop. The Read ID button reads the card with Google Gemini (free key, the photo goes to Google). Check the details, then Save.'+'</div>';
+  h+='</div><div class="bar">'+'<button data-a="dc_add">'+(a.length?'🔄 Replace the ID scan':'🖼 Add ID scan (photo / file)')+'</button>'+(a.length?'<button data-a="dc_rd" id="dcrd">🔎 Read ID</button><button data-a="gk_c">🔑 Change key</button>':'')+'<button data-a="pd_c">📄 Add ID from PDF</button></div><input id="cdg" type="file" accept="image/*" hidden><input id="cdp" type="file" accept="application/pdf,.pdf" hidden><div id="idm" class="lb" style="font-size:13px;margin:6px 0;font-weight:600"></div><div class="lb" style="font-size:12px">'+'One ID scan per card (a new scan replaces the old one). Scan it with the iPhone scanner, or pick a photo and drag the blue corners to crop. The Read ID button reads the card with Google Gemini (free key, the photo goes to Google). Check the details, then Save.'+'</div>';
   bx.innerHTML=h})}
 function shrinkBig(f){return new Promise(function(ok,no){var u=URL.createObjectURL(f),im=new Image();im.onload=function(){var k=Math.min(1,2600/Math.max(im.width,im.height)),cv=document.createElement("canvas");cv.width=Math.round(im.width*k);cv.height=Math.round(im.height*k);cv.getContext("2d").drawImage(im,0,0,cv.width,cv.height);URL.revokeObjectURL(u);cv.toBlob(function(b){b?ok(b):no(new Error("img"))},"image/jpeg",.92)};im.onerror=function(){no(new Error("img"))};im.src=u})}
 function docRead(files,id){if(!SM||!SMI)return Promise.resolve();var st0=err('Reading the scan…','#8a8a82',60000);
@@ -661,6 +664,31 @@ function idCrop(f){return new Promise(function(done){
       btn("Save ✓",function(){close(res.toDataURL("image/jpeg",.82))},true)}
     window.addEventListener("resize",lay);stage1();
   },function(){err("Only photos and image files can be added");done(null)})})}
+/* v71: pick an ID from a memo PDF (the pages are pictures; no PDF library needed) */
+var PDFP=[];
+function pdfImgs(buf){var u=new Uint8Array(buf),s=new TextDecoder("latin1").decode(u),out=[],re=/\/DCTDecode/g,m;
+  while((m=re.exec(s))){var st=s.indexOf("stream",m.index);if(st<0)break;var a=st+6;if(u[a]==13)a++;if(u[a]==10)a++;var e=s.indexOf("endstream",a);if(e<0)break;
+    if(u[a]==255&&u[a+1]==216)out.push(new Blob([u.subarray(a,e)],{type:"image/jpeg"}));re.lastIndex=e}
+  return out}
+function pdfPick(f){if(!f)return;var fr=new FileReader();
+  fr.onload=function(){var L=[];try{L=pdfImgs(fr.result)}catch(e){}if(!L.length){err("No pages with pictures found in this PDF","#d64545",6000);cardE(SID);gkRest();return}PDFP=L;pdfList()};
+  fr.onerror=function(){err("Could not read the PDF","#d64545",6000);cardE(SID);gkRest()};fr.readAsArrayBuffer(f)}
+function pdfList(){
+  sheet('<b>Tap the page of this person</b><div class="lb" style="font-size:12px;margin:4px 0">'+PDFP.length+' pages. Each row shows the name line and the ID.</div><div id="pdl"></div><div class="bar"><button data-a="pd_x">Cancel</button></div>');
+  PDFP.forEach(function(bl,i){var im=new Image(),u=URL.createObjectURL(bl);
+    im.onload=function(){var W=im.naturalWidth,H=im.naturalHeight,c=document.createElement("canvas"),w1=Math.round(W*.92),h1=Math.round(H*.045);
+      c.width=640;c.height=Math.round(640*h1/w1);c.style.cssText="width:100%";c.getContext("2d").drawImage(im,Math.round(W*.04),Math.round(H*.378),w1,h1,0,0,c.width,c.height);
+      var c2=document.createElement("canvas"),w2=Math.round(W*.5),h2=Math.round(H*.3);c2.width=150;c2.height=Math.round(150*h2/w2);
+      c2.getContext("2d").drawImage(im,Math.round(W*.25),Math.round(H*.68),w2,h2,0,0,c2.width,c2.height);
+      var r=document.createElement("div");r.className="rr";r.dataset.a="pdp";r.dataset.i=i;r.style.cssText="cursor:pointer;flex-direction:column;align-items:flex-end;gap:4px;padding:8px 0";
+      var n=document.createElement("b");n.textContent=(i+1);n.style.alignSelf="flex-start";r.appendChild(n);r.appendChild(c);r.appendChild(c2);
+      var L=$("pdl");if(L){var ch=L.children,k=0;while(k<ch.length&&+ch[k].dataset.i<i)k++;L.insertBefore(r,ch[k]||null)}URL.revokeObjectURL(u)};
+    im.src=u})}
+function pdfUse(i){var bl=PDFP[i];if(!bl)return;var im=new Image(),u=URL.createObjectURL(bl);
+  im.onload=function(){var W=im.naturalWidth,H=im.naturalHeight,x=Math.round(W*.15),y=Math.round(H*.64),w=Math.round(W*.7),h=H-y,c=document.createElement("canvas");c.width=w;c.height=h;c.getContext("2d").drawImage(im,x,y,w,h,0,0,w,h);URL.revokeObjectURL(u);
+    c.toBlob(function(b){var id=SID;cardE(id);gkRest();setTimeout(function(){docsAdd([new File([b],"id.jpg",{type:"image/jpeg"})])},150)},"image/jpeg",.92)};
+  im.src=u}
+
 function docsAdd(fl){var id=SID,a=Array.prototype.slice.call(fl||[]).slice(0,1);if(!a.length)return;var g=[];
   a.reduce(function(p,f){return p.then(function(){return idCrop(f).then(function(u){if(u)g.push(u)})})},Promise.resolve())
   .then(function(){if(!g.length)return;return docsGet(id).then(function(cur){return docsPut(id,g.slice(0,1))}).then(function(){docsDraw(id);idRead(id,false)})})}
@@ -1953,7 +1981,7 @@ function sgDone(){if(SGP){var z=SGP;SGP=null;ppSetAp(z.s,z.w,true);if(z.role=='m
 $('rc').onclick=function(){if(ready)rcOpen()};
 $('fu').onclick=function(){if(ready)fuOpen()};
 $("sh").oninput=function(e){if(e.target.id=="cq")fillL(e.target.value)};
-$("sh").onchange=function(e){if(e.target.id=="cdg"){docsAdd(e.target.files);e.target.value="";return}if(e.target.id=="fxin"){fxAtLoad(e.target.files);e.target.value="";return}if(e.target.id=="atin"){atLoad(e.target.files);e.target.value="";return}if(e.target.id=="cf"||e.target.id=="cg"){scanC(e.target.files[0]);e.target.value=""}else if(e.target.id=="sgf"){sgPhoto(e.target.files[0]);e.target.value=""}else if(e.target.id=="idin"){idLoad(e.target.files[0]);e.target.value=""}};
+$("sh").onchange=function(e){if(e.target.id=="cdp"){var sv={};["fn","fi","fk","fa","fdc","fd","frs","fm","fx"].forEach(function(k){sv[k]=$(k)&&$(k).value});window._gks=sv;pdfPick(e.target.files[0]);e.target.value="";return}if(e.target.id=="cdg"){docsAdd(e.target.files);e.target.value="";return}if(e.target.id=="fxin"){fxAtLoad(e.target.files);e.target.value="";return}if(e.target.id=="atin"){atLoad(e.target.files);e.target.value="";return}if(e.target.id=="cf"||e.target.id=="cg"){scanC(e.target.files[0]);e.target.value=""}else if(e.target.id=="sgf"){sgPhoto(e.target.files[0]);e.target.value=""}else if(e.target.id=="idin"){idLoad(e.target.files[0]);e.target.value=""}};
 $("cb").onclick=function(){if(ready)listC("")};
 $("al").onclick=function(){if(ready)alOpen()};$("ar").onclick=function(){if(ready)arOpen()};$("xl").onclick=function(){if(ready)xlsRun()};$("tr").onclick=function(){if(ready)trOpen()};;$("py").onclick=function(){if(ready)pyOpen()};
 
