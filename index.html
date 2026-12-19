@@ -11,7 +11,7 @@
 <html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8">
-<title>Gangahoria v1</title>
+<title>Gangahoria v2</title>
 <script>try{var _t=localStorage.getItem("gv1_theme");if(_t==="light"||_t==="dark")document.documentElement.setAttribute("data-theme",_t)}catch(e){}try{var _g=localStorage.getItem("gv1_glass");if(_g!=="0")document.documentElement.classList.add("glass");if(_g==="2")document.documentElement.classList.add("drift")}catch(e){}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
@@ -36,7 +36,7 @@ button{padding:8px 12px;border-radius:10px;border:1px solid var(--bd);background
 .pal button span{display:block;font-size:9px;font-weight:400}
 .pal button.D:not(.s){color:#9a6a00}
 .pal button.s{background:var(--cc);color:var(--ct);box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--tx)}
-.D{--cc:#fbbf24;--ct:#3a2600}.N{--cc:#16a34a;--ct:#fff}.DS{--cc:#7c3aed;--ct:#fff}.V{--cc:#2563eb;--ct:#fff}.Z{--cc:#38bdf8;--ct:#04283a}.C{--cc:#f9a8d4;--ct:#4a0d2b}.A{--cc:#dc2626;--ct:#fff}.X{--cc:#8a8a82;--ct:#fff}.R{--cc:#000;--ct:#fff}.EX{--cc:#7f1d1d;--ct:#fecaca}.S{--cc:#0f766e;--ct:#fff}.SM{--cc:#1e3a8a;--ct:#fff}.VDS{--cc:#4338ca;--ct:#fff}.CG{--cc:#ea580c;--ct:#fff}
+.D{--cc:#fbbf24;--ct:#3a2600}.N{--cc:#16a34a;--ct:#fff}.E{--cc:#0ea5e9;--ct:#fff}.DS{--cc:#7c3aed;--ct:#fff}.V{--cc:#2563eb;--ct:#fff}.Z{--cc:#38bdf8;--ct:#04283a}.C{--cc:#f9a8d4;--ct:#4a0d2b}.A{--cc:#dc2626;--ct:#fff}.X{--cc:#8a8a82;--ct:#fff}.R{--cc:#000;--ct:#fff}.EX{--cc:#7f1d1d;--ct:#fecaca}.S{--cc:#0f766e;--ct:#fff}.SM{--cc:#1e3a8a;--ct:#fff}.VDS{--cc:#4338ca;--ct:#fff}.CG{--cc:#ea580c;--ct:#fff}
 td.R{box-shadow:inset 0 0 0 1px #777}td.EX{background-image:repeating-linear-gradient(135deg,rgba(0,0,0,.22) 0 4px,transparent 4px 9px)}
 td.jb{background:#e4e6ea!important;cursor:not-allowed;box-shadow:none}
 td.c.R{--cc:#b8c4d6;--ct:#334a6b;box-shadow:none}
@@ -383,14 +383,14 @@ td.out{cursor:pointer}td.out1{background:url("data:image/svg+xml,%3Csvg xmlns='h
 </head>
 <body>
 <header>
-<div class="top"><button id="pv">‹</button><div><b id="ttl"></b><div class="vb">Gangahoria v1</div></div><button id="nx">›</button></div>
+<div class="top"><button id="pv">‹</button><div><b id="ttl"></b><div class="vb">Gangahoria v2</div></div><button id="nx">›</button></div>
 <div class="pal" id="pal"></div>
 <div class="hint" id="hst"><span id="st">…</span></div><button id="thm" type="button" aria-label="Dark / light"></button><button id="gls" type="button" aria-label="Glass on / off">◇</button><div id="bkn" class="hint" style="display:none;color:#d2691e"></div>
 </header>
 <div class="w"><table id="tb"></table></div><div id="dash"></div><div id="rv" style="display:none"></div><div id="pgr" class="pgx" style="display:none"></div><div id="pgm" class="pgx" style="display:none"></div>
 <div class="bar" id="tbar"><button id="un" disabled style="opacity:.4">↶ Undo</button><button id="bk">⬇ Backup</button><button id="pd">Month PDF</button><button id="p2">Overtime PDF</button><button id="mm">📊 LMD Monthly</button><button id="fx">🗂 Create form</button><button id="nm">Names</button><button id="cb">Contacts</button><button id="rc">📒 Roll-call</button><button id="rp">📥 Shift report</button><button id="fu">📊 Follow-up</button><button id="al">🗓 Landmark archive</button><button id="ar">🔒 Archive</button><button id="xl">📗 Excel</button><button id="tr">📋 Track forms</button><button id="py">💰 Payroll</button><button id="hs">📲 Home Screen</button><button id="tbs">✎ Arrange icons</button><button id="tbr">↺ Original order</button><div id="tbh" style="display:none">Tap one icon, then tap another to swap them. Tap “Done” when finished.</div></div>
 <div id="er"></div><div id="sh"></div><nav id="tab"><button data-t="today"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></i>Today</button><button data-t="roster"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 10h18"/><path d="M8 14h2M14 14h2M8 17h2"/></svg></i>Roster</button><button data-t="reports"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M7 21h10a2 2 0 002-2V9l-6-6H7a2 2 0 00-2 2v14a2 2 0 002 2z"/><path d="M13 3v6h6M9 14h6M9 17h4"/></svg></i>Reports</button><button data-q="rc"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="4" width="14" height="17" rx="2.5"/><path d="M9 4V3h6v1M9 11l1.5 1.5L14 9M9 17h6"/></svg></i>Roll-call</button><button data-t="more"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="19" cy="12" r="1.6"/></svg></i>More</button></nav>
-<div id="lg"><div><b>Gangahoria v1</b><div class="dsg">Designed by Khalid Naguib</div><p>Sign in with Google to open your shift sheets.<br>تسجيل الدخول للوصول إلى البيانات</p><button id="lgb" disabled>Loading…</button><div id="lgm"></div></div></div>
+<div id="lg"><div><b>Gangahoria v2</b><div class="dsg">Designed by Khalid Naguib</div><p>Sign in with Google to open your shift sheets.<br>تسجيل الدخول للوصول إلى البيانات</p><button id="lgb" disabled>Loading…</button><div id="lgm"></div></div></div>
 <script>
 var $=function(i){return document.getElementById(i)};
 var K=[["D","نهاري"],["N","ليلي"],["DS","تطبيق"],["V","إجازة"],["Z","مرضي"],["C","عارضة"],["A","غياب"],["S","طبي"],["SM","راحه تبديل ورديه"],["VDS","راحه بدل تطبيق"],["CG","منحه عميل"]];
@@ -490,7 +490,7 @@ function raisedOf(id,D){var last="",r=false;D.forEach(function(d){var k0=key(d);
 function jDay(id){var c=RO.c[id]||{},j=c.d||c.dc||"";if(j)return j;var D=days(),i=0;while(i<D.length&&get(id,key(D[i]))=="R")i++;return i>0&&i<D.length?key(D[i]):""}
 function jSet(id,d,auto){var c=Object.assign({},RO.c[id]||{});if(d){c.d=d;if(auto)c.da=1}else{delete c.d;delete c.da}RO.c=Object.assign({},RO.c);RO.c[id]=c;saveRO()}
 function jBef(id,k){var j=jDay(id);return!!j&&k<j}
-function jAtt(t){return(t.D||0)+(t.N||0)+(t.DS||0)+(t.Z||0)+(t.C||0)+(t.S||0)+(t.SM||0)}
+function jAtt(t){return(t.D||0)+(t.N||0)+(t.E||0)+(t.DS||0)+(t.Z||0)+(t.C||0)+(t.S||0)+(t.SM||0)}
 function vxOk(id){return!!(((RO.f||{}).vxc||{})[id])}
 function jVok(id,k){if(vxOk(id))return"";var j=jDay(id);if(!j||j<=key(days()[0]))return"";var ab=0,vu=0,AT={D:1,N:1,DS:1,Z:1,C:1,S:1,SM:1};days().forEach(function(d){var q=key(d);if(q<j)return;var c=get(id,q);if(q<k&&AT[c])ab++;if(q!=k&&c=="V")vu++});return vu+1>Math.floor(ab/6)?"a new joiner earns 1 leave day per 6 days worked ("+ab+" worked before this day, "+vu+" leave already used)":""}
 function tot(id){var o={},j=jDay(id);K.forEach(function(k){o[k[0]]=0});days().forEach(function(d){var k=key(d);if(j&&k<j)return;var c=get(id,k);if(c&&o[c]!=null)o[c]++});return o}
@@ -506,7 +506,7 @@ function load(){
 }
 var palPk=false,palT=null;
 function palRet(){clearTimeout(palT);var p=$("pal");if(p.scrollLeft>2)palT=setTimeout(function(){p.scrollTo({left:0,behavior:"smooth"})},5000)}
-function kd(c){var s=(typeof suC==="function"?suC().sym:null)||{};return s[c]!=null?s[c]:(c=="VDS"?"V/DS":c)}
+function kd(c){var s=(typeof suC==="function"?suC().sym:null)||{};return s[c]?s[c]:(c=="VDS"?"V/DS":c)}
 /* v173/v174: a blocked (OUT) day shows a stop sign with the cause inside: 5A = 5 A in a row, EX = excluded by memo */
 function outWhy(id,k){var x=exMap()[id],last='';if(x&&k>=x)return'EX';days().forEach(function(d){var q=key(d);if(q>=k||jBef(id,q))return;var v=get(id,q);if(v&&v!='R'&&v!='EX')last=v});return last=='A'?'5A':'OUT'}
 function stopHtml(w,fs,ls){return'<span class="stp" style="font-size:'+fs+'px">🛑<b style="font-size:'+ls+'px">'+w+'</b></span>'}
@@ -514,7 +514,7 @@ function outBdg(id,k){return stopHtml(outWhy(id,k),38,w2(outWhy(id,k)))}
 function w2(w){return w.length>2?11:13}
 function pal(){
   var sl0=$("pal").scrollLeft;
-  $("pal").innerHTML=K.filter(function(k){return k[0]!="S"&&k[0]!="SM"&&k[0]!="VDS"&&k[0]!="CG"}).concat([["X"]]).concat(K.filter(function(k){return k[0]=="S"||k[0]=="SM"||k[0]=="VDS"||k[0]=="CG"})).map(function(k){if(k[0]=="X")return '<button class="X'+(brush==""?" s":"")+'" data-b="">✕<span>مسح</span></button>';return '<button class="'+k[0]+(brush==k[0]?" s":"")+'" data-b="'+k[0]+'">'+kd(k[0])+'<span>'+k[1]+'</span></button>'}).join("");
+  $("pal").innerHTML=K.filter(function(k){return k[0]!="S"&&k[0]!="SM"&&k[0]!="VDS"&&k[0]!="CG"&&(!window.suKo||window.suKo(k))}).concat([["X"]]).concat(K.filter(function(k){return(k[0]=="S"||k[0]=="SM"||k[0]=="VDS"||k[0]=="CG")&&(!window.suKo||window.suKo(k))})).map(function(k){if(k[0]=="X")return '<button class="X'+(brush==""?" s":"")+'" data-b="">✕<span>مسح</span></button>';return '<button class="'+k[0]+(brush==k[0]?" s":"")+'" data-b="'+k[0]+'">'+kd(k[0])+'<span>'+k[1]+'</span></button>'}).join("");
   $("pal").scrollLeft=sl0;
   if(!palPk){palPk=true;setTimeout(function(){var p=$("pal");if(p.scrollWidth>p.clientWidth){p.scrollTo({left:60,behavior:"smooth"});setTimeout(function(){p.scrollTo({left:0,behavior:"smooth"})},900)}},1200)}
 }
@@ -529,7 +529,7 @@ function render(){
     g[1].forEach(function(p,pi){
       var t=tot(p[3]),vn=0,ou=outAt(p[3]),jd0=jDay(p[3]),ve=(jd0&&jd0>key(D[0]))?Math.min(5,Math.floor(jAtt(t)/6)):5,ar=aMap(p[3],D),rf=((raisedOf(p[3],D)||(RO.c[p[3]]||{}).rz)?" rf":"")+shMark(p,gi)+resMark(p,gi)+(exInfo(p[3])?" exr":"");
       h+='<tr><td class="n'+rf+'" data-id="'+p[3]+'">'+esc(p[0].split(/\s+/).slice(0,3).join(" "))+(p[1]?'<small>'+p[1]+'</small>':'')+'</td>';
-      D.forEach(function(d,di){var k=key(d),c=getA(p[3],k),pl0=!!PLS[c]&&k>TK,jb=!!jd0&&k<jd0,jf=!jb&&!!jd0&&k==jd0&&(c=="D"||c=="N"||c=="DS");if(jb)c="";var oc=!c&&!jb&&ou&&k>=ou.k;h+='<td data-r="'+gi+"_"+pi+'" data-k="'+k+'" class="'+(c?"c "+c+" ":"")+(oc?"out o"+ou.t+" "+((ou.t!='rs'?(k>ou.k&&(di==0||key(D[di-1])<=ou.k)):(k>=ou.k&&(di==0||key(D[di-1])<ou.k)))?"out1 ":""):"")+(pl0?"pl ":"")+(jb?"jb ":"")+(jf?"jf ":"")+(d.getDate()==1?"ms ":"")+(k==TK?"td":"")+'">'+(c=="R"?(di>0&&get(p[3],key(D[di-1]))=="A"&&parseInt(ar[key(D[di-1])])>=5?'<small class=vc>OUT</small>':""):c=="V"?(pl0?'V':'V<small class=vc>'+(++vn)+'/'+ve+'</small>'):c=="A"&&ar[k]?'A<small class=vc>'+ar[k]+'</small>':kd(c))+'</td>'});
+      D.forEach(function(d,di){var k=key(d),c=getA(p[3],k),pl0=!!PLS[c]&&k>TK,jb=!!jd0&&k<jd0,jf=!jb&&!!jd0&&k==jd0&&(c=="D"||c=="N"||c=="E"||c=="DS");if(jb)c="";var oc=!c&&!jb&&ou&&k>=ou.k;h+='<td data-r="'+gi+"_"+pi+'" data-k="'+k+'" class="'+(c?"c "+c+" ":"")+(oc?"out o"+ou.t+" "+((ou.t!='rs'?(k>ou.k&&(di==0||key(D[di-1])<=ou.k)):(k>=ou.k&&(di==0||key(D[di-1])<ou.k)))?"out1 ":""):"")+(pl0?"pl ":"")+(jb?"jb ":"")+(jf?"jf ":"")+(d.getDate()==1?"ms ":"")+(k==TK?"td":"")+'">'+(c=="R"?(di>0&&get(p[3],key(D[di-1]))=="A"&&parseInt(ar[key(D[di-1])])>=5?'<small class=vc>OUT</small>':""):c=="V"?(pl0?'V':'V<small class=vc>'+(++vn)+'/'+ve+'</small>'):c=="A"&&ar[k]?'A<small class=vc>'+ar[k]+'</small>':kd(c))+'</td>'});
       h+=K.map(function(k){return '<td class="t '+(t[k[0]]?"c ":"")+k[0]+'">'+(t[k[0]]||"")+'</td>'}).join("")+'<td class="nm2'+rf+'">'+esc(p[0].split(/\s+/).slice(0,3).join(" "))+'</td><td class="t x">'+extra(t,p[3])+'</td></tr>';
     });
   });
@@ -570,9 +570,9 @@ $("tb").onclick=function(e){
   var ax=(RO.a||[]).filter(function(x){return x.id==id0})[0];
   if(nv0&&ax&&ax.c&&DD.indexOf(ax.c)>=0&&DD.every(function(d){return !get(id0,d)})){for(var j2=0;j2<i0;j2++)o[id0+"_"+DD[j2]]="R";full=true}
   var cc0=RO.c[id0]||{},jmsg=null;
-  if((nv0=="D"||nv0=="N")&&ax&&!cc0.d&&!cc0.dc){jSet(id0,k,1);full=true;jmsg="📅 Joining date saved on his contact card: "+fd(k)}
-  else if(!nv0&&ax&&cc0.da&&cc0.d==k&&(get(id0,k)=="D"||get(id0,k)=="N")){
-    var nx=null;DD.forEach(function(q){if(!nx&&q>k&&(get(id0,q)=="D"||get(id0,q)=="N"||get(id0,q)=="DS"))nx=q});
+  if((nv0=="D"||nv0=="N"||nv0=="E")&&ax&&!cc0.d&&!cc0.dc){jSet(id0,k,1);full=true;jmsg="📅 Joining date saved on his contact card: "+fd(k)}
+  else if(!nv0&&ax&&cc0.da&&cc0.d==k&&(get(id0,k)=="D"||get(id0,k)=="N"||get(id0,k)=="E")){
+    var nx=null;DD.forEach(function(q){if(!nx&&q>k&&(get(id0,q)=="D"||get(id0,q)=="N"||get(id0,q)=="E"||get(id0,q)=="DS"))nx=q});
     if(nx){jSet(id0,nx,1);jmsg="📅 Joining date moved to "+fd(nx)}
     else{jSet(id0,"",0);DD.forEach(function(q){if(get(id0,q)=="R")o[id0+"_"+q]=""});jmsg="↺ Joining date and rules reset - the next D or N starts over"}
     full=true}
@@ -650,7 +650,7 @@ function openR(){
 var NC={c:null,s:null};
 function openF(id){
   var i=id?pinfo(id):null,h='<b>'+(id?'Edit name':'Add new name')+'</b><input id="fn" placeholder="Name" dir="auto" value="'+(i?esc(i[0][0]):"")+'"><input id="fr" list="sujobs" placeholder="Title (optional)" dir="auto" value="'+(i?esc(i[0][1]||""):"")+'">';
-  if(!id){NC={c:null,s:null};h+='<div class="lb" style="margin-top:10px;font-size:12px">Category</div><div class="seg" id="afc">'+[['0','Manager'],['1','Supervisor'],['2','Guard']].map(function(x){return '<button data-a="afc" data-v="'+x[0]+'">'+x[1]+'</button>'}).join('')+'</div><div class="lb" style="margin-top:8px;font-size:12px">Shift</div><div class="seg" id="afs"><button data-a="afs" data-v="D">☀️ Day</button><button data-a="afs" data-v="N">🌙 Night</button></div>'}
+  if(!id){NC={c:null,s:null};h+='<div class="lb" style="margin-top:10px;font-size:12px">Category</div><div class="seg" id="afc">'+[['0','Manager'],['1','Supervisor'],['2','Guard']].map(function(x){return '<button data-a="afc" data-v="'+x[0]+'">'+x[1]+'</button>'}).join('')+'</div><div class="lb" style="margin-top:8px;font-size:12px">Shift</div><div class="seg" id="afs">'+suShBtns()+'</div>'}
   sheet(h+'<div class="bar"><button data-a="sv">Save</button><button data-a="x">Cancel</button></div>');
 }
 $("sh").onclick=function(e){
@@ -777,7 +777,7 @@ if(a=="bk_old"){BKO=[];bkOld();return}if(a=="bko_ph"){$("bkoin").click();return}
   if(a=="afc"||a=="afs"){if(a=="afc")NC.c=+b.dataset.v;else NC.s=b.dataset.v;[].forEach.call(document.querySelectorAll('#'+a+' button'),function(x){x.classList.toggle('on',x.dataset.v==(a=='afc'?String(NC.c):NC.s))});return}
   if(a=="sv"){var n=$("fn").value.trim(),r=$("fr").value.trim();if(!n){err("Enter a name");return}
     if(!SID&&(NC.c==null||!NC.s)){err("Choose Manager, Supervisor or Guard, and the shift");return}
-    if(SID)RO.e[SID]={n:n,r:r};else RO.a.push({n:n,r:r,id:"x"+Date.now().toString(36),g:NC.c==2?(NC.s=='D'?2:3):NC.c,s:NC.s,c:key(new Date())});saveRO()}
+    if(SID)RO.e[SID]={n:n,r:r};else RO.a.push({n:n,r:r,id:"x"+Date.now().toString(36),g:NC.c==2?(NC.s=='D'?2:NC.s=='E'?4:3):NC.c,s:NC.s,c:key(new Date())});saveRO()}
   if(a=="mv"){RO.g[SID]=+b.dataset.t;saveRO()}
   if(a=="rm"){var i9=pinfo(SID);sheet('<b>Remove '+esc(i9?i9[0][0]:'')+'</b><div class="lb" style="font-size:12px;margin:6px 0">Choose how to remove him.</div><div class="bar"><button data-a="rm1">From next 26th (keeps past months)</button><button data-a="rm2">Now, from all months</button><button data-a="x">Cancel</button></div>');return}
   if(a=="rm1"){var c9=Object.assign({},RO.c[SID]||{});c9.rv=key(bizNow());RO.c=Object.assign({},RO.c);RO.c[SID]=c9;saveRO();err("Removed from "+fd(resEnd(c9.rv))+" - past months keep his name","#2f9e5b",4500)}
@@ -1305,7 +1305,7 @@ function lvInfo(){var v=FM.v,yr=String(v.date||'').slice(0,4),al=lbAl().c,n=pars
   return 'Casual leave '+yr+': used '+used+' / '+al+' · this request '+n+' day(s)'+(el.no?' · <b style="color:#d2691e">joining date missing on the card</b>':!el.ok?' · <b style="color:#d64545">not eligible until '+fd(el.from)+'</b>':'')+(used+n>al?' · <b style="color:#d64545">over the balance</b>':'')}
 function lvOver(){var v=FM.v,al=lbAl().c,el=lbElig(FM.id,v.date||'');return lbUsed(FM.id,String(v.date||'').slice(0,4))+(parseInt(v.maxd)||1)>al||(!el.no&&!el.ok)}
 function lvApply(){var v=FM.v;if(v.lt=='سنوية')return;var n=parseInt(v.maxd)||1,d0=new Date(v.date+'T12:00:00'),ds=days().map(key),o={},c=0,i;
-  for(i=0;i<n;i++){var d=new Date(d0);d.setDate(d.getDate()+i);var k=key(d);if(ds.indexOf(k)<0)continue;var cur=get(FM.id,k);if(!cur||cur=='D'||cur=='N'||cur=='DS'){o[FM.id+'_'+k]='C';c++}}
+  for(i=0;i<n;i++){var d=new Date(d0);d.setDate(d.getDate()+i);var k=key(d);if(ds.indexOf(k)<0)continue;var cur=get(FM.id,k);if(!cur||cur=='D'||cur=='N'||cur=='E'||cur=='DS'){o[FM.id+'_'+k]='C';c++}}
   if(c){write(o);err(c+' of '+n+' day(s) marked as casual leave'+(c<n?' (open the other month to mark the rest)':''),'#2f9e5b',4000)}}
 function ppPack(C){var m=function(e){return e.n};return{o:C.off.map(m),s:C.sup.map(m),i:C.ind.map(m),x:C.out.map(m),a:C.ab.map(m),r:C.R.map(function(q){return[q.p,q.s,q.c.V||0,q.c.A||0,q.c.C||0,q.c.Z||0]}),t:Date.now()}}
 function ppUnpack(p){var m=function(n){return{n:n}};return{off:p.o.map(m),sup:p.s.map(m),ind:p.i.map(m),out:p.x.map(m),ab:p.a.map(m),act:null,R:p.r.map(function(q){return{p:q[0],s:q[1],c:{V:q[2],A:q[3],C:q[4],Z:q[5]}}})}}
@@ -3185,7 +3185,7 @@ $("sh").onchange=function(e){if(e.target.id=="mmsf"){mmSgLoad(e.target.files[0])
 $("cb").onclick=function(){if(ready)listC("")};
 $("al").onclick=function(){if(ready)alOpen()};$("ar").onclick=function(){if(ready)arOpen()};$("xl").onclick=function(){if(ready)xlsRun()};$("tr").onclick=function(){if(ready)trOpen()};;$("py").onclick=function(){if(ready)pyOpen()};
 
-var CC={D:["#fbbf24","#3a2600"],N:["#16a34a","#fff"],DS:["#7c3aed","#fff"],V:["#2563eb","#fff"],Z:["#38bdf8","#04283a"],C:["#f9a8d4","#4a0d2b"],A:["#dc2626","#fff"],S:["#0f766e","#fff"],SM:["#1e3a8a","#fff"],VDS:["#4338ca","#fff"],CG:["#ea580c","#fff"],R:["#000","#fff"]};
+var CC={E:["#0ea5e9","#fff"],D:["#fbbf24","#3a2600"],N:["#16a34a","#fff"],DS:["#7c3aed","#fff"],V:["#2563eb","#fff"],Z:["#38bdf8","#04283a"],C:["#f9a8d4","#4a0d2b"],A:["#dc2626","#fff"],S:["#0f766e","#fff"],SM:["#1e3a8a","#fff"],VDS:["#4338ca","#fff"],CG:["#ea580c","#fff"],R:["#000","#fff"]};
 $("pd").onclick=function(){
   if(!ready)return;
   if(!DL){err("PDF export is not available here");return}
@@ -3682,7 +3682,7 @@ function asList(all){
     if(of.length>=2&&bs>0&&of.length*4>=bs)add('cv','n',of.length+' guards are on leave, sick or absent tomorrow (today '+bs+' on the ground). Check the cover.','tab:roster')}catch(x){}
   if(dup.length)add('dp','i','Same national ID on two cards: '+dup.slice(0,2).join(' · ')+'.','cb');
   if(bad)add('bd','n',bad+' contact card'+(bad>1?'s have':' has')+' a national ID that is not valid.','cb');
-  E.forEach(function(e){var x=exAny(e.id);if(!x)return;if(D.some(function(d){var k=key(d);return k>=x&&k<=TK&&['D','N','DS'].indexOf(get(e.id,k))>=0}))xb++});
+  E.forEach(function(e){var x=exAny(e.id);if(!x)return;if(D.some(function(d){var k=key(d);return k>=x&&k<=TK&&['D','N','E','DS'].indexOf(get(e.id,k))>=0}))xb++});
   if(xb)add('xb','i',xb+' guard'+(xb>1?'s have':' has')+' an approved exclusion memo but '+(xb>1?'are':'is')+' marked at work after its date.','tab:roster');
   /* 8 backup */
   var t=f.lastBk,bd=t?Math.floor((Date.now()-new Date(t).getTime())/864e5):999;if(bd>=7)add('bk','n',t?'Last backup was '+bd+' days ago.':'No backup saved yet.','bk');
@@ -4181,11 +4181,13 @@ window.gfOpen=gfOpen;window.fzOpen=fzOpen;window.fzCan=fzCan;window.askOpen=askO
 (function(){var h=document.getElementById("sh");if(!h)return;var d=document.createElement("div");d.id="shd";d.style.cssText="position:fixed;left:0;right:0;top:0;bottom:0;background:rgba(15,23,42,.38);z-index:24;display:none;pointer-events:none";document.body.appendChild(d);
   new MutationObserver(function(){d.style.display=h.style.display=="block"?"block":"none"}).observe(h,{attributes:true,attributeFilter:["style"]})})();
 
-/* ===== v1: site setup. The app starts empty; names, shifts, groups, job titles and the display symbols are set here (More > Site setup) and saved with the site's data (RO.f.cfg). Symbols default to the ASSC set. ===== */
-var SU_SYM={D:'D',N:'N',DS:'DS',V:'X',S:'V',Z:'Z',A:'A',C:'C',SM:'SM',VDS:'X/DS',CG:'CG'};
-var SU_DEF={co:'',cs:'Company',cl:'Client',c2:'Store',site:'الموقع',s1:['نهاري','08:00'],s2:['ليلي','20:00'],groups:['المديرين','المشرفين','وردية نهارية','وردية ليلية'],jobs:'مدير, مشرف, فرد, فرد سيدات, مراقب كاميرات',sym:SU_SYM};
+/* ===== v1/v2: site setup. The app starts empty; names, shifts (2 or 3), groups, job titles, status symbols and titles are set here (More > Site setup) and saved with the site's data (RO.f.cfg). Symbols default to the ASSC set. A cleared symbol hides that status from the palette. ===== */
+var SU_SYM={D:'D',N:'N',DS:'DS',E:'D',V:'X',S:'V',Z:'Z',A:'A',C:'C',SM:'SM',VDS:'X/DS',CG:'CG'};
+var SU_ORG={D:'D',N:'N',DS:'DS',E:'E',V:'V',S:'S',Z:'Z',A:'A',C:'C',SM:'SM',VDS:'V/DS',CG:'CG'};
+var SU_DEF={co:'',cs:'Company',cl:'Client',c2:'Store',site:'الموقع',n3:0,s1:['نهاري','08:00'],s2:['ليلي','20:00'],s3:['',''],groups:['المديرين','المشرفين','وردية نهارية','وردية ليلية','وردية مسائية'],jobs:'مدير, مشرف, فرد, فرد سيدات, مراقب كاميرات',sym:SU_SYM,tt:{}};
+var SU_N3=['الوردية الصباحية','الوردية المسائية','الوردية الليلية'],SU_KL=null,SU_OFF={},SUD=null;
 var SU_RE=/\bLMD\b|\bLMS\b|\bASSC\b|لاندمارك|الشركة الأفريقية للأمن والحراسة/g,SU_T=/\bLMD\b|\bLMS\b|\bASSC\b|لاندمارك|الشركة الأفريقية للأمن والحراسة/;
-function suC(){var c=(typeof RO!=='undefined'&&RO&&RO.f&&RO.f.cfg)||{};return Object.assign({},SU_DEF,c,{sym:Object.assign({},SU_SYM,c.sym||{})})}
+function suC(){var c=(typeof RO!=='undefined'&&RO&&RO.f&&RO.f.cfg)||{};return Object.assign({},SU_DEF,c,{sym:Object.assign({},SU_SYM,c.sym||{}),tt:Object.assign({},c.tt||{})})}
 function SN(){return suC().site||SU_DEF.site}
 function suMap(){var c=suC();return{'LMD':c.cl||'Client','LMS':c.c2||'Store','ASSC':c.cs||'Company','لاندمارك':c.site||'الموقع','الشركة الأفريقية للأمن والحراسة':c.co||c.cs||'الشركة'}}
 function suTok(s){if(typeof s!=='string'||!SU_T.test(s))return s;var m=suMap();return s.replace(SU_RE,function(t){return m[t]!=null?m[t]:t})}
@@ -4196,30 +4198,59 @@ try{var _ft=CanvasRenderingContext2D.prototype.fillText,_st=CanvasRenderingConte
   CanvasRenderingContext2D.prototype.measureText=function(t){return _mt.call(this,suTok(String(t)))}}catch(e){}
 try{new MutationObserver(function(ms){ms.forEach(function(m){if(m.type=='characterData')suWalk(m.target);else m.addedNodes.forEach(suWalk)})}).observe(document.body,{childList:true,subtree:true,characterData:true});suWalk(document.body)}catch(e){}
 function suHour(t){var h=parseInt(String(t||'').split(':')[0],10);return isNaN(h)?8:Math.max(0,Math.min(23,h))}
-function suApply(){var c=suC();window.BIZH=suHour((c.s1||[])[1]);
-  try{(c.groups||[]).forEach(function(n,i){if(G[i]&&n)G[i][0]=n});K.forEach(function(k){if(k[0]=='D'&&c.s1&&c.s1[0])k[1]=c.s1[0];if(k[0]=='N'&&c.s2&&c.s2[0])k[1]=c.s2[0]})}catch(e){}
+function suT(h){return('0'+(((h%24)+24)%24)).slice(-2)+':00'}
+function suKo(k){return!SU_OFF[k[0]]}
+function suShBtns(){var c=suC();return c.n3?'<button data-a="afs" data-v="D">☀️ '+esc(c.s1[0])+'</button><button data-a="afs" data-v="E">🌆 '+esc(c.s2[0])+'</button><button data-a="afs" data-v="N">🌙 '+esc(c.s3[0])+'</button>':'<button data-a="afs" data-v="D">☀️ '+esc(c.s1[0])+'</button><button data-a="afs" data-v="N">🌙 '+esc(c.s2[0])+'</button>'}
+function suApply(){var c=suC(),n3=!!c.n3;window.BIZH=suHour((c.s1||[])[1]);
+  try{if(!SU_KL){SU_KL={};K.forEach(function(k){SU_KL[k[0]]=k[1]})}
+    var hasE=K.some(function(k){return k[0]=='E'});
+    if(n3&&!hasE){var ni=0;K.forEach(function(k,i){if(k[0]=='N')ni=i});K.splice(ni+1,0,['E','مسائي'])}
+    if(!n3&&hasE)K=K.filter(function(k){return k[0]!='E'});
+    K.forEach(function(k){var t=c.tt[k[0]];k[1]=t||SU_KL[k[0]]||k[1]});
+    if(!c.tt.D&&c.s1&&c.s1[0])K.forEach(function(k){if(k[0]=='D')k[1]=c.s1[0]});
+    if(n3){K.forEach(function(k){if(k[0]=='E'&&!c.tt.E)k[1]=c.s2[0];if(k[0]=='N'&&!c.tt.N)k[1]=c.s3[0]})}else{K.forEach(function(k){if(k[0]=='N'&&!c.tt.N&&c.s2&&c.s2[0])k[1]=c.s2[0]})}
+    SU_OFF={};Object.keys(c.sym).forEach(function(k){if(c.sym[k]===''&&k!='D')SU_OFF[k]=1});if(!n3)SU_OFF.E=1;
+    (c.groups||[]).forEach(function(n,i){if(G[i]&&n)G[i][0]=n});
+    var g4=function(){return(RO.a||[]).some(function(x){return x.g==4})||Object.keys(RO.g||{}).some(function(i){return RO.g[i]==4})};
+    if(n3&&G.length==4)G.push([c.groups[4]||'وردية مسائية',[]]);else if(!n3&&G.length==5&&!g4())G.pop();
+    if(n3&&G[4]&&c.groups[4])G[4][0]=c.groups[4];
+    if(typeof CC!=='undefined'&&!CC.E)CC.E=["#0ea5e9","#fff"];
+    if(typeof ASM!=='undefined')ASM.E='D'}catch(e){}
   var dl=document.getElementById('sujobs');if(!dl){dl=document.createElement('datalist');dl.id='sujobs';document.body.appendChild(dl)}
   dl.innerHTML=String(c.jobs||'').split(/[,،]/).map(function(x){return x.trim()}).filter(Boolean).map(function(x){return'<option value="'+esc(x)+'">'}).join('');
-  suWalk(document.body);try{render()}catch(e){}}
-window.suApply=suApply;window.SN=SN;
-var SUK=['D','N','DS','V','S','Z','A','C','SM','VDS','CG'];
-function suOpen(first){var c=suC(),S='width:100%;padding:9px;margin:3px 0 8px;border:1px solid var(--bd);border-radius:10px;background:var(--bg);color:var(--tx);font-size:15px;box-sizing:border-box',
+  suWalk(document.body);try{pal()}catch(e){}try{render()}catch(e){}}
+window.suApply=suApply;window.suKo=suKo;window.SN=SN;window.suShBtns=suShBtns;
+var SUK=['D','N','DS','E','V','S','Z','A','C','SM','VDS','CG'];
+function suRead(){var g=function(i){return(document.getElementById(i)||{}).value},d={};['co','cs','cl','c2','site','s1n','s1t','s2n','s2t','s3n','jobs'].forEach(function(k){var v=g('su_'+k);if(v!=null)d[k]=v});d.groups=[0,1,2,3,4].map(function(i){return g('su_g'+i)});d.sym={};d.tt={};SUK.forEach(function(k){var a=g('su_y'+k),b=g('su_t'+k);if(a!=null)d.sym[k]=a;if(b!=null)d.tt[k]=b});return d}
+function suN3(){var c=suC(),d=suRead(),on=!(SUD?SUD.n3:!!c.n3);d.n3=on?1:0;
+  if(on){if(!d.s1n||d.s1n==SU_DEF.s1[0])d.s1n=SU_N3[0];if(!d.s2n||d.s2n==SU_DEF.s2[0])d.s2n=SU_N3[1];if(!d.s3n)d.s3n=SU_N3[2];d.groups[2]=d.groups[2]||'';d.groups[4]=d.groups[4]||'وردية مسائية'}
+  else{if(d.s1n==SU_N3[0])d.s1n=SU_DEF.s1[0];if(d.s2n==SU_N3[1])d.s2n=SU_DEF.s2[0]}
+  SUD=d;suOpen(0,1)}
+function suOpen(first,keep){var c=suC();if(!keep)SUD=null;var d=SUD,n3=d?!!d.n3:!!c.n3,V=function(k,dv){return d&&d[k]!=null?d[k]:dv},
+  S='width:100%;padding:9px;margin:3px 0 8px;border:1px solid var(--bd);border-radius:10px;background:var(--bg);color:var(--tx);font-size:15px;box-sizing:border-box',
   f=function(id,l,v,ph){return'<label class="lb" style="display:block;font-size:12px">'+l+'<input id="'+id+'" value="'+esc(v||'')+'" placeholder="'+esc(ph||'')+'" dir="auto" style="'+S+'"></label>'};
-  var kl={};K.forEach(function(k){kl[k[0]]=k[1]});
-  sheet('<b>⚙ Site setup</b><div class="lb" style="font-size:12px;margin:6px 0">'+(first?'Welcome. This app starts empty. Fill in the site details below (you can change everything later from More → Site setup), then add your people from More → Names. ':'')+'Names appear in the screens, reports and forms. The symbols are what the roster shows for each status: the default is the ASSC set (D worked, X rest or leave, V medical 100%, Z sick 75%, A absent).</div>'
-   +f('su_co','Your company, full name (Arabic, for forms)',c.co)+f('su_cs','Your company, short name',c.cs)+f('su_cl','Customer (client), short name',c.cl)+f('su_c2','Customer second party or store, short name (optional)',c.c2)+f('su_site','Site name (Arabic, for reports and forms)',c.site)
-   +'<div class="lb" style="font-size:12px;margin-top:4px"><b>Shifts</b> (the working day starts at the first shift start; two shifts for now)</div><div style="display:flex;gap:8px"><div style="flex:2">'+f('su_s1n','Shift 1 name',c.s1[0])+'</div><div style="flex:1">'+f('su_s1t','Starts',c.s1[1],'08:00')+'</div></div><div style="display:flex;gap:8px"><div style="flex:2">'+f('su_s2n','Shift 2 name',c.s2[0])+'</div><div style="flex:1">'+f('su_s2t','Starts',c.s2[1],'20:00')+'</div></div>'
-   +'<div class="lb" style="font-size:12px;margin-top:4px"><b>Group names</b> in the roster</div>'+[0,1,2,3].map(function(i){return f('su_g'+i,'Group '+(i+1),c.groups[i])}).join('')
-   +f('su_jobs','Job titles to pick from (separate with commas)',c.jobs)
-   +'<div class="lb" style="font-size:12px;margin-top:4px"><b>Symbols</b></div><div style="display:grid;grid-template-columns:1fr 1fr;gap:0 8px">'+SUK.map(function(k){return f('su_y'+k,k+' · '+(kl[k]||''),c.sym[k])}).join('')+'</div>'
-   +'<div class="bar"><button onclick="suSave()">Save</button><button onclick="suPreset()">ASSC symbols</button><button data-a="x">Close</button></div>')}
-function suPreset(){SUK.forEach(function(k){var e=document.getElementById('su_y'+k);if(e)e.value=SU_SYM[k]})}
-function suSave(){var g=function(i){return(document.getElementById(i)||{}).value||''},t=function(i){return g(i).trim()},sym={};
-  SUK.forEach(function(k){sym[k]=t('su_y'+k)||SU_SYM[k]});
-  var hm=function(v,d){return/^\d{1,2}:\d{2}$/.test(v)?v:d};
-  var cfg={co:t('su_co'),cs:t('su_cs')||SU_DEF.cs,cl:t('su_cl')||SU_DEF.cl,c2:t('su_c2')||SU_DEF.c2,site:t('su_site')||SU_DEF.site,s1:[t('su_s1n')||SU_DEF.s1[0],hm(t('su_s1t'),'08:00')],s2:[t('su_s2n')||SU_DEF.s2[0],hm(t('su_s2t'),'20:00')],groups:[0,1,2,3].map(function(i){return t('su_g'+i)||SU_DEF.groups[i]}),jobs:t('su_jobs')||SU_DEF.jobs,sym:sym,done:1};
-  RO.f=Object.assign({},RO.f,{cfg:cfg});saveRO();suApply();document.getElementById('sh').style.display='none';err('Saved','#2f9e5b',2000)}
-window.suOpen=suOpen;window.suSave=suSave;window.suPreset=suPreset;
+  var kl={};K.forEach(function(k){kl[k[0]]=k[1]});if(SU_KL)kl=Object.assign({},SU_KL,{});
+  var s1t=V('s1t',c.s1[1]),h1=suHour(s1t);
+  var sh=f('su_s1n','Shift 1 name',V('s1n',c.s1[0]))+'';
+  var shifts=n3?'<div style="display:flex;gap:8px"><div style="flex:2">'+f('su_s1n','Shift 1',V('s1n',c.s1[0]))+'</div><div style="flex:1">'+f('su_s1t','Starts',s1t,'08:00')+'</div></div><div style="display:flex;gap:8px"><div style="flex:2">'+f('su_s2n','Shift 2',V('s2n',c.s2[0]))+'</div><div style="flex:1"><div class="lb" style="font-size:12px">Starts</div><div style="padding:12px 4px">'+suT(h1+8)+'</div></div></div><div style="display:flex;gap:8px"><div style="flex:2">'+f('su_s3n','Shift 3',V('s3n',c.s3[0]))+'</div><div style="flex:1"><div class="lb" style="font-size:12px">Starts</div><div style="padding:12px 4px">'+suT(h1+16)+'</div></div></div>'
+    :'<div style="display:flex;gap:8px"><div style="flex:2">'+f('su_s1n','Shift 1 name',V('s1n',c.s1[0]))+'</div><div style="flex:1">'+f('su_s1t','Starts',s1t,'08:00')+'</div></div><div style="display:flex;gap:8px"><div style="flex:2">'+f('su_s2n','Shift 2 name',V('s2n',c.s2[0]))+'</div><div style="flex:1">'+f('su_s2t','Starts',V('s2t',c.s2[1]),'20:00')+'</div></div>';
+  var gn=function(i){return V('groups',c.groups)[i]!=null&&V('groups',c.groups)[i]!==''?V('groups',c.groups)[i]:c.groups[i]};
+  sheet('<b>⚙ Site setup</b><div class="lb" style="font-size:12px;margin:6px 0">'+(first?'Welcome. This app starts empty. Fill in the site details below (you can change everything later from More → Site setup), then add your people from More → Names. ':'')+'Names appear in the screens, reports and forms. Each status has a symbol and a title: clear a symbol to hide that status, type it again to bring it back. The default symbols are the ASSC set (D worked, X rest or leave, V medical 100%, Z sick 75%, A absent).</div>'
+   +f('su_co','Your company, full name (Arabic, for forms)',V('co',c.co))+f('su_cs','Your company, short name',V('cs',c.cs))+f('su_cl','Customer (client), short name',V('cl',c.cl))+f('su_c2','Customer second party or store, short name (optional)',V('c2',c.c2))+f('su_site','Site name (Arabic, for reports and forms)',V('site',c.site))
+   +'<div class="lb" style="font-size:12px;margin-top:4px"><b>Shifts</b> (the working day starts at the first shift start)</div><label class="rr" style="gap:8px"><span>Site uses 3 shifts (8 hours each)</span><input type="checkbox" '+(n3?'checked ':'')+'onclick="suN3()"></label>'+shifts
+   +'<div class="lb" style="font-size:12px;margin-top:4px"><b>Group names</b> in the roster</div>'+[0,1,2,3].concat(n3?[4]:[]).map(function(i){return f('su_g'+i,'Group '+(i+1)+(i==4?' (3rd shift)':''),gn(i))}).join('')
+   +f('su_jobs','Job titles to pick from (separate with commas)',V('jobs',c.jobs))
+   +'<div class="lb" style="font-size:12px;margin-top:4px"><b>Statuses</b> · symbol and title (clear the symbol to remove it from the roster)</div>'+SUK.filter(function(k){return k!='E'||n3}).map(function(k){var sy=d&&d.sym&&d.sym[k]!=null?d.sym[k]:c.sym[k],tt=d&&d.tt&&d.tt[k]!=null?d.tt[k]:(c.tt[k]||(k=='D'?c.s1[0]:'')||kl[k]||'');return'<div style="display:flex;gap:8px;align-items:flex-end"><div style="flex:1">'+f('su_y'+k,k,sy)+'</div><div style="flex:2">'+f('su_t'+k,'Title',tt)+'</div></div>'}).join('')
+   +'<div class="bar"><button onclick="suSave()">Save</button><button onclick="suPreset(1)">ASSC symbols</button><button onclick="suPreset(0)">Gangahoria symbols</button><button data-a="x">Close</button></div>')}
+function suPreset(a){var P=a?SU_SYM:SU_ORG;SUK.forEach(function(k){var e=document.getElementById('su_y'+k);if(e)e.value=P[k]});err(a?'ASSC symbols filled in - tap Save':'Gangahoria symbols filled in - tap Save','#2f9e5b',3000)}
+function suSave(){var d=suRead(),t=function(v){return String(v==null?'':v).trim()},c0=suC(),n3=SUD?!!SUD.n3:!!c0.n3,sym={},tt={};
+  SUK.forEach(function(k){if(d.sym[k]==null)return;sym[k]=k=='D'?(t(d.sym[k])||SU_SYM.D):t(d.sym[k]);var dn={D:t(d.s1n),E:t(d.s2n),N:n3?t(d.s3n):t(d.s2n)}[k];if(t(d.tt[k])&&t(d.tt[k])!==(SU_KL||{})[k]&&t(d.tt[k])!==dn&&t(d.tt[k])!==c0.s1[0]&&t(d.tt[k])!==c0.s2[0]&&t(d.tt[k])!==c0.s3[0])tt[k]=t(d.tt[k])});
+  var hm=function(v,df){return/^\d{1,2}:\d{2}$/.test(v)?v:df},h1=suHour(hm(t(d.s1t),c0.s1[1]));
+  var cfg={co:t(d.co),cs:t(d.cs)||SU_DEF.cs,cl:t(d.cl)||SU_DEF.cl,c2:t(d.c2)||SU_DEF.c2,site:t(d.site)||SU_DEF.site,n3:n3?1:0,s1:[t(d.s1n)||(n3?SU_N3[0]:SU_DEF.s1[0]),suT(h1)],
+    s2:[t(d.s2n)||(n3?SU_N3[1]:SU_DEF.s2[0]),n3?suT(h1+8):hm(t(d.s2t),'20:00')],s3:n3?[t(d.s3n)||SU_N3[2],suT(h1+16)]:['',''],
+    groups:[0,1,2,3,4].map(function(i){return t(d.groups[i])||SU_DEF.groups[i]}),jobs:t(d.jobs)||SU_DEF.jobs,sym:Object.assign({},SU_SYM,sym),tt:tt,done:1};
+  SUD=null;RO.f=Object.assign({},RO.f,{cfg:cfg});saveRO();suApply();document.getElementById('sh').style.display='none';err('Saved','#2f9e5b',2000)}
+window.suOpen=suOpen;window.suSave=suSave;window.suPreset=suPreset;window.suN3=suN3;
 
 var SUB=0;function suBoot(){suApply();if(!(RO&&RO.f&&RO.f.cfg&&RO.f.cfg.done)&&!SUB){SUB=1;setTimeout(function(){suOpen(1)},900)}}window.suBoot=suBoot;
 </script>

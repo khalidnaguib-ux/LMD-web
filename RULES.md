@@ -1,1 +1,2 @@
 - v1: new empty configurable Gangahoria for a new site, built from Gangahoria v233 (LMD-Gemini). Own data path data/users/<uid>/s1/main, storage prefix gv1_, Site setup screen (names, shifts, groups, jobs, ASSC symbols), no LMD seed data. Old LMD web code kept in branch backup-lmd-web-v65.
+- v2: optional third shift (evening = status E, 5th roster group, 3 x 8 hours from the first start), editable symbol and title per status (cleared symbol hides the status), ASSC / Gangahoria symbol presets. DS rule for 3 shifts left for the owner to decide.
