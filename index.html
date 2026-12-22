@@ -11,7 +11,7 @@
 <html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8">
-<title>Gangahoria v4</title>
+<title>Gangahoria v5</title>
 <script>try{var _t=localStorage.getItem("gv1_theme");if(_t==="light"||_t==="dark")document.documentElement.setAttribute("data-theme",_t)}catch(e){}try{var _g=localStorage.getItem("gv1_glass");if(_g!=="0")document.documentElement.classList.add("glass");if(_g==="2")document.documentElement.classList.add("drift")}catch(e){}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
@@ -383,14 +383,14 @@ td.out{cursor:pointer}td.out1{background:url("data:image/svg+xml,%3Csvg xmlns='h
 </head>
 <body>
 <header>
-<div class="top"><button id="pv">‹</button><div><b id="ttl"></b><div class="vb">Gangahoria v4</div></div><button id="nx">›</button></div>
+<div class="top"><button id="pv">‹</button><div><b id="ttl"></b><div class="vb">Gangahoria v5</div></div><button id="nx">›</button></div>
 <div class="pal" id="pal"></div>
 <div class="hint" id="hst"><span id="st">…</span></div><button id="thm" type="button" aria-label="Dark / light"></button><button id="gls" type="button" aria-label="Glass on / off">◇</button><div id="bkn" class="hint" style="display:none;color:#d2691e"></div>
 </header>
 <div class="w"><table id="tb"></table></div><div id="dash"></div><div id="rv" style="display:none"></div><div id="pgr" class="pgx" style="display:none"></div><div id="pgm" class="pgx" style="display:none"></div>
-<div class="bar" id="tbar"><button id="un" disabled style="opacity:.4">↶ Undo</button><button id="bk">⬇ Backup</button><button id="pd">Month PDF</button><button id="p2">Overtime PDF</button><button id="mm" style="display:none">📊 Monthly</button><button id="fx">🗂 Create form</button><button id="nm">Names</button><button id="cb">Contacts</button><button id="rc">📒 Roll-call</button><button id="rp">📥 Shift report</button><button id="fu">📊 Follow-up</button><button id="al">🗓 Client archive</button><button id="ar">🔒 Archive</button><button id="xl">📗 Excel</button><button id="tr">📋 Track forms</button><button id="py">💰 Payroll</button><button id="hs">📲 Home Screen</button><button id="tbs">✎ Arrange icons</button><button id="tbr">↺ Original order</button><div id="tbh" style="display:none">Tap one icon, then tap another to swap them. Tap “Done” when finished.</div></div>
+<div class="bar" id="tbar"><button id="un" disabled style="opacity:.4">↶ Undo</button><button id="bk">⬇ Backup</button><button id="pd">Month PDF</button><button id="p2">Overtime PDF</button><button id="mm" style="display:none">📊 Monthly</button><button id="tem">👥 Team</button><button id="fx">🗂 Create form</button><button id="nm">Names</button><button id="cb">Contacts</button><button id="rc">📒 Roll-call</button><button id="rp">📥 Shift report</button><button id="fu">📊 Follow-up</button><button id="al">🗓 Client archive</button><button id="ar">🔒 Archive</button><button id="xl">📗 Excel</button><button id="tr">📋 Track forms</button><button id="py">💰 Payroll</button><button id="hs">📲 Home Screen</button><button id="tbs">✎ Arrange icons</button><button id="tbr">↺ Original order</button><div id="tbh" style="display:none">Tap one icon, then tap another to swap them. Tap “Done” when finished.</div></div>
 <div id="er"></div><div id="sh"></div><nav id="tab"><button data-t="today"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></i>Today</button><button data-t="roster"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 10h18"/><path d="M8 14h2M14 14h2M8 17h2"/></svg></i>Roster</button><button data-t="reports"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M7 21h10a2 2 0 002-2V9l-6-6H7a2 2 0 00-2 2v14a2 2 0 002 2z"/><path d="M13 3v6h6M9 14h6M9 17h4"/></svg></i>Reports</button><button data-q="rc"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="4" width="14" height="17" rx="2.5"/><path d="M9 4V3h6v1M9 11l1.5 1.5L14 9M9 17h6"/></svg></i>Roll-call</button><button data-t="more"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="19" cy="12" r="1.6"/></svg></i>More</button></nav>
-<div id="lg"><div><b>Gangahoria v4</b><div class="dsg">Designed by Khalid Naguib</div><p>Sign in with Google to open your shift sheets.<br>تسجيل الدخول للوصول إلى البيانات</p><button id="lgb" disabled>Loading…</button><div id="lgm"></div></div></div>
+<div id="lg"><div><b>Gangahoria v5</b><div class="dsg">Designed by Khalid Naguib</div><p>Sign in with Google to open your shift sheets.<br>تسجيل الدخول للوصول إلى البيانات</p><button id="lgb" disabled>Loading…</button><div id="lgm"></div></div></div>
 <script>
 var $=function(i){return document.getElementById(i)};
 var K=[["D","نهاري"],["N","ليلي"],["DS","تطبيق"],["V","إجازة"],["Z","مرضي"],["C","عارضة"],["A","غياب"],["S","طبي"],["SM","راحه تبديل ورديه"],["VDS","راحه بدل تطبيق"],["CG","منحه عميل"]];
@@ -399,7 +399,8 @@ var OWN="";
 
 function pad(n){return n<10?"0"+n:""+n}
 function bizNow(){return new Date(Date.now()-(window.BIZH||8)*36e5)}
-var brush=null,now=bizNow(),Y=now.getFullYear(),M=now.getMonth(),cells={},ready=false,DB=null,UID=null,chain=Promise.resolve(),tk=0;
+var brush=null,now=bizNow(),Y=now.getFullYear(),M=now.getMonth(),cells={},ready=false,DB=null,UID=null,chain=Promise.resolve(),tk=0,CID=null,CROLE='',CNAME='',RULESBAD=false;
+function DCOL(){return CID?'companies/'+CID+'/main':'data/users/'+UID+'/s1/main'}
 if(now.getDate()>=26){M++;if(M>11){M=0;Y++}}
 function pid(){return Y+"-"+pad(M+1)}
 function days(){var a=[],d=new Date(Y,M-1,26),e=new Date(Y,M,25);while(d<=e){a.push(new Date(d));d.setDate(d.getDate()+1)}return a}
@@ -414,7 +415,7 @@ var PLS={V:1,D:1,N:1,DS:1,SM:1,VDS:1,CG:1,C:1,A:1};/* v158: statuses that can be
 function get(id,k){var v=cells[id+"_"+k]||"";if(v!="R"&&exOn(id,k))return k==exMap()[id]?"EX":"";if(PLS[v]&&!PLI&&k>key(bizNow()))return"";return v}
 function getA(id,k){PLI=1;try{return get(id,k)}finally{PLI=0}}
 function isPlan(id,k){return!!PLS[cells[id+"_"+k]]&&k>key(bizNow())}
-function ref(){return DB.collection("data/users/"+UID+"/s1/main").doc("p-"+pid())}
+function ref(){return DB.collection(DCOL()).doc("p-"+pid())}
 var hist=[],RO={h:{},g:{},a:[],e:{},o:{},c:{},f:{},fm:[]},LY=[],DL=null,erT=null;
 function plist(){var a=[];G.forEach(function(g,gi){g[1].forEach(function(p){a.push([p,gi])})});(RO.a||[]).forEach(function(x){a.push([[x.n,x.r,x.s||"",x.id],x.g])});return a}
 function nm(p){var e=RO.e&&RO.e[p[3]];return e?[e.n,e.r,p[2],p[3]]:p}
@@ -434,7 +435,7 @@ function saveRO(){
   Object.keys(parts).forEach(function(n){var cs=jchunks(JSON.stringify(parts[n]));man.p[n]=cs.length;cs.forEach(function(c,i){var id="r-"+n+"-"+i;keep[id]=1;writes.push([id,c])})});
   var ms=JSON.stringify(man);
   chain=chain.then(function(){
-    var col=DB.collection("data/users/"+UID+"/s1/main"),ps=[];
+    var col=DB.collection(DCOL()),ps=[];
     writes.forEach(function(w){if(RSAVED[w[0]]!==w[1])ps.push(col.doc(w[0]).set({j:w[1]}).then(function(){RSAVED[w[0]]=w[1]}))});
     return Promise.all(ps).then(function(){
       if(RSAVED.roster===ms)return;
@@ -454,7 +455,7 @@ function gbSync(){if(!ROK)return;var f=RO.f||{};
   else if(MMS[0]&&MMS[0][0]){RO.f=Object.assign({},RO.f,{mms0:MMS.map(function(q){return q.slice()})});saveRO()}
   setTimeout(function(){try{window.vxSeed&&window.vxSeed()}catch(e){}},1500)}
 function loadRO(){
-  var col=DB.collection("data/users/"+UID+"/s1/main");
+  var col=DB.collection(DCOL());
   return col.doc("roster").get().then(function(s){
     if(!s.exists){ROK=true;try{window.lkCover&&window.lkCover(false)}catch(x){}try{window.suBoot&&window.suBoot()}catch(x){}return}
     var d=JSON.parse(JSON.stringify(s.data()||{}));
@@ -818,12 +819,12 @@ function cardV(id){
 }
 var DOCS={};
 function docWrite(id,a){
-  var col=DB.collection("data/users/"+UID+"/s1/main"),cs=jchunks(JSON.stringify(a||[])),ps=[];
+  var col=DB.collection(DCOL()),cs=jchunks(JSON.stringify(a||[])),ps=[];
   for(var i=1;i<cs.length;i++)ps.push(col.doc("docs-"+id+"~"+i).set({j:cs[i]}));
   return Promise.all(ps).then(function(){return col.doc("docs-"+id).set({n:cs.length,j:cs[0]})}).then(function(){for(var i=cs.length;i<cs.length+6;i++)col.doc("docs-"+id+"~"+i).delete().catch(function(){})})}
 var DOCFAIL={};
 function docsGet(id){if(DOCS[id])return Promise.resolve(DOCS[id]);delete DOCFAIL[id];
-  var col=DB.collection("data/users/"+UID+"/s1/main");
+  var col=DB.collection(DCOL());
   return col.doc("docs-"+id).get().then(function(q){
     var d=q.exists?JSON.parse(JSON.stringify(q.data()||{})):{};
     if(d.l){DOCS[id]=d.l;return DOCS[id]}
@@ -991,11 +992,11 @@ function docsAdd(fl){var id=SID,a=Array.prototype.slice.call(fl||[]).slice(0,1);
 
 /* v16: ID reader with the Google Gemini API (free key kept in your private Firestore; the card photo is sent to Google) */
 var GKEY=null,OCRB=false;
-function gkGet(){if(GKEY!==null)return Promise.resolve(GKEY);return DB.collection("data/users/"+UID+"/s1/main").doc("gkey").get().then(function(q){GKEY=q.exists?(q.data().k||""):"";return GKEY},function(){return""})}
+function gkGet(){if(GKEY!==null)return Promise.resolve(GKEY);return DB.collection(DCOL()).doc("gkey").get().then(function(q){GKEY=q.exists?(q.data().k||""):"";return GKEY},function(){return""})}
 function gkAsk(id){sheet('<b>Google Gemini key (مفتاح جوجل)</b><div class="lb" style="font-size:12px;margin-top:6px">Free: open aistudio.google.com/apikey, sign in, tap Create API key, copy it and paste it here once. It is saved only in your private data. Never send it in a chat.</div><input id="gki" dir="ltr" placeholder="Paste the key here" autocomplete="off"><div class="bar"><button data-a="gk_s">Save key</button><button data-a="gk_x">Cancel</button></div>');SID=id}
 function gkRest(){var sv=window._gks||{};Object.keys(sv).forEach(function(k){if($(k)&&sv[k])$(k).value=sv[k]});window._gks=null}
 function gkSave(){var k=($("gki").value||"").trim();if(!/^[^\s"']{20,}$/.test(k)){err("That does not look like a key");return}
-  DB.collection("data/users/"+UID+"/s1/main").doc("gkey").set({k:k}).then(function(){GKEY=k;var id=SID;if(id=="ai"){gkRest();askOpen();err("Key saved - tap Ask AI again","#2f9e5b",3500);return}cardE(id);gkRest();setTimeout(function(){idRead(id,true)},300)},function(){err("Could not save the key - check your connection")})}
+  DB.collection(DCOL()).doc("gkey").set({k:k}).then(function(){GKEY=k;var id=SID;if(id=="ai"){gkRest();askOpen();err("Key saved - tap Ask AI again","#2f9e5b",3500);return}cardE(id);gkRest();setTimeout(function(){idRead(id,true)},300)},function(){err("Could not save the key - check your connection")})}
 var GMODELS=["gemini-flash-latest","gemini-2.5-flash","gemini-2.5-flash-lite"];
 var GMOK=null;
 function gModels(key){if(GMOK)return GMOK;GMOK=fetch("https://generativelanguage.googleapis.com/v1beta/models?pageSize=200",{headers:{"x-goog-api-key":key}}).then(function(r){return r.ok?r.json():null}).then(function(j){var L=((j&&j.models)||[]).filter(function(m){return(m.supportedGenerationMethods||[]).indexOf("generateContent")>=0}).map(function(m){return String(m.name||"").replace("models/","")}).filter(function(n){return/^gemini-(flash-latest|[\d.]+-flash(-lite)?)$/.test(n)});
@@ -1020,7 +1021,7 @@ function idRead(id,manual){
         var inf=idInfo(fi.value);
         if(fx&&!fx.value&&(R.name||inf)){fx.value=[R.name?"Name on ID: "+R.name:"",inf?"Born "+fd(inf.dob)+" · "+(inf.male?"Male":"Female")+(inf.gov?" · "+inf.gov:""):""].filter(Boolean).join(" · ");got.push("details")}
         err(got.length?"Read: "+got.join(", ")+(!ad&&fa2&&!fa2.value?" · address not readable, type it":"")+" - check, then Save":"Could not read the card - try a clearer photo","#2f9e5b",6000)})})
-  }).catch(function(e){if(e&&(e.st==400||e.st==403)&&/key|API/i.test(e.message||"")){GKEY=null;DB.collection("data/users/"+UID+"/s1/main").doc("gkey").delete().catch(function(){});err("The Google key was refused - tap Read ID to enter a new one")}else if(e&&e.st==429)err("Google free limit reached - try again in a minute");else if(e&&[500,502,503,504].indexOf(e.st)>=0)err("Google is busy right now - tap Read ID again in a minute","#d64545",9000);else if(e&&e.st)err("Google said "+e.st+": "+String(e.message||"").slice(0,110),"#d64545",9000);else err("No connection to Google ("+String(e&&e.message||e).slice(0,60)+")","#d64545",7000)}).then(function(){OCRB=false;var b2=$("dcrd");if(b2){b2.disabled=false;b2.textContent="🔎 Read ID"}})
+  }).catch(function(e){if(e&&(e.st==400||e.st==403)&&/key|API/i.test(e.message||"")){GKEY=null;DB.collection(DCOL()).doc("gkey").delete().catch(function(){});err("The Google key was refused - tap Read ID to enter a new one")}else if(e&&e.st==429)err("Google free limit reached - try again in a minute");else if(e&&[500,502,503,504].indexOf(e.st)>=0)err("Google is busy right now - tap Read ID again in a minute","#d64545",9000);else if(e&&e.st)err("Google said "+e.st+": "+String(e.message||"").slice(0,110),"#d64545",9000);else err("No connection to Google ("+String(e&&e.message||e).slice(0,60)+")","#d64545",7000)}).then(function(){OCRB=false;var b2=$("dcrd");if(b2){b2.disabled=false;b2.textContent="🔎 Read ID"}})
 }
 
 function docsView(id,j){docsGet(id).then(function(a){if(!a[j])return;var o=document.createElement("div");o.style.cssText="position:fixed;inset:0;background:rgba(0,0,0,.88);z-index:99999;display:flex;align-items:center;justify-content:center;padding:12px";o.innerHTML='<img src="'+a[j]+'" alt="" style="max-width:100%;max-height:100%;border-radius:8px;background:#fff">';o.onclick=function(){o.remove()};document.body.appendChild(o)})}
@@ -1100,8 +1101,8 @@ function impAA(){
     if(r.f&&r.f.tbo&&window.tboApply)window.tboApply(r.f.tbo);
     if(r.fm&&r.fm.length){var hs={};(RO.fm||[]).forEach(function(q){hs[q.h]=1});RO.fm=(RO.fm||[]).concat(r.fm.filter(function(q){return !hs[q.h]}))}}
   var p=Promise.resolve(),dz=(o&&o.docs)||{},dn=0;
-  Object.keys(dz).forEach(function(id){if(id.indexOf("docs-")!=0)return;dn++;p=p.then(function(){return DB.collection("data/users/"+UID+"/s1/main").doc(id).set(dz[id])})});p=p.then(function(){DOCS={}});
-  ks.forEach(function(m){var cl=ms[m]||{};p=p.then(function(){return DB.collection("data/users/"+UID+"/s1/main").doc("p-"+m).set({c:cl})})});
+  Object.keys(dz).forEach(function(id){if(id.indexOf("docs-")!=0)return;dn++;p=p.then(function(){return DB.collection(DCOL()).doc(id).set(dz[id])})});p=p.then(function(){DOCS={}});
+  ks.forEach(function(m){var cl=ms[m]||{};p=p.then(function(){return DB.collection(DCOL()).doc("p-"+m).set({c:cl})})});
   p.then(function(){saveRO();return load()}).then(function(){render();sheet('<b>Restored '+ks.length+' month(s)'+(dn?' and the ID scans':'')+'</b><div class="bar"><button data-a="x">Close</button></div>')}).catch(function(e){err("Restore failed: "+(e&&(e.code||e.message)||"error"),"#d64545",9000)});
 }
 function ageOf(dob){var p=dob.split("-"),n=new Date(),a=n.getFullYear()-+p[0];if(n.getMonth()+1<+p[1]||(n.getMonth()+1==+p[1]&&n.getDate()<+p[2]))a--;return a}
@@ -1125,7 +1126,7 @@ $("hs").onclick=hsheet;
 var FU=null,FUB=null,FUT=null;
 function pidOf(d){var m=d.getMonth()+1,y=d.getFullYear();if(d.getDate()>=26){m++;if(m>12){m=1;y++}}return y+'-'+pad(m)}
 function cellsOf(d){var id=pidOf(d);if(id==pid())return Promise.resolve(cells);
-  return DB.collection('data/users/'+UID+'/s1/main').doc('p-'+id).get().then(function(s){return s.exists?JSON.parse(JSON.stringify((s.data()||{}).c||{})):{}},function(){return{}})}
+  return DB.collection(DCOL()).doc('p-'+id).get().then(function(s){return s.exists?JSON.parse(JSON.stringify((s.data()||{}).c||{})):{}},function(){return{}})}
 function fuDate(d){var W=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'],Mo=['January','February','March','April','May','June','July','August','September','October','November','December'];return W[d.getDay()]+', '+d.getDate()+' '+Mo[d.getMonth()]+' '+d.getFullYear()}
 function fuCalc(cY,cT,y,now){
   var Tk=key(now),r={nP:0,nS:0,dP:0,dS:0,m:0},n=rcTotal(rcCalc(cY,y).n),d=rcTotal(rcCalc(cT,now).d);
@@ -1457,7 +1458,7 @@ function tmRaw(s){return(((RO.f||{}).tm||{})[key(RCD)+'_'+s])||{}}
 var BOTT={};
 function tmBotPts(s){if(!RCD||!DB||!UID)return{};var dk=key(RCD),b=BOTT[dk];
   if(!b||(!b.loading&&Date.now()-b.t>60000)){BOTT[dk]=Object.assign({},b,{loading:1,t:b?b.t:0});
-    DB.collection('data/users/'+UID+'/s1/main').doc('bot-'+dk).get().then(function(q){BOTT[dk]={t:Date.now(),d:q.exists?((q.data()||{}).i||{}):{}}},function(){BOTT[dk]={t:Date.now(),d:{}}}).then(function(){try{if(RC&&RCF=='t')rcRender()}catch(e){}});
+    DB.collection(DCOL()).doc('bot-'+dk).get().then(function(q){BOTT[dk]={t:Date.now(),d:q.exists?((q.data()||{}).i||{}):{}}},function(){BOTT[dk]={t:Date.now(),d:{}}}).then(function(){try{if(RC&&RCF=='t')rcRender()}catch(e){}});
     b=BOTT[dk]}
   var d=(b&&b.d)||{},sh=s=='d'?'D':'N',map={},o={};Object.keys(RO.c||{}).forEach(function(id){var k=String((RO.c[id]||{}).k||'').replace(/\D/g,'');map[k||id]=id});
   Object.keys(d).forEach(function(k){var e=d[k];if(!e||e.sh!=sh||e.st||!e.post)return;var id=map[String(e.code)];if(id)o[id]=tmBotPost(e.post)});return o}
@@ -1470,7 +1471,7 @@ function tmSplit(C,s){var T=tmGet(s),ids=C.ind.map(function(e){return e.i}),nS=t
   return{sel:sel,store:st,land:ld.slice(0,10),extra:Math.max(0,ld.length-10)}}
 function tmBotPost(p){return/^ال\s*ام\s*اس$/.test(String(p).trim())?'المسجد':p}
 function tmBot(s){var dk=key(RCD),sh=s=='d'?'D':'N';if(!DB||!UID){err('Not connected');return}
-  DB.collection('data/users/'+UID+'/s1/main').doc('bot-'+dk).get().then(function(q){var d=q.exists?((q.data()||{}).i||{}):{},map={};Object.keys(RO.c||{}).forEach(function(id){var k=String((RO.c[id]||{}).k||'').replace(/\D/g,'');map[k||id]=id});
+  DB.collection(DCOL()).doc('bot-'+dk).get().then(function(q){var d=q.exists?((q.data()||{}).i||{}):{},map={};Object.keys(RO.c||{}).forEach(function(id){var k=String((RO.c[id]||{}).k||'').replace(/\D/g,'');map[k||id]=id});
     var C=ppCalc(RC[s],s),ids=C.ind.map(function(e){return e.i}),P=Object.assign({},tmRaw(s).p),n=0,np=[];
     Object.keys(d).forEach(function(k){var e=d[k];if(!e||e.sh!=sh||e.st||!e.post)return;var id=map[String(e.code)];if(!id||ids.indexOf(id)<0||P[id])return;var v=tmBotPost(e.post);P[id]=v;n++;if(!/lms/i.test(v)&&tmPts().indexOf(v)<0&&np.indexOf(v)<0)np.push(v)});
     if(np.length)RO.f=Object.assign({},RO.f,{pts:((RO.f||{}).pts||[]).concat(np).slice(-40)});
@@ -1589,13 +1590,13 @@ function qrM(text){
   for(var yy2=0;yy2<S;yy2++)for(var xx2=0;xx2<S;xx2++)if(!F[yy2][xx2]&&(xx2+yy2)%2==0)M[yy2][xx2]^=1;
   return M}
 var TGK=null,TGB='';
-function tgGet(){if(TGK!==null)return Promise.resolve(TGK);return DB.collection("data/users/"+UID+"/s1/main").doc("tgkey").get().then(function(q){TGK=q.exists?(q.data().k||""):"";return TGK},function(){return""})}
+function tgGet(){if(TGK!==null)return Promise.resolve(TGK);return DB.collection(DCOL()).doc("tgkey").get().then(function(q){TGK=q.exists?(q.data().k||""):"";return TGK},function(){return""})}
 function tgLink(code){return tgGet().then(function(k){if(!/^[0-9a-f]{64}$/i.test(k||"")||!/^\d{6,12}$/.test(String(code)))return"";if(!window.crypto||!crypto.subtle)return"";
   var kb=new Uint8Array(32);for(var i=0;i<32;i++)kb[i]=parseInt(k.substr(i*2,2),16);
   return crypto.subtle.importKey("raw",kb,{name:"HMAC",hash:"SHA-256"},false,["sign"]).then(function(ck){return crypto.subtle.sign("HMAC",ck,new TextEncoder().encode(String(code)))}).then(function(sg){var a=new Uint8Array(sg),h="";for(var i=0;i<5;i++)h+=("0"+a[i].toString(16)).slice(-2);return"https://t.me/"+TGB+"?start=LMD1-"+code+"-"+h}).catch(function(){return""})})}
 function tgAsk(id){SID=id;sheet('<b>Telegram link for QR codes</b><div class="lb" style="font-size:12px;margin-top:6px">Paste the QR secret of the Telegram bot once (64 letters and numbers, the same one saved in the bot as QR_SECRET). It is kept only in your private data. Never send it in a chat.</div><input id="tgi" dir="ltr" placeholder="Paste the secret here" autocomplete="off"><div class="bar"><button data-a="tg_s">Save</button><button data-a="tg_x">Cancel</button></div>')}
 function tgSave(){var k=($("tgi").value||"").trim();if(!/^[0-9a-fA-F]{64}$/.test(k)){err("That does not look like the QR secret (64 letters and numbers)","#d64545",4000);return}
-  DB.collection("data/users/"+UID+"/s1/main").doc("tgkey").set({k:k}).then(function(){TGK=k;cardV(SID);err("Saved - QR codes now open the Telegram bot","#2f9e5b",3500)},function(){err("Could not save - check your connection")})}
+  DB.collection(DCOL()).doc("tgkey").set({k:k}).then(function(){TGK=k;cardV(SID);err("Saved - QR codes now open the Telegram bot","#2f9e5b",3500)},function(){err("Could not save - check your connection")})}
 function qrUp(id,code){tgGet().then(function(k){var im=$("qri");if(!im||im.dataset.k!=code)return;
   if(!k){var bx=$("qrb");if(bx)bx.insertAdjacentHTML("afterbegin",'<button data-a="tg_k" data-id="'+id+'">🔗 Link QR to Telegram</button>');return}
   tgLink(code).then(function(u){var im2=$("qri");if(!im2||im2.dataset.k!=code||!u)return;var q=qrUrl(u,5);if(!q)return;im2.src=q;im2.dataset.t=u;var lb=$("qrl");if(lb)lb.textContent="QR · opens Telegram bot · code "+code;var sb=$("qrs");if(sb)sb.dataset.t=u})})}
@@ -2101,7 +2102,7 @@ function apMonth(m,yr){AP.t=apMonthText(m,yr);var f=RO.f||{},k=yr+'-'+pad(m+1),S
 function apSend(){var t=AP.t||'';if(!t)return;if(navigator.share){navigator.share({title:'LMD archive',text:t}).catch(function(){})}
   else if(navigator.clipboard){navigator.clipboard.writeText(t).then(function(){err('Copied. Paste it where you need it','#2f9e5b',2500)},function(){err('Could not copy')})}else err('Sharing is not available here')}
 function apPs(){return apMs().map(function(q){return[q[0],q[1],q[1]+'-'+pad(q[0]+1)]})}
-function apDoc(p){if(p==pid())return Promise.resolve(cells);return DB.collection('data/users/'+UID+'/s1/main').doc('p-'+p).get().then(function(s){return s.exists?((s.data()||{}).c||{}):{}},function(){return{}})}
+function apDoc(p){if(p==pid())return Promise.resolve(cells);return DB.collection(DCOL()).doc('p-'+p).get().then(function(s){return s.exists?((s.data()||{}).c||{}):{}},function(){return{}})}
 function apPrev(m,yr){var d=new Date(yr,m-1,26);return d.toLocaleString('en-GB',{day:'numeric',month:'short'})}
 function apAsc(c,y,m){var ac=(RO.f||{}).act||{},fz=(RO.f||{}).frz||{},tot=[0,0],d=new Date(y,m-1,26),e=new Date(y,m,25);
   for(;d<=e;d.setDate(d.getDate()+1)){var F=rcCalc(c,new Date(d)),k=key(d);['d','n'].forEach(function(s,j){var f=F[s],ids=f.pr[2].map(function(q){return q.i}),miss=f.pr[1].length==0,ind=Math.max(0,ids.length-(miss&&ids.length?1:0)),Z=fz[k+'_'+s];if(Z)ind=Z[0]+Z[1];tot[j]+=ind})}return tot}
@@ -2137,7 +2138,7 @@ function asDays(y,m){var a=[],d=new Date(y,m-1,26),e=new Date(y,m,25);while(d<=e
 function asBuild(y,m){
   var D=asDays(y,m),ks=D.map(key),a=ks[0],b=ks[ks.length-1],tk=key(bizNow());
   var pv=y+'-'+pad(m+1),imp=!!((RO.f||{}).hist||{})[pv];
-  return Promise.all([apDoc(pv),imp&&DB&&UID?DB.collection('data/users/'+UID+'/s1/main').doc('hx-'+pv).get().then(function(q){return q.exists?(q.data()||{}):{}},function(){return{}}):Promise.resolve({})]).then(function(zz){var c=zz[0],hx=zz[1];
+  return Promise.all([apDoc(pv),imp&&DB&&UID?DB.collection(DCOL()).doc('hx-'+pv).get().then(function(q){return q.exists?(q.data()||{}):{}},function(){return{}}):Promise.resolve({})]).then(function(zz){var c=zz[0],hx=zz[1];
     var ex=exMap(),L=[];
     plist().forEach(function(x,ix){var q=x[0],g=x[1],id=q[3],ci=RO.c[id]||{},hs=ks.some(function(k){return c[id+'_'+k]}),j=ci.d||ci.dc||'';
       if(!hs&&(imp||RO.h[id]||resGone(id,a)||(j&&j>b)))return;
@@ -2309,14 +2310,14 @@ function hiOpen(){var L=(RO.f||{}).hist||{},ks=Object.keys(L).sort().reverse();H
   sheet('<b>📥 Import history</b><div class="lb" style="font-size:12px;margin:6px 0">Add old months from your Excel files: the ASSC sheet (customer) or your own MONTHLY sheet. You can choose several files at once, in any order: each month is read from its dates. People are matched by national ID, then code, then name; you are asked only about people who cannot be matched. History only: payroll, leave and the 5-absence rule are never changed.</div>'+(ks.length?'<div style="margin-top:6px"><b>Imported months</b></div>'+ks.map(function(k){return'<div class="rr"><span>'+esc(k)+' <span class="lb">('+L[k].n+' days)</span></span><span><button onclick="hiView(\''+k+'\')">View</button> <button onclick="hiRm(\''+k+'\')">Remove</button></span></div>'}).join(''):'')+'<input id="hif" type="file" accept=".xlsx" multiple hidden onchange="hiLoad(this)"><div class="bar"><button onclick="document.getElementById(\'hif\').click()">Choose Excel file(s)</button>'+(ks.length?'<button onclick="hiRmAll()" style="color:#d64545">Remove all imported months</button>':'')+'<button data-a="x">Close</button></div>')}
 function hiView(k){var a=k.split('-');AS.y=+a[0];AS.m=+a[1]-1;asShow()}
 function hiRm(k){if(k>=pid()){err('Only past months can be removed');return}
-  var ref=DB.collection('data/users/'+UID+'/s1/main').doc('p-'+k),ref2=DB.collection('data/users/'+UID+'/s1/main').doc('hx-'+k);
+  var ref=DB.collection(DCOL()).doc('p-'+k),ref2=DB.collection(DCOL()).doc('hx-'+k);
   Promise.all([ref.get(),ref2.get()]).then(function(q){var n1=q[0].exists?Object.keys((q[0].data()||{}).c||{}).length:0,n2=q[1].exists?Object.keys((q[1].data()||{}).c||{}).length:0;
     sheet('<b>Remove '+esc(k)+'?</b><div class="lb" style="margin:6px 0">This clears the whole month: '+n1+' day(s) of your roster and '+n2+' day(s) of former staff. That includes anything you typed by hand in this month. After that you can import the month again from scratch.</div><div class="bar"><button onclick="hiRmGo(\''+k+'\')" style="color:#d64545">Yes, remove</button><button onclick="hiOpen()">Cancel</button></div>')},function(){err('Could not read the month')})}
-function hiRmGo(k){if(k>=pid())return;var ref=DB.collection('data/users/'+UID+'/s1/main').doc('p-'+k),ref2=DB.collection('data/users/'+UID+'/s1/main').doc('hx-'+k);
+function hiRmGo(k){if(k>=pid())return;var ref=DB.collection(DCOL()).doc('p-'+k),ref2=DB.collection(DCOL()).doc('hx-'+k);
   ref.delete().then(function(){return ref2.delete()}).then(function(){var f=Object.assign({},RO.f),h=Object.assign({},f.hist);delete h[k];f.hist=h;RO.f=f;saveRO();err(k+' removed','#2f9e5b',2500);hiOpen()}).catch(function(e){err('Remove failed: '+(e&&(e.code||e.message)||'error'),'#d64545',6000)})}
 function hiRmAll(){var L=(RO.f||{}).hist||{},ks=Object.keys(L).filter(function(k){return k<pid()}).sort();if(!ks.length){err('Nothing to remove');return}
   sheet('<b>Remove ALL imported months?</b><div class="lb" style="margin:6px 0">This clears '+ks.length+' month(s) completely ('+esc(ks.join(', '))+'): every day in those months, including anything typed by hand, and the former-staff archive. Months you did not import are not touched. After that you can import everything again from scratch.</div><div class="bar"><button onclick="hiRmAllGo()" style="color:#d64545">Yes, remove all</button><button onclick="hiOpen()">Cancel</button></div>')}
-function hiRmAllGo(){var L=(RO.f||{}).hist||{},ks=Object.keys(L).filter(function(k){return k<pid()}).sort(),C=DB.collection('data/users/'+UID+'/s1/main'),i=0;err('Removing…','#8a8a82',60000);
+function hiRmAllGo(){var L=(RO.f||{}).hist||{},ks=Object.keys(L).filter(function(k){return k<pid()}).sort(),C=DB.collection(DCOL()),i=0;err('Removing…','#8a8a82',60000);
   var step=function(){var k=ks[i++];if(!k){var f=Object.assign({},RO.f),h=Object.assign({},f.hist);ks.forEach(function(x){delete h[x]});f.hist=h;RO.f=f;saveRO();err(ks.length+' month(s) removed','#2f9e5b',3000);hiOpen();return}
     C.doc('p-'+k).delete().then(function(){return C.doc('hx-'+k).delete()}).then(step).catch(function(e){err('Remove failed at '+k+': '+(e&&(e.code||e.message)||'error'),'#d64545',8000)})};step()}
 function hiLoad(inp){var fs=Array.prototype.slice.call(inp.files||[]);inp.value='';if(!fs.length)return;if(!window.JSZip){err('Zip reader is not loaded - check the connection');return}
@@ -2429,7 +2430,7 @@ function hiPlan(R,pd){var cl={},ar={},add=0,keep=0,arc=0,ex=pd||{},unp=[];
   return{cl:cl,ar:ar,add:add,keep:keep,arc:arc,unp:unp}}
 function hiSave(){var R=HI;if(!R||!DB||!UID){err('Not connected');return}if(R.pid>=pid()){err('Only past months can be imported');return}
   hiDo(R).then(function(W){hiAfter(R,W)}).catch(function(e){err('Save failed: '+(e&&(e.code||e.message)||'error'),'#d64545',8000)})}
-function hiDo(R){var ref=DB.collection('data/users/'+UID+'/s1/main').doc('p-'+R.pid),ref2=DB.collection('data/users/'+UID+'/s1/main').doc('hx-'+R.pid);
+function hiDo(R){var ref=DB.collection(DCOL()).doc('p-'+R.pid),ref2=DB.collection(DCOL()).doc('hx-'+R.pid);
   err('Saving '+R.pid+'…','#8a8a82',60000);
   return ref.get().then(function(s){var ex=s.exists?((s.data()||{}).c||{}):{},W=hiPlan(R,ex),m=Object.assign({},ex);Object.keys(W.cl).forEach(function(k){if(R.rep||!m[k])m[k]=W.cl[k]});
     return ref.set({c:m}).then(function(){return ref2.get()}).then(function(s2){var d=s2.exists?(s2.data()||{}):{},c2=Object.assign({},d.c||{}),n2=Object.assign({},d.n||{});Object.keys(W.ar).forEach(function(k){if(R.rep||!c2[k])c2[k]=W.ar[k]});R.rows.forEach(function(p){if(!p.id&&p.how!='code'&&p.how!='nid'&&(p.how=='former'||p.how=='name'))n2['x'+(p.code||p.r)]=p.name||p.code});return Object.keys(W.ar).length?ref2.set({c:c2,n:n2}):0}).then(function(){var f=Object.assign({},RO.f),h=Object.assign({},f.hist),hm=Object.assign({},f.hmap||{});R.rows.forEach(function(p){if(p.how=='pick'||p.how=='name'||p.how=='former')hm[hiKey(p)]=p.id||'-'});h[R.pid]={n:W.add,t:Date.now(),s:R.src||'monthly',u:W.unp.length};f.hist=h;f.hmap=hm;RO.f=f;saveRO();return W})})}
@@ -3289,7 +3290,7 @@ function bkRun(mode){
     return DL.save({filename:f,data:new Blob([JSON.stringify(out)],{type:"application/json"})}).then(function(){if(mode!='lite'){RO.f=Object.assign({},RO.f,{lastBk:new Date().toISOString()});saveRO();bkCheck()}err((mode=='lite'?"Backup for LMD web / web2 saved: ":"Backup saved: ")+Object.keys(out.months).length+" month(s)","#2f9e5b",3000)},function(e){if(!e||e.code!="declined")err("Could not save the backup")});
   }
   var p;
-  p=DB.collection("data/users/"+UID+"/s1/main").get().then(function(s){s.docs.forEach(function(d){if(d.id.indexOf("docs-")==0){if(mode!='lite')out.docs[d.id]=d.data();return}if(mode=='scans')return;if(d.id.indexOf("p-")!=0)return;var c=JSON.parse(JSON.stringify((d.data()||{}).c||{}));Object.keys(c).forEach(function(k){if(!c[k])delete c[k]});out.months[d.id.slice(2)]=c})});
+  p=DB.collection(DCOL()).get().then(function(s){s.docs.forEach(function(d){if(d.id.indexOf("docs-")==0){if(mode!='lite')out.docs[d.id]=d.data();return}if(mode=='scans')return;if(d.id.indexOf("p-")!=0)return;var c=JSON.parse(JSON.stringify((d.data()||{}).c||{}));Object.keys(c).forEach(function(k){if(!c[k])delete c[k]});out.months[d.id.slice(2)]=c})});
   p.then(fin,function(){err("Could not read all months - backup not saved")}).then(function(){b.disabled=false;st("☁ Saved","#2f9e5b")});
 }
 /* v97: scans are saved in small parts (about 1 MB each) so older apps and the phone can read them */
@@ -3335,7 +3336,7 @@ function migrate(){
   return Promise.resolve(); /* Gangahoria: separate data, nothing copied */
   /* one-time copy of old on-phone data (localStorage) into Firestore; existing cloud docs are never overwritten */
   var flag="s5_migrated_"+UID;try{if(localStorage.getItem(flag))return Promise.resolve()}catch(e){return Promise.resolve()}
-  var col=DB.collection("data/users/"+UID+"/s1/main"),jobs=[];
+  var col=DB.collection(DCOL()),jobs=[];
   function put(id,data,raw){jobs.push(col.doc(id).get().then(function(q){if(!q.exists)return col.doc(id).set(data)}))}
   try{
     for(var i=0;i<localStorage.length;i++){
@@ -3352,7 +3353,7 @@ function migrate(){
 function start(user){
   UID=user.uid;DB=firebase.firestore();
   $("lg").style.display="none";
-  migrate().then(function(){return loadRO()}).then(function(){if(ROK&&MIGRO){var t=MIGRO;MIGRO=null;RO={h:t.h||{},g:t.g||{},a:t.a||[],e:t.e||{},o:t.o||{},c:t.c||{},f:t.f||{},fm:t.fm||[]};saveRO()}gbSync();if(window.tboApply&&RO.f&&RO.f.tbo)window.tboApply(RO.f.tbo);jsApply();return load()}).then(function(){goToday();setTimeout(goToday,300)});
+  coBoot(user).then(function(){return migrate()}).then(function(){return loadRO()}).then(function(){if(ROK&&MIGRO){var t=MIGRO;MIGRO=null;RO={h:t.h||{},g:t.g||{},a:t.a||[],e:t.e||{},o:t.o||{},c:t.c||{},f:t.f||{},fm:t.fm||[]};saveRO()}gbSync();if(window.tboApply&&RO.f&&RO.f.tbo)window.tboApply(RO.f.tbo);jsApply();return load()}).then(function(){goToday();setTimeout(goToday,300)});
 }
 (function(){
   var lgb=$("lgb");
@@ -3416,7 +3417,7 @@ function rng(ym){return C.rng(ym)}
 function dl(ym){var r=rng(ym),a=[],d=new Date(r.s);while(d<=r.e){a.push(new Date(d));d.setDate(d.getDate()+1)}return a}
 function rtxt(ym){var r=rng(ym);return r.s.getDate()+' '+MN[r.s.getMonth()].slice(0,3)+' → '+r.e.getDate()+' '+MN[r.e.getMonth()].slice(0,3)+' '+r.e.getFullYear()}
 function miss(ym){var o=[];dl(ym).forEach(function(d){['d','n'].forEach(function(s){if(!C.signed(d,s))o.push({d:d,s:s,n:C.need(sg(d,s))})})});return o}
-function dref(k){return DB.collection('data/users/'+UID+'/s1/main').doc(C.doc+k)}
+function dref(k){return DB.collection(DCOL()).doc(C.doc+k)}
 function put(k,u){return dref(k).set({img:u,t:Date.now()})}
 function get(k){return dref(k).get().then(function(q){return q.exists?(q.data()||{}).img:null})}
 function del(k){return dref(k).delete().catch(function(){})}
@@ -3604,7 +3605,7 @@ function shBlock(sh,cur){
 function cShift(){var c=ssNow().sh,d=bizNow();
   return card('shift','Shift start · '+d.toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short'}),shBlock(c,1)+shBlock(c=='D'?'N':'D',0)+'<div class="lb dsm dhelp">The day shift has 8 steps and the night shift has 7 (no follow-up, the day shift one covers it): read the WhatsApp report, read the 🤖 bot report, check the ASSC daily’s report, fill the LMD Daily reports, approve, send to ASSC, the follow-up, and today’s memos approved and sent (only memos dated today). On the last day of the month there is one more step: LMD Monthly (it ticks when the month’s PDF is saved). “4 of 8” means 4 steps are done (7 for the night shift). The shift on top (NOW) switches at 9:00 am and 9:00 pm.</div>')}
 function botRead(sh){var N=shOf(sh);if(!DB||!UID){err('Not connected');return}
-  DB.collection('data/users/'+UID+'/s1/main').doc('bot-'+N.dk).get().then(function(q){var d=q.exists?((q.data()||{}).i||{}):{},map={};Object.keys(RO.c||{}).forEach(function(id){var k=String((RO.c[id]||{}).k||'').replace(/\D/g,'');map[k||id]=id});
+  DB.collection(DCOL()).doc('bot-'+N.dk).get().then(function(q){var d=q.exists?((q.data()||{}).i||{}):{},map={};Object.keys(RO.c||{}).forEach(function(id){var k=String((RO.c[id]||{}).k||'').replace(/\D/g,'');map[k||id]=id});
     var L=[];Object.keys(d).forEach(function(k){var e=d[k];if(!e||e.sh!=N.sh||e.st||!e.post)return;var cd=String(e.code),id=map[cd]||(pinfo(cd)?cd:null),i=id?pinfo(id):null;L.push((i?sn(i[0][0]):esc(String(e.code)))+' — '+esc(tmBotPost(e.post)))});
     ssSet(N.k,{b:1});
     sheet('<b>🤖 Bot report</b><div class="lb" style="margin:6px 0">'+(N.sh=='D'?'Day':'Night')+' shift · '+N.dk+'</div>'+(L.length?'<div class="lb">'+L.length+' guard(s) posted through the bot</div>'+L.map(function(t){return'<div class="rr"><span>'+t+'</span></div>'}).join('')+'<div class="lb" style="margin-top:6px">These posts appear automatically in the LMD Daily reports.</div>':'<div class="lb">No bot posts for this shift yet.</div>')+'<div class="bar"><button onclick="ssOpen(\''+N.sk+'\',\'t\')">Open Daily reports</button><button data-a="x">Close</button></div>');dashRender()},function(){err('Could not read the bot report')})}
@@ -3898,7 +3899,7 @@ SQ.remind=[[880,.12,'sine',.18,0],[880,.12,'sine',.18,.2],[1175,.22,'sine',.2,.4
 /* v166: Bot report card (read only): what the supervisors sent through the Telegram bot for this shift, compared with the roster. Nothing is changed. */
 var BOTC={},BOTALL=false,BOTDF=[],BOTDK='';
 function botLoad(dk){var b=BOTC[dk];if(b&&(b.loading||Date.now()-b.t<60000))return;BOTC[dk]=Object.assign({},b,{loading:1});if(!DB||!UID){BOTC[dk]={t:Date.now(),d:null,err:1};return}
-  DB.collection('data/users/'+UID+'/s1/main').doc('bot-'+dk).get().then(function(q){BOTC[dk]={t:Date.now(),d:q.exists?((q.data()||{}).i||{}):null}},function(){BOTC[dk]={t:Date.now(),d:null,err:1}}).then(function(){try{dashRender()}catch(e){}})}
+  DB.collection(DCOL()).doc('bot-'+dk).get().then(function(q){BOTC[dk]={t:Date.now(),d:q.exists?((q.data()||{}).i||{}):null}},function(){BOTC[dk]={t:Date.now(),d:null,err:1}}).then(function(){try{dashRender()}catch(e){}})}
 function cBot(){var N=ssNow(),dk=N.dk,sh=N.sh,t='Bot report · '+(sh=='D'?'Day':'Night');botLoad(dk);var b=BOTC[dk];
   if(!b||(b.loading&&!b.d))return card('bot',t,'<div class="lb">Reading…</div>');
   var d=b.d||{},R=Object.keys(d).map(function(k){return d[k]}).filter(function(p){return p&&p.sh==sh});
@@ -3947,8 +3948,8 @@ $('sh').addEventListener('click',function(e){var b=e.target.closest('[data-dq]')
   else if(a=='tg'){var j=d.h.indexOf(id);if(j>=0)d.h.splice(j,1);else d.h.push(id)}
   dsave(d);custOpen();dashRender()});
 function clLog(obj){if(!DB||!UID)return;var g={},n=0;Object.keys(obj).forEach(function(k){var o=cells[k]||"",v=obj[k]||"";if(o==v)return;var d=k.slice(-10),p=pidOf(new Date(d+'T12:00:00'));(g[p]=g[p]||[]).push({t:Date.now()+(n++),i:k.slice(0,-11),d:d,o:o,n:v})});
-  Object.keys(g).forEach(function(p){DB.collection("data/users/"+UID+"/s1/main").doc("cl-"+p).set({e:firebase.firestore.FieldValue.arrayUnion.apply(null,g[p])},{merge:true}).catch(function(){})})}
-function clOpen(p){p=p||pid();sheet('<b>Change log · '+p+'</b><div class="lb" style="margin-top:6px">Loading…</div>');DB.collection("data/users/"+UID+"/s1/main").doc("cl-"+p).get().then(function(q){var L=(q.exists&&q.data().e)||[];L=L.slice().sort(function(a,b){return b.t-a.t}).slice(0,80);
+  Object.keys(g).forEach(function(p){DB.collection(DCOL()).doc("cl-"+p).set({e:firebase.firestore.FieldValue.arrayUnion.apply(null,g[p])},{merge:true}).catch(function(){})})}
+function clOpen(p){p=p||pid();sheet('<b>Change log · '+p+'</b><div class="lb" style="margin-top:6px">Loading…</div>');DB.collection(DCOL()).doc("cl-"+p).get().then(function(q){var L=(q.exists&&q.data().e)||[];L=L.slice().sort(function(a,b){return b.t-a.t}).slice(0,80);
   var h='<b>Change log · '+p+'</b><div class="lb" style="font-size:12px;margin:4px 0 6px">Every mark added, changed or cleared since v36, newest first (last 80).</div>';
   if(!L.length)h+='<div class="rr">Nothing logged yet</div>';
   L.forEach(function(x){var i=pinfo(x.i),dt=new Date(x.t);h+='<div class="rr"><span style="flex:1">'+esc(i?i[0][0]:x.i)+'<span class="lb" style="display:block;font-size:12px">'+fd(x.d)+' · '+esc(x.o||'—')+' → '+esc(x.n||'cleared')+'</span></span><span class="lb" style="font-size:12px">'+dt.toLocaleDateString('en-GB',{day:'numeric',month:'short'})+' '+dt.toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit'})+'</span></div>'});
@@ -3986,10 +3987,10 @@ window.w2Run=function(){if(!ready||!DB)return;var b=$('w2go'),st=function(t){var
   var sp=au.currentUser?Promise.resolve({user:au.currentUser}):au.signInWithPopup(new firebase.auth.GoogleAuthProvider());
   var src,have={},n=0,tot=0;
   sp.then(function(r){st('Reading LMD web2…');return app.firestore().collection('data/users/'+r.user.uid).get()})
-  .then(function(q){src=q.docs.filter(function(d){return /^(docs|arc|arl)-/.test(d.id)});st('Checking Gangahoria…');return DB.collection('data/users/'+UID+'/s1/main').get()})
+  .then(function(q){src=q.docs.filter(function(d){return /^(docs|arc|arl)-/.test(d.id)});st('Checking Gangahoria…');return DB.collection(DCOL()).get()})
   .then(function(q){q.docs.forEach(function(d){have[d.id]=1});
     var base=function(id){return id.replace(/~\d+$/,'')},todo=src.filter(function(d){return !have[base(d.id)]});tot=todo.length;
-    return todo.reduce(function(p,d){return p.then(function(){return DB.collection('data/users/'+UID+'/s1/main').doc(d.id).set(d.data()).then(function(){n++;st('Copying… '+n+' of '+tot)})})},Promise.resolve())})
+    return todo.reduce(function(p,d){return p.then(function(){return DB.collection(DCOL()).doc(d.id).set(d.data()).then(function(){n++;st('Copying… '+n+' of '+tot)})})},Promise.resolve())})
   .then(function(){DOCS={};au.signOut().catch(function(){});st('');sheet('<b>Done ✓</b><div class="lb" style="margin:6px 0">'+(tot?'Copied '+tot+' item(s) from LMD web2. Open a contact card to see the ID scan.':'Nothing to copy: Gangahoria already has all the scans.')+'</div><div class="bar"><button data-a="x">Close</button></div>')})
   .catch(function(e){if(b)b.disabled=false;var c=e&&e.code||'';st(c=='auth/popup-blocked'||c=='auth/operation-not-supported-in-this-environment'?'The sign-in window was blocked here. Open the app in Safari and try again.':c=='auth/popup-closed-by-user'||c=='auth/cancelled-popup-request'?'Sign-in was closed. Tap Copy now again.':'Could not copy: '+(c||(e&&e.message)||'error'))})};
 
@@ -4265,6 +4266,66 @@ function suSave(){var d=suRead(),t=function(v){return String(v==null?'':v).trim(
     groups:[0,1,2,3,4].map(function(i){return t(d.groups[i])||SU_DEF.groups[i]}),jobs:t(d.jobs)||SU_DEF.jobs,sym:Object.assign({},SU_SYM,sym),tt:tt,done:1};
   SUD=null;RO.f=Object.assign({},RO.f,{cfg:cfg});saveRO();suApply();document.getElementById('sh').style.display='none';err('Saved','#2f9e5b',2000)}
 window.suOpen=suOpen;window.suSave=suSave;window.suPreset=suPreset;window.suN3=suN3;
+
+
+/* ===== v5: companies (multi-tenant). Each customer company owns its data at companies/<cid>/main. People join by Google email invite. Until the security rules are updated, the app falls back to the old per-user path. ===== */
+var CO_RULES="rules_version = '2';\nservice cloud.firestore {\n  match /databases/{db}/documents {\n    function mem(cid) { return request.auth != null && exists(/databases/$(db)/documents/companies/$(cid)/members/$(request.auth.uid)); }\n    function own(cid) { return mem(cid) && get(/databases/$(db)/documents/companies/$(cid)/members/$(request.auth.uid)).data.role == 'owner'; }\n    match /userco/{u} { allow read, write: if request.auth != null && request.auth.uid == u; }\n    match /companies/{cid} {\n      allow create: if request.auth != null && request.resource.data.owner == request.auth.uid;\n      allow read: if mem(cid);\n      allow update, delete: if own(cid);\n      match /members/{m} {\n        allow read: if mem(cid);\n        allow create: if request.auth != null && request.auth.uid == m && (\n          (get(/databases/$(db)/documents/companies/$(cid)).data.owner == m && request.resource.data.role == 'owner') ||\n          (exists(/databases/$(db)/documents/invites/$(request.auth.token.email.lower())) &&\n           get(/databases/$(db)/documents/invites/$(request.auth.token.email.lower())).data.cid == cid &&\n           request.resource.data.role == get(/databases/$(db)/documents/invites/$(request.auth.token.email.lower())).data.role));\n        allow update, delete: if own(cid) || (request.auth != null && request.auth.uid == m);\n      }\n      match /invites/{e} { allow read, write: if own(cid); }\n      match /main/{d} { allow read, write: if mem(cid); }\n    }\n    match /invites/{e} {\n      allow read, delete: if request.auth != null && request.auth.token.email.lower() == e;\n      allow create, update: if request.auth != null && own(request.resource.data.cid);\n      allow delete: if request.auth != null && own(resource.data.cid);\n    }\n  }\n}";
+function coRid(){var a=new Uint8Array(9),o='';(window.crypto||{getRandomValues:function(x){for(var i=0;i<x.length;i++)x[i]=Math.random()*256}}).getRandomValues(a);for(var i=0;i<a.length;i++)o+=(a[i]%36).toString(36);return o}
+function coMail(u){return String((u&&u.email)||'').trim().toLowerCase()}
+function coEnter(cid,role,name){CID=cid;CROLE=role||'manager';CNAME=name||''}
+function coBad(e){var c=e&&e.code||'';if(c=='permission-denied'||/permission/i.test(String(e&&e.message||''))){RULESBAD=true;CID=null;CROLE='';return true}return false}
+function coBoot(user){
+  var up=DB.collection('userco').doc(user.uid);
+  return up.get().then(function(q){
+    if(q.exists&&q.data().cid){var cid=q.data().cid;
+      return DB.collection('companies').doc(cid).get().then(function(c){if(!c.exists){return coJoinOrNew(user)}
+        return DB.collection('companies/'+cid+'/members').doc(user.uid).get().then(function(m){coEnter(cid,m.exists?m.data().role:'manager',c.data().name)})})}
+    return coJoinOrNew(user)
+  }).catch(function(e){if(!coBad(e)){RULESBAD=false;console.log('company layer',e)}
+    if(RULESBAD)setTimeout(function(){err('Teams need the updated security rules - open More → Team','#d2691e',6000)},2500)})}
+function coJoinOrNew(user){
+  var em=coMail(user);
+  var go=em?DB.collection('invites').doc(em).get():Promise.resolve({exists:false});
+  return go.then(function(q){
+    if(q.exists&&q.data().cid){var iv=q.data(),cid=iv.cid;
+      return DB.collection('companies/'+cid+'/members').doc(user.uid).set({role:iv.role||'manager',email:em,name:user.displayName||'',at:Date.now()}).then(function(){
+        return DB.collection('userco').doc(user.uid).set({cid:cid})}).then(function(){
+        return DB.collection('invites').doc(em).delete().catch(function(){})}).then(function(){
+        try{DB.collection('companies/'+cid+'/invites').doc(em).delete().catch(function(){})}catch(e){}
+        return DB.collection('companies').doc(cid).get()}).then(function(c){coEnter(cid,iv.role||'manager',c.exists?c.data().name:'')})}
+    return coAskNew(user)})}
+function coAskNew(user){
+  return new Promise(function(ok){
+    window.coNewGo=function(){var nm=String((document.getElementById('co_nm')||{}).value||'').trim();if(!nm){err('Type the company name');return}
+      var b=document.getElementById('co_go');if(b){b.disabled=true;b.textContent='Creating…'}
+      coCreate(user,nm).then(function(){document.getElementById('sh').style.display='none';ok()},function(e){if(coBad(e)){document.getElementById('sh').style.display='none';setTimeout(function(){err('Teams need the updated security rules - open More → Team','#d2691e',6000)},2500);ok()}else{err('Could not create: '+(e&&e.code||e));if(b){b.disabled=false;b.textContent='Create'}}})};
+    window.coNewSkip=function(){document.getElementById('sh').style.display='none';ok()};
+    sheet('<b>Welcome</b><div class="lb" style="font-size:12px;margin:6px 0">Create your company. Everything (people, roster, forms, pictures) is kept under it, and you can invite other managers by their Google email later (More → Team). If a colleague is going to invite you, close this and ask them to add your email first.</div><input id="co_nm" placeholder="Company name" dir="auto" style="width:100%;padding:10px;margin:6px 0;border:1px solid var(--bd);border-radius:10px;background:var(--bg);color:var(--tx);font-size:15px;box-sizing:border-box"><div class="bar"><button id="co_go" onclick="coNewGo()">Create</button></div>')})}
+function coCreate(user,name){
+  var cid=coRid(),em=coMail(user),legacy='data/users/'+user.uid+'/s1/main';
+  return DB.collection('companies').doc(cid).set({name:name,owner:user.uid,created:Date.now()}).then(function(){
+    return DB.collection('companies/'+cid+'/members').doc(user.uid).set({role:'owner',email:em,name:user.displayName||'',at:Date.now()})}).then(function(){
+    return DB.collection('userco').doc(user.uid).set({cid:cid})}).then(function(){
+    coEnter(cid,'owner',name);
+    return DB.collection(legacy).get().then(function(qs){var ps=[];qs.forEach(function(d){ps.push(DB.collection('companies/'+cid+'/main').doc(d.id).set(d.data()))});return Promise.all(ps)},function(){})})}
+function teamOpen(){
+  if(!CID){sheet('<b>👥 Team</b><div class="lb" style="font-size:12px;margin:6px 0">Teams are not active yet'+(RULESBAD?' because the security rules have not been updated.':'.')+' Your data is still saved under your own sign-in. To switch teams on, open the Firebase console → Firestore Database → Rules, paste the text below <b>after</b> the existing rules inside the same <code>documents</code> block (do not delete anything), tap Publish, then reload the app.</div><textarea id="co_r" readonly rows="9" dir="ltr" style="width:100%;box-sizing:border-box;font-size:11px;padding:8px;border:1px solid var(--bd);border-radius:8px;background:var(--bg);color:var(--tx)"></textarea><div class="bar"><button onclick="coCopyRules()">Copy rules</button><button data-a="x">Close</button></div>');document.getElementById('co_r').value=CO_RULES;return}
+  sheet('<b>👥 Team</b><div class="lb" style="font-size:12px;margin:6px 0">Company: <b>'+esc(CNAME)+'</b> · you are '+esc(CROLE)+'</div><div id="co_l"><div class="lb">Loading…</div></div>'+(CROLE=='owner'?'<div class="lb" style="font-size:12px;margin-top:8px"><b>Invite a manager</b> (their Google email)</div><input id="co_em" type="email" dir="ltr" placeholder="name@gmail.com" style="width:100%;padding:10px;margin:6px 0;border:1px solid var(--bd);border-radius:10px;background:var(--bg);color:var(--tx);font-size:15px;box-sizing:border-box"><div class="bar"><button onclick="coInvite()">Send invite</button></div><div class="lb" style="font-size:11px">They open the app link, sign in with that Google account and join automatically.</div>':'')+'<div class="bar"><button data-a="x">Close</button></div>');
+  coList()}
+function coList(){var el=document.getElementById('co_l');if(!el||!CID)return;
+  Promise.all([DB.collection('companies/'+CID+'/members').get(),CROLE=='owner'?DB.collection('companies/'+CID+'/invites').get():Promise.resolve(null)]).then(function(r){
+    var h='',me={};r[0].forEach(function(d){me[String(d.data().email||'').toLowerCase()]=1});r[0].forEach(function(d){var m=d.data();h+='<div class="rr"><span>'+esc(m.name||m.email||d.id)+'<span class="lb" style="display:block;font-size:12px">'+esc(m.email||'')+' · '+esc(m.role||'')+'</span></span>'+(CROLE=='owner'&&d.id!==UID?'<span><button onclick="coRemove(\''+d.id+'\')">Remove</button></span>':'')+'</div>'});
+    if(r[1])r[1].forEach(function(d){if(me[d.id])return;h+='<div class="rr"><span>'+esc(d.id)+'<span class="lb" style="display:block;font-size:12px">Invited · waiting to sign in</span></span><span><button onclick="coUninvite(\''+esc(d.id)+'\')">Cancel</button></span></div>'});
+    el.innerHTML=h||'<div class="lb">No members</div>'},function(e){el.innerHTML='<div class="lb">Could not load: '+esc(e&&e.code||e)+'</div>'})}
+function coInvite(){var e=String((document.getElementById('co_em')||{}).value||'').trim().toLowerCase();if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(e)){err('Type a valid email');return}
+  var o={cid:CID,role:'manager',by:UID,at:Date.now()};
+  DB.collection('invites').doc(e).set(Object.assign({cname:CNAME},o)).then(function(){return DB.collection('companies/'+CID+'/invites').doc(e).set(o)}).then(function(){document.getElementById('co_em').value='';err('Invite saved for '+e,'#2f9e5b',3000);coList()},function(x){err('Could not invite: '+(x&&x.code||x))})}
+function coUninvite(e){DB.collection('invites').doc(e).delete().catch(function(){}).then(function(){return DB.collection('companies/'+CID+'/invites').doc(e).delete()}).then(coList,function(x){err('Could not cancel: '+(x&&x.code||x))})}
+function coRemove(u){if(!confirm('Remove this person from the company?'))return;DB.collection('companies/'+CID+'/members').doc(u).delete().then(function(){coList()},function(x){err('Could not remove: '+(x&&x.code||x))})}
+function coCopyRules(){var t=CO_RULES;try{navigator.clipboard.writeText(t).then(function(){err('Rules copied','#2f9e5b',2000)},function(){coSel()})}catch(e){coSel()}}
+function coSel(){var a=document.getElementById('co_r');if(a){a.focus();a.select();err('Select all and copy','#d2691e',3000)}}
+window.teamOpen=teamOpen;window.coInvite=coInvite;window.coUninvite=coUninvite;window.coRemove=coRemove;window.coCopyRules=coCopyRules;
+(function(){var b=document.getElementById('tem');if(b)b.onclick=teamOpen})();
 
 var SUB=0;function suBoot(){suApply();if(!(RO&&RO.f&&RO.f.cfg&&RO.f.cfg.done)&&!SUB){SUB=1;setTimeout(function(){suOpen(1)},900)}}window.suBoot=suBoot;
 </script>
