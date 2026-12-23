@@ -11,7 +11,7 @@
 <html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8">
-<title>Gangahoria v6</title>
+<title>Gangahoria v7</title>
 <script>try{var _t=localStorage.getItem("gv1_theme");if(_t==="light"||_t==="dark")document.documentElement.setAttribute("data-theme",_t)}catch(e){}try{var _g=localStorage.getItem("gv1_glass");if(_g!=="0")document.documentElement.classList.add("glass");if(_g==="2")document.documentElement.classList.add("drift")}catch(e){}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
@@ -383,14 +383,14 @@ td.out{cursor:pointer}td.out1{background:url("data:image/svg+xml,%3Csvg xmlns='h
 </head>
 <body>
 <header>
-<div class="top"><button id="pv">‹</button><div><b id="ttl"></b><div class="vb">Gangahoria v6</div></div><button id="nx">›</button></div>
+<div class="top"><button id="pv">‹</button><div><b id="ttl"></b><div class="vb">Gangahoria v7</div></div><button id="nx">›</button></div>
 <div class="pal" id="pal"></div>
 <div class="hint" id="hst"><span id="st">…</span></div><button id="thm" type="button" aria-label="Dark / light"></button><button id="gls" type="button" aria-label="Glass on / off">◇</button><div id="bkn" class="hint" style="display:none;color:#d2691e"></div>
 </header>
 <div class="w"><table id="tb"></table></div><div id="dash"></div><div id="rv" style="display:none"></div><div id="pgr" class="pgx" style="display:none"></div><div id="pgm" class="pgx" style="display:none"></div>
 <div class="bar" id="tbar"><button id="un" disabled style="opacity:.4">↶ Undo</button><button id="bk">⬇ Backup</button><button id="pd">Month PDF</button><button id="p2">Overtime PDF</button><button id="mm" style="display:none">📊 Monthly</button><button id="tem">👥 Team</button><button id="sad" style="display:none">⭐ Super admin</button><button id="fx">🗂 Create form</button><button id="nm">Names</button><button id="cb">Contacts</button><button id="rc">📒 Roll-call</button><button id="rp">📥 Shift report</button><button id="fu">📊 Follow-up</button><button id="al">🗓 Client archive</button><button id="ar">🔒 Archive</button><button id="xl">📗 Excel</button><button id="tr">📋 Track forms</button><button id="py">💰 Payroll</button><button id="hs">📲 Home Screen</button><button id="tbs">✎ Arrange icons</button><button id="tbr">↺ Original order</button><div id="tbh" style="display:none">Tap one icon, then tap another to swap them. Tap “Done” when finished.</div></div>
 <div id="er"></div><div id="sh"></div><nav id="tab"><button data-t="today"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></i>Today</button><button data-t="roster"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 10h18"/><path d="M8 14h2M14 14h2M8 17h2"/></svg></i>Roster</button><button data-t="reports"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M7 21h10a2 2 0 002-2V9l-6-6H7a2 2 0 00-2 2v14a2 2 0 002 2z"/><path d="M13 3v6h6M9 14h6M9 17h4"/></svg></i>Reports</button><button data-q="rc"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="4" width="14" height="17" rx="2.5"/><path d="M9 4V3h6v1M9 11l1.5 1.5L14 9M9 17h6"/></svg></i>Roll-call</button><button data-t="more"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="19" cy="12" r="1.6"/></svg></i>More</button></nav>
-<div id="lg"><div><b>Gangahoria v6</b><div class="dsg">Designed by Khalid Naguib</div><p>Sign in with Google to open your shift sheets.<br>تسجيل الدخول للوصول إلى البيانات</p><button id="lgb" disabled>Loading…</button><div id="lgm"></div></div></div>
+<div id="lg"><div><b>Gangahoria v7</b><div class="dsg">Designed by Khalid Naguib</div><p>Sign in with Google to open your shift sheets.<br>تسجيل الدخول للوصول إلى البيانات</p><button id="lgb" disabled>Loading…</button><div id="lgm"></div></div></div>
 <script>
 var $=function(i){return document.getElementById(i)};
 var K=[["D","نهاري"],["N","ليلي"],["DS","تطبيق"],["V","إجازة"],["Z","مرضي"],["C","عارضة"],["A","غياب"],["S","طبي"],["SM","راحه تبديل ورديه"],["VDS","راحه بدل تطبيق"],["CG","منحه عميل"]];
@@ -3505,9 +3505,9 @@ function cToday(){
   var D=days(),TK=key(bizNow()),ks=D.map(key);
   if(ks.indexOf(TK)<0)return card('today','Today','<div class="lb">Today is outside the period you are viewing. Use ‹ › above to go back to the current period.</div>');
   var L=attn(TK),un=L.un;
-  var ch=K.filter(function(k){return nlOf(L,k[0]).length||k[0]=='D'||k[0]=='N'||k[0]=='DS'}).map(function(k){return chip(L,k[0],TK)}).join('');
+  var ch=K.filter(function(k){return nlOf(L,k[0]).length||k[0]=='D'||k[0]=='N'||k[0]=='DS'||(k[0]=='E'&&n3on())}).map(function(k){return chip(L,k[0],TK)}).join('');
   var E1=emps(),pn=function(S){var x=(L.pk||{})[S]||{},f=function(i){var q=E1.filter(function(z){return z.id==i})[0];return q?sn(q.n):''};return [x.m?'Manager '+f(x.m):'',x.s?'Supervisor '+f(x.s):''].filter(Boolean).join(' · ')||'—'};
-  var h='<div class="dg">'+ch+'</div><div class="lb dsm">Day · '+esc(pn('D'))+'<br>Night · '+esc(pn('N'))+'</div><div class="lb dsm dhelp">Tap a box to see the names · guards (فرد) only · D and N = guards on the ground in that shift, a DS (day + night on the same date) counts in both · DS = how many did a double shift</div>';
+  var h='<div class="dg">'+ch+'</div><div class="lb dsm">'+shNm('D')+' · '+esc(pn('D'))+(n3on()?'<br>'+shNm('E')+' · '+esc(pn('E')):'')+'<br>'+shNm('N')+' · '+esc(pn('N'))+'</div><div class="lb dsm dhelp">Tap a box to see the names · guards (فرد) only · D, N (and E with 3 shifts) = guards on the ground in that shift, a DS (day + night on the same date) counts in both · DS = how many did a double shift</div>';
   h+=un.length?'<div class="dh">Not marked yet · '+un.length+'</div><div class="dpw">'+un.map(pill).join('')+'</div>':'<div class="dok">✓ Everyone is marked today</div>';
   var d=bizNow();return card('today','Today · '+d.toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long'}),h)}
 /* v185: black OUT squares left on a day with no 5 A in a row before it (for example the A was removed later) */
@@ -3544,31 +3544,34 @@ function cPay(){
 function cQuick(){
   var q=[['pd','📄','Month PDF'],['p2','⏱','Overtime PDF'],['bk','⬇','Backup'],['fx','🗂','Create form'],['xl','📗','Excel'],['tr','📋','Track forms'],['rc','📒','Roll-call'],['fu','📊','Follow-up']];
   return card('quick','Quick actions','<div class="dqg">'+q.map(function(x){return '<button data-q="'+x[0]+'"><b>'+x[1]+'</b>'+x[2]+'</button>'}).join('')+'</div>')}
-function shOf(sh){var dk=key(bizNow());return{sh:sh,sk:sh=='D'?'d':'n',dk:dk,k:dk+'_'+sh}}
-function ssNow(){var h=new Date().getHours();return shOf((h>=8&&h<20)?'D':'N')}
+function n3on(){return !!suC().n3}
+function shNm(sh,lc){var c=suC();if(c.n3)return sh=='D'?c.s1[0]:sh=='E'?c.s2[0]:c.s3[0];return sh=='D'?(lc?'day':'Day'):(lc?'night':'Night')}/* v7: shift names (3 shifts use the names from Site setup) */
+function shOf(sh){var dk=key(bizNow());return{sh:sh,sk:sh=='D'?'d':sh=='E'?'e':'n',dk:dk,k:dk+'_'+sh}}
+function shHr(){return window.BIZH||8}
+function ssNow(){var h=new Date().getHours();if(n3on()){var q=Math.floor((((h-shHr())%24)+24)%24/8);return shOf(['D','E','N'][q])}return shOf((h>=8&&h<20)?'D':'N')}
 var TC={};
 function cellsFor(dk){if(dayKeys().indexOf(dk)>=0)return cells;var d=new Date(dk+'T12:00:00'),p=pidOf(d);if(TC.p==p)return TC.c;
   if(TC.w!=p){TC.w=p;cellsOf(d).then(function(c){TC={p:p,c:c};dashRender()},function(){TC.w=null})}return null}
 function gv(C,id,k){return (C&&C[id+'_'+k])||''}
 /* v186: the supervisor who ran the shift in the bot (card code of the first record's supervisor) */
 function botSupId(dk,S){var b=BOTC&&BOTC[dk];if(!b||!b.d)return'';var R=Object.keys(b.d).map(function(k){return b.d[k]}).filter(function(p){return p&&p.sh==S});if(!R.length)return'';R.sort(function(a,c){return(a.at||0)-(c.at||0)});var sc=String(R[0].byc||'').replace(/\D/g,'');if(!sc)return'';var id='';Object.keys(RO.c||{}).forEach(function(i){if(String((RO.c[i]||{}).k||'').replace(/\D/g,'')==sc)id=i});return id}
-function attn(dk){var L={D:[],N:[],un:[]},C=cellsFor(dk);if(!C){L.wait=1;return L}
+function attn(dk){var L={D:[],N:[],E:[],un:[]},C=cellsFor(dk);if(!C){L.wait=1;return L}
   var AC=(RO.f||{}).act||{},ad=AC[dk+'_d']||'',an=AC[dk+'_n']||'';L.ad=ad;L.an=an;
   /* v186: in each shift ONE manager and ONE supervisor are counted as such; any other manager or supervisor on duty counts with the guards */
-  var E0=emps(),pick={D:{m:'',s:''},N:{m:'',s:''}};
-  ['D','N'].forEach(function(S){var cm=[],cs=[];E0.forEach(function(e){if(e.g>1||jBef(e.id,dk))return;var c=gv(C,e.id,dk);if(!c)return;var on=S=='D'?(c=='D'||c=='DS'):(c=='N'||c=='DS');if(on)(e.g==0?cm:cs).push(e)});
-    var ids=cs.map(function(e){return e.id}),ac=S=='D'?ad:an,bs=botSupId(dk,S),s0='';
-    if(bs&&ids.indexOf(bs)>=0)s0=bs;else if(ac&&ids.indexOf(ac)>=0)s0=ac;else{var rk=cs.filter(function(e){return String(e.r||'').indexOf(S=='D'?'نهار':'ليل')>=0});s0=rk.length?rk[0].id:(cs.length?cs[0].id:'')}
+  var E0=emps(),pick={D:{m:'',s:''},N:{m:'',s:''},E:{m:'',s:''}};
+  (n3on()?['D','N','E']:['D','N']).forEach(function(S){var cm=[],cs=[];E0.forEach(function(e){if(e.g>1||jBef(e.id,dk))return;var c=gv(C,e.id,dk);if(!c)return;var on=S=='D'?(c=='D'||c=='DS'):S=='E'?c=='E':(c=='N'||c=='DS');if(on)(e.g==0?cm:cs).push(e)});
+    var ids=cs.map(function(e){return e.id}),ac=S=='D'?ad:S=='E'?'':an,bs=botSupId(dk,S),s0='';
+    if(bs&&ids.indexOf(bs)>=0)s0=bs;else if(ac&&ids.indexOf(ac)>=0)s0=ac;else{var rk=cs.filter(function(e){return String(e.r||'').indexOf(S=='D'?'نهار':S=='E'?'مساء':'ليل')>=0});s0=rk.length?rk[0].id:(cs.length?cs[0].id:'')}
     pick[S]={m:cm.length?cm[0].id:'',s:s0}});L.pk=pick;
-  emps().forEach(function(e){if(jBef(e.id,dk))return;var c=gv(C,e.id,dk);if(!c){if(!nmk(e.id,dk))L.un.push(e);return}if(e.g<2&&[pick.D,pick.N].some(function(q){return q.m==e.id||q.s==e.id}))return;/* guards (فرد) only; the one manager and the one supervisor of the shift are not guards, any other supervisor or manager on duty is counted with the guards (v186) */
+  emps().forEach(function(e){if(jBef(e.id,dk))return;var c=gv(C,e.id,dk);if(!c){if(!nmk(e.id,dk))L.un.push(e);return}if(e.g<2&&[pick.D,pick.N,pick.E].some(function(q){return q.m==e.id||q.s==e.id}))return;/* guards (فرد) only; the one manager and the one supervisor of the shift are not guards, any other supervisor or manager on duty is counted with the guards (v186) */
     if(c=='DS'&&(e.id==ad||e.id==an)){}else (L['c_'+c]=L['c_'+c]||[]).push(e);
-    var sg=(e.g==3||(e.g<2&&c=='N'))?'N':'D';(L[sg+':'+c]=L[sg+':'+c]||[]).push(e);
-    if((c=='D'||c=='DS')&&(e.id!=ad||e.g<2))L.D.push(e);if((c=='N'||c=='DS')&&(e.id!=an||e.g<2))L.N.push(e)});return L}
-function nlOf(L,c){return c=='D'||c=='N'||c=='un'?L[c]:c.indexOf(':')>0?(L[c]||[]):(L['c_'+c]||[])}
-function chip(L,c,dk){var n=L.wait?'…':nlOf(L,c).length,cc=c.split(':').pop();return '<div class="dc '+(c=='un'?'X':cc)+(n===0?' z0':'')+'" data-nl="'+c+'" data-dk="'+dk+'"><b>'+n+'</b><span>'+(c=='un'?'Not marked':kd(cc))+'</span></div>'}
+    var sg=(e.g==4||c=='E')?'E':(e.g==3||(e.g<2&&c=='N'))?'N':'D';(L[sg+':'+c]=L[sg+':'+c]||[]).push(e);
+    if((c=='D'||c=='DS')&&(e.id!=ad||e.g<2))L.D.push(e);if((c=='N'||c=='DS')&&(e.id!=an||e.g<2))L.N.push(e);if(c=='E')L.E.push(e)});return L}
+function nlOf(L,c){return c=='D'||c=='N'||c=='E'||c=='un'?L[c]:c.indexOf(':')>0?(L[c]||[]):(L['c_'+c]||[])}
+function chip(L,c,dk){var n=L.wait?'…':nlOf(L,c).length,cc=c.split(':').pop();return '<div class="dc '+(c=='un'?'X':cc)+(n===0?' z0':'')+'" data-nl="'+c+'" data-dk="'+dk+'"><b>'+n+'</b><span>'+(c=='un'?'Not marked':(cc=='E'&&c=='E'&&kd('E')==kd('D'))?'E':kd(cc))+'</span></div>'}
 function nlOpen(c,dk){var L=attn(dk),a=nlOf(L,c),G0=lay(),d=new Date(dk+'T12:00:00');
-  var t=(c=='un'?'Not marked':c=='D'?'Guards in the day shift (D)':c=='N'?'Guards in the night shift (N)':c.indexOf(':')>0?(c[0]=='D'?'Day':'Night')+' shift guards · '+kd(c.slice(2)):kd(c))+' · '+a.length;
-  var h='<b>'+t+'</b><div class="lb" style="font-size:12px;margin:4px 0 6px">'+d.toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long'})+(c=='D'||c=='N'?' · guards on the ground, a DS (day + night) counts in both':c=='un'?'':' · guards only')+'</div>';
+  var t=(c=='un'?'Not marked':c=='D'?'Guards in the day shift (D)':c=='N'?'Guards in the night shift (N)':c=='E'?'Guards in the '+shNm('E',1)+' shift (E)':c.indexOf(':')>0?shNm(c[0])+' shift guards · '+kd(c.slice(2)):kd(c))+' · '+a.length;
+  var h='<b>'+t+'</b><div class="lb" style="font-size:12px;margin:4px 0 6px">'+d.toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long'})+(c=='D'||c=='N'||c=='E'?' · guards on the ground, a DS (day + night) counts in both':c=='un'?'':' · guards only')+'</div>';
   var ax=(c=='D'||c=='DS')?L.ad:'',ay=(c=='N'||c=='DS')?L.an:'';[[ax,'day'],[ay,'night']].forEach(function(q){var p=q[0]&&pinfo(q[0]);if(p)h+='<div class="lb" style="font-size:12px;margin:-2px 0 6px;color:#d2691e">Not counted: '+esc(ppNm(p[0][0],3))+' is acting supervisor (قائم بالعمل) in the '+q[1]+' shift</div>'});
   var C=cellsFor(dk);h+=a.length?a.map(function(e){var cc=gv(C,e.id,dk);return '<div class="rr" data-go="'+esc(e.id)+'" style="cursor:pointer"><span>'+esc(ppNm(e.n,3))+(cc&&cc!=c?' <span class="lb">('+kd(cc)+')</span>':'')+'</span><span class="lb" style="font-size:12px">'+esc(G0[e.g][0])+' ›</span></div>'}).join(''):'<div class="rr">Nobody</div>';
   sheet(h+'<div class="bar"><button data-a="x">Close</button></div>')}
@@ -3587,14 +3590,15 @@ function memoStat(dk){var rd=new Date().getHours()<(window.BIZH||8)?key(new Date
 function shBlock(sh,cur){
   var N=shOf(sh),f=RO.f||{},ss=(f.ss||{})[N.k]||{},tm=((f.tm||{})[N.dk+'_'+N.sk]||{}).p||{},ap=(f.ap||{})[N.dk+'_'+N.sk]||{};
   var mm7=memoStat(key(bizNow())),st=[[1,'📥','Shift report from WhatsApp',!!(f.rpt||{})[N.k]],[9,'🤖','Read the bot report',!!ss.b],[2,'📒','Check ASSC daily\'s report',!!ss.c],[3,'🕘','LMD Daily reports',Object.keys(tm).length>0],[4,'✅','Approve',!!(ap.m&&ap.s)],[5,'📤','Send to ASSC',!!ss.s],[6,'📊','Follow-up',!!ss.u],[7,'📝','Today\'s Memos approved & sent'+mm7.t,mm7.ok]];
-  if(sh=='N')st=st.filter(function(x){return x[0]!=6});/* the day shift follow-up covers the night */
+  if(sh!='D')st=st.filter(function(x){return x[0]!=6});/* the day shift follow-up covers the other shifts */
+  if(sh=='E')st=st.filter(function(x){return x[0]==1||x[0]==9||x[0]==7});/* v7: the evening shift has no roll-call form yet: report, bot report and memos only */
   if(sh=='D'){var fwd=new Date(N.dk+'T12:00:00').getDay();if(fwd==5||fwd==6)st=st.filter(function(x){return x[0]!=6})}/* no follow-up on Friday and Saturday */
   var bz=bizNow(),lastD=new Date(bz.getFullYear(),bz.getMonth()+1,0).getDate()==bz.getDate();
   if(lastD)st.push([8,'📊','LMD Monthly',!!((f.mmd||{})[bz.getFullYear()+'-'+pad(bz.getMonth()+1)])]);
   var NS=st.length,dn=st.filter(function(x){return x[3]}).length,L=attn(N.dk),op=cur?SSO[sh]!==0:SSO[sh]===1;
-  var h='<div class="shb'+(cur?' cur':'')+'"><div class="shh"><b>'+(sh=='D'?'☀️ Day shift':'🌙 Night shift')+(cur?' <span class="now">NOW</span>':'')+'</b><span class="lb">'+dn+' of '+NS+' steps done</span></div>';
+  var h='<div class="shb'+(cur?' cur':'')+'"><div class="shh"><b>'+(n3on()?(sh=='D'?'☀️ ':sh=='E'?'🌆 ':'🌙 ')+esc(shNm(sh)):(sh=='D'?'☀️ Day shift':'🌙 Night shift'))+(cur?' <span class="now">NOW</span>':'')+'</b><span class="lb">'+dn+' of '+NS+' steps done</span></div>';
   /* own shift attendance + every other code used by this shift's guards (shown only when someone has it) */
-  var cs=[sh];K.forEach(function(k){var c=k[0];if(c=='D'||c=='N')return;if(c=='DS'&&sh=='D')return;/* DS = day + night on the same date: shown in the night shift only */if(c=='CG'&&sh!='D')return;var key0=c=='DS'?'DS':sh+':'+c;if(!L.wait&&nlOf(L,key0).length)cs.push(key0)});
+  var cs=[sh];K.forEach(function(k){var c=k[0];if(c=='D'||c=='N'||c=='E')return;if(c=='DS'&&sh=='D')return;/* DS = day + night on the same date: shown in the night shift only */if(c=='CG'&&sh!='D')return;var key0=c=='DS'?'DS':sh+':'+c;if(!L.wait&&nlOf(L,key0).length)cs.push(key0)});
   h+='<div class="dg" style="margin-top:8px">'+cs.map(function(c){return chip(L,c,N.dk)}).join('')+'</div>';
   h+='<div class="pg" style="margin:10px 0 4px"><i style="width:'+Math.round(dn/NS*100)+'%"></i></div>';
   if(op){st.forEach(function(x){h+='<div class="rr ss" data-ss="'+x[0]+'" data-sh="'+sh+'" style="cursor:pointer"><span>'+x[1]+' '+x[2]+'</span><b style="color:'+(x[3]?'#16a34a':'var(--mu)')+';font-size:20px">'+(x[3]?'✓':'○')+'</b></div>'});
@@ -3603,12 +3607,12 @@ function shBlock(sh,cur){
   h+='<div class="shx" data-sx="'+sh+'">'+(op?'Hide the '+NS+' steps ▲':'Show the '+NS+' steps ▼')+'</div></div>';
   return h}
 function cShift(){var c=ssNow().sh,d=bizNow();
-  return card('shift','Shift start · '+d.toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short'}),shBlock(c,1)+shBlock(c=='D'?'N':'D',0)+'<div class="lb dsm dhelp">The day shift has 8 steps and the night shift has 7 (no follow-up, the day shift one covers it): read the WhatsApp report, read the 🤖 bot report, check the ASSC daily’s report, fill the LMD Daily reports, approve, send to ASSC, the follow-up, and today’s memos approved and sent (only memos dated today). On the last day of the month there is one more step: LMD Monthly (it ticks when the month’s PDF is saved). “4 of 8” means 4 steps are done (7 for the night shift). The shift on top (NOW) switches at 9:00 am and 9:00 pm.</div>')}
+  return card('shift','Shift start · '+d.toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short'}),shBlock(c,1)+(n3on()?['D','E','N'].filter(function(x){return x!=c}).map(function(x){return shBlock(x,0)}).join(''):shBlock(c=='D'?'N':'D',0))+'<div class="lb dsm dhelp">'+(n3on()?'With 3 shifts the evening shift shows only the report, bot report and memos steps. The shift on top (NOW) switches at the start time of each shift. ':'')+'The day shift has 8 steps and the night shift has 7 (no follow-up, the day shift one covers it): read the WhatsApp report, read the 🤖 bot report, check the ASSC daily’s report, fill the LMD Daily reports, approve, send to ASSC, the follow-up, and today’s memos approved and sent (only memos dated today). On the last day of the month there is one more step: LMD Monthly (it ticks when the month’s PDF is saved). “4 of 8” means 4 steps are done (7 for the night shift). The shift on top (NOW) switches at 9:00 am and 9:00 pm.</div>')}
 function botRead(sh){var N=shOf(sh);if(!DB||!UID){err('Not connected');return}
   DB.collection(DCOL()).doc('bot-'+N.dk).get().then(function(q){var d=q.exists?((q.data()||{}).i||{}):{},map={};Object.keys(RO.c||{}).forEach(function(id){var k=String((RO.c[id]||{}).k||'').replace(/\D/g,'');map[k||id]=id});
     var L=[];Object.keys(d).forEach(function(k){var e=d[k];if(!e||e.sh!=N.sh||e.st||!e.post)return;var cd=String(e.code),id=map[cd]||(pinfo(cd)?cd:null),i=id?pinfo(id):null;L.push((i?sn(i[0][0]):esc(String(e.code)))+' — '+esc(tmBotPost(e.post)))});
     ssSet(N.k,{b:1});
-    sheet('<b>🤖 Bot report</b><div class="lb" style="margin:6px 0">'+(N.sh=='D'?'Day':'Night')+' shift · '+N.dk+'</div>'+(L.length?'<div class="lb">'+L.length+' guard(s) posted through the bot</div>'+L.map(function(t){return'<div class="rr"><span>'+t+'</span></div>'}).join('')+'<div class="lb" style="margin-top:6px">These posts appear automatically in the LMD Daily reports.</div>':'<div class="lb">No bot posts for this shift yet.</div>')+'<div class="bar"><button onclick="ssOpen(\''+N.sk+'\',\'t\')">Open Daily reports</button><button data-a="x">Close</button></div>');dashRender()},function(){err('Could not read the bot report')})}
+    sheet('<b>🤖 Bot report</b><div class="lb" style="margin:6px 0">'+shNm(N.sh)+' shift · '+N.dk+'</div>'+(L.length?'<div class="lb">'+L.length+' guard(s) posted through the bot</div>'+L.map(function(t){return'<div class="rr"><span>'+t+'</span></div>'}).join('')+'<div class="lb" style="margin-top:6px">These posts appear automatically in the LMD Daily reports.</div>':'<div class="lb">No bot posts for this shift yet.</div>')+'<div class="bar"><button onclick="ssOpen(\''+N.sk+'\',\'t\')">Open Daily reports</button><button data-a="x">Close</button></div>');dashRender()},function(){err('Could not read the bot report')})}
 function ssOpen(m,f){window.RCPRE={m:m,f:f};var b=$('rc');if(b)b.click()}
 var SSB={img:null,pdf:null};
 function ssPrep(){
@@ -3635,15 +3639,15 @@ function cRecent(){
     h+='<div class="rr"><span>'+(i?sn(i[0][0]):esc(id))+' <span class="lb">· '+fd(dt).slice(0,5)+'</span></span><span><b>'+kd(ov)+' → '+kd(nv)+'</b>'+(ks.length>1?' <span class="lb">+'+(ks.length-1)+'</span>':'')+'</span></div>'});
   return card('recent','Last changes',h+'<div class="bar" style="padding:10px 0 0"><button data-q="un">↶ Undo last</button></div>')}
 /* ===== Assistant (text only): follows LMD-web-policy.md section 7. Warns and suggests; never changes data. ===== */
-function asEl(){var n=new Date(),h=n.getHours(),N=ssNow();return N.sh=='D'?h-8:(h>=20?h-20:h+4)}
-function asPrev(){var N=ssNow(),b=bizNow();if(N.sh=='N'){return{sh:'D',sk:'d',dk:N.dk}}var p=new Date(b.getFullYear(),b.getMonth(),b.getDate()-1);return{sh:'N',sk:'n',dk:key(p)}}
+function asEl(){var n=new Date(),h=n.getHours(),N=ssNow();if(n3on())return(((h-shHr())%24)+24)%24%8;return N.sh=='D'?h-8:(h>=20?h-20:h+4)}
+function asPrev(){var N=ssNow(),b=bizNow();if(n3on()){if(N.sh=='E')return{sh:'D',sk:'d',dk:N.dk};if(N.sh=='N')return{sh:'E',sk:'e',dk:N.dk};var p3=new Date(b.getFullYear(),b.getMonth(),b.getDate()-1);return{sh:'N',sk:'n',dk:key(p3)}}if(N.sh=='N'){return{sh:'D',sk:'d',dk:N.dk}}var p=new Date(b.getFullYear(),b.getMonth(),b.getDate()-1);return{sh:'N',sk:'n',dk:key(p)}}
 function asDis(){try{var o=JSON.parse(localStorage.getItem('gv1_asdis')||'{}');return o}catch(e){return{}}}
 function asDisSet(dk,id){try{var o={};o[dk]=(asDis()[dk]||[]).concat([id]);localStorage.setItem('gv1_asdis',JSON.stringify(o))}catch(e){}}
 function asList(all){
   var W=[],N=ssNow(),f=RO.f||{},el=asEl(),hr=new Date().getHours(),quiet=false,E=emps(),D=days(),TK=N.dk;
   function add(id,lv,t,go){W.push({id:id,lv:lv,t:t,go:go||''})}
   /* 1 shift report not applied */
-  if(el>=1&&!(f.rpt||{})[N.k])add('rp','n','The '+(N.sh=='D'?'day':'night')+' shift started '+el+' hour'+(el>1?'s':'')+' ago and its report is not applied yet.','rp');
+  if(el>=1&&!(f.rpt||{})[N.k])add('rp','n','The '+shNm(N.sh,1)+' shift started '+el+' hour'+(el>1?'s':'')+' ago and its report is not applied yet.','rp');
   /* 2 not everyone marked */
   if(el>=2){var un=0;E.forEach(function(e){if(!jBef(e.id,TK)&&!get(e.id,TK)&&!nmk(e.id,TK))un++});if(un)add('un','n',un+' '+(un>1?'people have':'person has')+' no status today.','tab:roster')}
   /* 2b planned leave starts today */
@@ -3662,8 +3666,8 @@ function asList(all){
   if(fo)add('fo','n',fo+' form'+(fo>1?'s are':' is')+' not returned after 3 days or more.','tr');
   /* 6 and 7 earlier shift not approved / not sent */
   var P=asPrev(),pap=(f.ap||{})[P.dk+'_'+P.sk]||{},pss=(f.ss||{})[P.dk+'_'+P.sh]||{},pdn=pap.m&&pap.s;
-  if(!pdn)add('pa','n','The '+(P.sh=='D'?'day':'night')+' shift is finished and its roll-call is not approved yet.','rc');
-  else if(!pss.s)add('ps','n','The '+(P.sh=='D'?'day':'night')+' shift is approved but not sent to ASSC yet.','rc');
+  if(!pdn)add('pa','n','The '+shNm(P.sh,1)+' shift is finished and its roll-call is not approved yet.','rc');
+  else if(!pss.s)add('ps','n','The '+shNm(P.sh,1)+' shift is approved but not sent to ASSC yet.','rc');
   var cap=(f.ap||{})[N.dk+'_'+N.sk]||{};if(cap.m&&cap.s&&!((f.ss||{})[N.k]||{}).s)add('cs','n','This shift is approved but not sent yet.','shift');
   /* memo watch */
   var mA=0,mD=0;(RO.fm||[]).forEach(function(e){if((e.t!='exc'&&e.t!='memo')||!pinfoG(e))return;if(e.s=='signed'&&!e.tr)mA++;else if(e.s!='signed'){var dd2=new Date(String(e.d||'')+'T12:00:00');if(!isNaN(dd2)&&(bizNow()-dd2)>=864e5)mD++}});
@@ -3696,8 +3700,8 @@ function asList(all){
   (f.mem||[]).forEach(function(x,i){var m=String(x.t||'').match(/(\d{1,2})[\/\-](\d{1,2})(?:[\/\-](\d{2,4}))?/);if(m&&+m[1]==b.getDate()&&+m[2]==b.getMonth()+1&&(!m[3]||(+m[3])%100==b.getFullYear()%100))add('m'+i,'n','Reminder: '+x.t,'ask')});
   var dis=all?[]:(asDis()[TK]||[]);
   return W.filter(function(w){return dis.indexOf(w.id)<0&&(!quiet||w.lv=='i')}).sort(function(a,b2){return(a.lv=='i'?0:1)-(b2.lv=='i'?0:1)})}
-function asSum(){var N=ssNow(),L=aDay(N.dk),n=N.sh=='D'?L.D.length:L.N.length,M=memoStat(key(bizNow()));
-  return(N.sh=='D'?'☀️ Day shift':'🌙 Night shift')+': '+n+' guard'+(n==1?'':'s')+' on the ground · '+L.un.length+' not marked'+(M.n?' · memos '+M.c+'/'+M.n+' sent':'')}
+function asSum(){var N=ssNow(),L=aDay(N.dk),n=N.sh=='D'?L.D.length:N.sh=='E'?L.E.length:L.N.length,M=memoStat(key(bizNow()));
+  return(n3on()?(N.sh=='D'?'☀️ ':N.sh=='E'?'🌆 ':'🌙 ')+shNm(N.sh):N.sh=='D'?'☀️ Day shift':'🌙 Night shift')+': '+n+' guard'+(n==1?'':'s')+' on the ground · '+L.un.length+' not marked'+(M.n?' · memos '+M.c+'/'+M.n+' sent':'')}
 function asTom(){if(new Date().getHours()<17)return'';var b=bizNow(),tk=key(new Date(b.getFullYear(),b.getMonth(),b.getDate()+1));if(days().map(key).indexOf(tk)<0)return'';
   var L=aDay(tk),off=[].concat(L.c.V||[],L.c.VDS||[],L.c.Z||[],L.c.C||[],L.c.S||[],L.c.SM||[],L.c.A||[]),ex=emps().filter(function(e){return exAny(e.id)==tk}),nm=function(a){return a.slice(0,3).map(function(e){return ppNm(e.n,2)}).join(', ')+(a.length>3?' +'+(a.length-3):'')};
   var t='Tomorrow ('+aDs(tk)+'): '+(L.D.length+L.N.length?'D '+L.D.length+' · N '+L.N.length:'not marked yet')+(off.length?' · off: '+nm(off):'')+(ex.length?' · exclusion starts: '+nm(ex):'');return t}
@@ -3767,7 +3771,7 @@ function aDate(q){var b=bizNow(),D=days().map(key),k=key(b),m;
   else if((m=q.match(/(\d{1,2})(?:st|nd|rd|th)\b/))||(m=q.match(/يوم (\d{1,2})\b/))){var f2=D.filter(function(x){return +x.split('-')[2]==+m[1]});k=f2[0]||'x'}
   return k}
 function aNames(a,n){n=n||30;if(!a.length)return'—';return a.slice(0,n).map(function(e){return'<span data-ago="'+esc(e.id)+'" style="color:var(--ac);cursor:pointer">'+esc(ppNm(e.n,2))+'</span>'}).join(' · ')+(a.length>n?' · +'+(a.length-n):'')}
-function aDay(k){var L={D:[],N:[],un:[],c:{}};emps().forEach(function(e){if(jBef(e.id,k))return;var c=get(e.id,k);if(!c){if(!nmk(e.id,k))L.un.push(e);return}(L.c[c]=L.c[c]||[]).push(e);if(e.g<2)return;if(c=='D'||c=='DS')L.D.push(e);if(c=='N'||c=='DS')L.N.push(e)});return L}
+function aDay(k){var L={D:[],N:[],E:[],un:[],c:{}};emps().forEach(function(e){if(jBef(e.id,k))return;var c=get(e.id,k);if(!c){if(!nmk(e.id,k))L.un.push(e);return}(L.c[c]=L.c[c]||[]).push(e);if(e.g<2)return;if(c=='D'||c=='DS')L.D.push(e);if(c=='N'||c=='DS')L.N.push(e);if(c=='E')L.E.push(e)});return L}
 function aRow(id){try{return pyRows().filter(function(r){return r.id==id})[0]}catch(e){return null}}
 function aDs(k){return new Date(k+'T12:00:00').toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short'})}
 var A_HELP=['Memos not sent','الرقم القومي أحمد','Who is not marked?','Night shift today','Day shift yesterday','Absences this period','Who is OUT?','Payroll total','Forms not returned','What is pending?','Notes','مين غايب النهارده؟','مرتب أحمد'];
@@ -3900,7 +3904,7 @@ SQ.remind=[[880,.12,'sine',.18,0],[880,.12,'sine',.18,.2],[1175,.22,'sine',.2,.4
 var BOTC={},BOTALL=false,BOTDF=[],BOTDK='';
 function botLoad(dk){var b=BOTC[dk];if(b&&(b.loading||Date.now()-b.t<60000))return;BOTC[dk]=Object.assign({},b,{loading:1});if(!DB||!UID){BOTC[dk]={t:Date.now(),d:null,err:1};return}
   DB.collection(DCOL()).doc('bot-'+dk).get().then(function(q){BOTC[dk]={t:Date.now(),d:q.exists?((q.data()||{}).i||{}):null}},function(){BOTC[dk]={t:Date.now(),d:null,err:1}}).then(function(){try{dashRender()}catch(e){}})}
-function cBot(){var N=ssNow(),dk=N.dk,sh=N.sh,t='Bot report · '+(sh=='D'?'Day':'Night');botLoad(dk);var b=BOTC[dk];
+function cBot(){var N=ssNow(),dk=N.dk,sh=N.sh,t='Bot report · '+shNm(sh);botLoad(dk);var b=BOTC[dk];
   if(!b||(b.loading&&!b.d))return card('bot',t,'<div class="lb">Reading…</div>');
   var d=b.d||{},R=Object.keys(d).map(function(k){return d[k]}).filter(function(p){return p&&p.sh==sh});
   if(!R.length)return card('bot',t,'<div class="lb">'+(b.err?'Could not read the bot report.':'No report from the bot yet for this shift.')+'</div>');
