@@ -11,7 +11,7 @@
 <html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8">
-<title>Gangahoria v11</title>
+<title>Gangahoria v12</title>
 <script>try{var _t=localStorage.getItem("gv1_theme");if(_t==="light"||_t==="dark")document.documentElement.setAttribute("data-theme",_t)}catch(e){}try{var _g=localStorage.getItem("gv1_glass");if(_g!=="0")document.documentElement.classList.add("glass");if(_g==="2")document.documentElement.classList.add("drift")}catch(e){}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
@@ -36,7 +36,7 @@ button{padding:8px 12px;border-radius:10px;border:1px solid var(--bd);background
 .pal button span{display:block;font-size:9px;font-weight:400}
 .pal button.D:not(.s){color:#9a6a00}
 .pal button.s{background:var(--cc);color:var(--ct);box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--tx)}
-.D{--cc:#fbbf24;--ct:#3a2600}.N{--cc:#16a34a;--ct:#fff}.E{--cc:#0ea5e9;--ct:#fff}.DS{--cc:#7c3aed;--ct:#fff}.V{--cc:#2563eb;--ct:#fff}.Z{--cc:#38bdf8;--ct:#04283a}.C{--cc:#f9a8d4;--ct:#4a0d2b}.A{--cc:#dc2626;--ct:#fff}.X{--cc:#8a8a82;--ct:#fff}.R{--cc:#000;--ct:#fff}.EX{--cc:#7f1d1d;--ct:#fecaca}.S{--cc:#0f766e;--ct:#fff}.SM{--cc:#1e3a8a;--ct:#fff}.VDS{--cc:#4338ca;--ct:#fff}.CG{--cc:#ea580c;--ct:#fff}
+.D{--cc:#e5e7eb;--ct:#111}.N{--cc:#475569;--ct:#fff}.E{--cc:#e5e7eb;--ct:#111}.DS{--cc:#0070c0;--ct:#fff}.V{--cc:#ffe600;--ct:#3a2600}.Z{--cc:#38bdf8;--ct:#04283a}.C{--cc:#f9a8d4;--ct:#4a0d2b}.A{--cc:#dc2626;--ct:#fff}.X{--cc:#8a8a82;--ct:#fff}.R{--cc:#000;--ct:#fff}.EX{--cc:#7f1d1d;--ct:#fecaca}.S{--cc:#00b050;--ct:#fff}.SM{--cc:#1e3a8a;--ct:#fff}.VDS{--cc:#4338ca;--ct:#fff}.CG{--cc:#00b050;--ct:#fff}
 td.R{box-shadow:inset 0 0 0 1px #777}td.EX{background-image:repeating-linear-gradient(135deg,rgba(0,0,0,.22) 0 4px,transparent 4px 9px)}
 td.jb{background:#e4e6ea!important;cursor:not-allowed;box-shadow:none}
 td.c.R{--cc:#b8c4d6;--ct:#334a6b;box-shadow:none}
@@ -384,14 +384,14 @@ td.out{cursor:pointer}td.out1{background:url("data:image/svg+xml,%3Csvg xmlns='h
 </head>
 <body>
 <header>
-<div class="top"><button id="pv">‹</button><div><b id="ttl"></b><div class="vb">Gangahoria v11</div></div><button id="nx">›</button></div>
+<div class="top"><button id="pv">‹</button><div><b id="ttl"></b><div class="vb">Gangahoria v12</div></div><button id="nx">›</button></div>
 <div class="pal" id="pal"></div>
 <div class="hint" id="hst"><span id="st">…</span></div><button id="thm" type="button" aria-label="Dark / light"></button><button id="gls" type="button" aria-label="Glass on / off">◇</button><div id="bkn" class="hint" style="display:none;color:#d2691e"></div>
 </header>
 <div class="w"><table id="tb"></table></div><div id="dash"></div><div id="rv" style="display:none"></div><div id="pgr" class="pgx" style="display:none"></div><div id="pgm" class="pgx" style="display:none"></div>
 <div class="bar" id="tbar"><button id="un" disabled style="opacity:.4">↶ Undo</button><button id="bk">⬇ Backup</button><button id="pd">Month PDF</button><button id="p2">Overtime PDF</button><button id="mm" style="display:none">📊 Monthly</button><button id="tem">👥 Team</button><button id="sad" style="display:none">⭐ Super admin</button><button id="fx">🗂 Create form</button><button id="nm">Names</button><button id="cb">Contacts</button><button id="rc">📒 Roll-call</button><button id="rp">📥 Shift report</button><button id="fu">📊 Follow-up</button><button id="al">🗓 Client archive</button><button id="ar">🔒 Archive</button><button id="xl">📗 Excel</button><button id="tr">📋 Track forms</button><button id="py">💰 Payroll</button><button id="hs">📲 Home Screen</button><button id="tbs">✎ Arrange icons</button><button id="tbr">↺ Original order</button><div id="tbh" style="display:none">Tap one icon, then tap another to swap them. Tap “Done” when finished.</div></div>
 <div id="er"></div><div id="sh"></div><nav id="tab"><button data-t="today"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></i>Today</button><button data-t="roster"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 10h18"/><path d="M8 14h2M14 14h2M8 17h2"/></svg></i>Roster</button><button data-t="reports"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M7 21h10a2 2 0 002-2V9l-6-6H7a2 2 0 00-2 2v14a2 2 0 002 2z"/><path d="M13 3v6h6M9 14h6M9 17h4"/></svg></i>Reports</button><button data-q="rc"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="4" width="14" height="17" rx="2.5"/><path d="M9 4V3h6v1M9 11l1.5 1.5L14 9M9 17h6"/></svg></i>Roll-call</button><button data-t="more"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="19" cy="12" r="1.6"/></svg></i>More</button></nav>
-<div id="lg"><div><b>Gangahoria v11</b><div class="dsg">Designed by Khalid Naguib</div><p>Sign in with Google to open your shift sheets.<br>تسجيل الدخول للوصول إلى البيانات</p><button id="lgb" disabled>Loading…</button><div id="lgm"></div></div></div>
+<div id="lg"><div><b>Gangahoria v12</b><div class="dsg">Designed by Khalid Naguib</div><p>Sign in with Google to open your shift sheets.<br>تسجيل الدخول للوصول إلى البيانات</p><button id="lgb" disabled>Loading…</button><div id="lgm"></div></div></div>
 <script>
 var $=function(i){return document.getElementById(i)};
 var K=[["D","نهاري"],["N","ليلي"],["DS","تطبيق"],["V","إجازة"],["Z","مرضي"],["C","عارضة"],["A","غياب"],["S","طبي"],["SM","راحه تبديل ورديه"],["VDS","راحه بدل تطبيق"],["CG","منحه عميل"]];
@@ -3187,7 +3187,7 @@ $("sh").onchange=function(e){if(e.target.id=="mmsf"){mmSgLoad(e.target.files[0])
 $("cb").onclick=function(){if(ready)listC("")};
 $("al").onclick=function(){if(ready)alOpen()};$("ar").onclick=function(){if(ready)arOpen()};$("xl").onclick=function(){if(ready)xlsRun()};$("tr").onclick=function(){if(ready)trOpen()};;$("py").onclick=function(){if(ready)pyOpen()};
 
-var CC={E:["#0ea5e9","#fff"],D:["#fbbf24","#3a2600"],N:["#16a34a","#fff"],DS:["#7c3aed","#fff"],V:["#2563eb","#fff"],Z:["#38bdf8","#04283a"],C:["#f9a8d4","#4a0d2b"],A:["#dc2626","#fff"],S:["#0f766e","#fff"],SM:["#1e3a8a","#fff"],VDS:["#4338ca","#fff"],CG:["#ea580c","#fff"],R:["#000","#fff"]};
+var CC={E:["#e5e7eb","#111"],D:["#e5e7eb","#111"],N:["#475569","#fff"],DS:["#0070c0","#fff"],V:["#ffe600","#3a2600"],Z:["#38bdf8","#04283a"],C:["#f9a8d4","#4a0d2b"],A:["#dc2626","#fff"],S:["#00b050","#fff"],SM:["#1e3a8a","#fff"],VDS:["#4338ca","#fff"],CG:["#00b050","#fff"],R:["#000","#fff"]};
 $("pd").onclick=function(){
   if(!ready)return;
   if(!DL){err("PDF export is not available here");return}
@@ -4194,11 +4194,11 @@ window.gfOpen=gfOpen;window.fzOpen=fzOpen;window.fzCan=fzCan;window.askOpen=askO
   new MutationObserver(function(){d.style.display=h.style.display=="block"?"block":"none"}).observe(h,{attributes:true,attributeFilter:["style"]})})();
 
 /* ===== v1/v2: site setup. The app starts empty; names, shifts (2 or 3), groups, job titles, status symbols and titles are set here (More > Site setup) and saved with the site's data (RO.f.cfg). Symbols default to the ASSC set. A cleared symbol hides that status from the palette. ===== */
-var SU_SYM={D:'D',N:'N',DS:'DS',E:'D',V:'X',S:'V',Z:'Z',A:'A',C:'C',SM:'SM',VDS:'X/DS',CG:'D'};/* v9: ASSC symbols only; CG (paid leave from the customer) shows as D */
+var SU_SYM={D:'D',N:'N',DS:'D',E:'D',V:'X',S:'V',Z:'Z',A:'A',C:'',SM:'',VDS:'',CG:'V'};/* v12: only the original ASSC symbols D X V Z A S; DS = blue D, CG = paid leave from the customer = green V (fully paid); C, SM, V/DS hidden *//* v9: ASSC symbols only; CG (paid leave from the customer) shows as D */
 var SU_DEF={co:'',cs:'Company',cl:'Client',c2:'Store',site:'الموقع',n3:0,s1:['نهاري','08:00'],s2:['ليلي','20:00'],s3:['',''],groups:['المديرين','المشرفين','وردية نهارية','وردية ليلية','وردية مسائية'],jobs:'مدير, مشرف, فرد, فرد سيدات, مراقب كاميرات',eq:['أجهزة لاسلكي','دراجة بخارية','مرايا عاكسة'],sym:SU_SYM,tt:{}};
 var SU_N3=['الوردية الصباحية','الوردية المسائية','الوردية الليلية'],SU_KL=null,SU_OFF={},SUD=null;
 var SU_RE=/الشركة ال[أا]فريقية\s*لل[أا]من\s*(?:و\s*)?الحراس[هة]|شركة لاندمارك للتنمية\s*و\s*التعمير|بمشروع شمال الرحاب\s*Stei8ht|شمال الرحاب\s*(?:\(\s*ستيت\s*\)|Stei8ht)?|Stei8ht|\bLMD\b|\bLMS\b|\bASSC\b|لاندمارك/g,SU_T=/الشركة ال[أا]فريقية\s*لل[أا]من\s*(?:و\s*)?الحراس[هة]|شركة لاندمارك للتنمية\s*و\s*التعمير|بمشروع شمال الرحاب\s*Stei8ht|شمال الرحاب\s*(?:\(\s*ستيت\s*\)|Stei8ht)?|Stei8ht|\bLMD\b|\bLMS\b|\bASSC\b|لاندمارك/;
-function suC(){var c=(typeof RO!=='undefined'&&RO&&RO.f&&RO.f.cfg)||{},o=Object.assign({},SU_DEF,c,{sym:Object.assign({},SU_SYM,c.sym||{}),tt:Object.assign({},c.tt||{}),eq:Array.isArray(c.eq)?c.eq:SU_DEF.eq.slice()});if(!c.v9&&o.sym.CG==='CG')o.sym.CG='D';return o}
+function suC(){var c=(typeof RO!=='undefined'&&RO&&RO.f&&RO.f.cfg)||{},o=Object.assign({},SU_DEF,c,{sym:Object.assign({},SU_SYM,c.sym||{}),tt:Object.assign({},c.tt||{}),eq:Array.isArray(c.eq)?c.eq:SU_DEF.eq.slice()});if(!c.v9&&o.sym.CG==='CG')o.sym.CG='D';if(!c.v12){o.sym.DS='D';o.sym.CG='V';o.sym.C='';o.sym.SM='';o.sym.VDS=''}return o}
 function suEqBike(){return suC().eq.some(function(q){return /دراج|موتوسيكل|موتسيكل/.test(q)})}
 function SN(){return suC().site||SU_DEF.site}
 function suMap(){var c=suC();return{'LMD':c.cl||'Client','LMS':c.c2||'Store','ASSC':c.cs||'Company','لاندمارك':c.site||'الموقع'}}
@@ -4298,7 +4298,7 @@ function suSave(){var d=suRead(),t=function(v){return String(v==null?'':v).trim(
   var hm=function(v,df){return/^\d{1,2}:\d{2}$/.test(v)?v:df},h1=suHour(hm(t(d.s1t),c0.s1[1]));
   var cfg={lg1:SUIM.lg1||'',lg2:SUIM.lg2||'',lg3:SUIM.lg3||'',clf:t(d.clf),co:t(d.co),cs:t(d.cs)||SU_DEF.cs,cl:t(d.cl)||SU_DEF.cl,c2:t(d.c2)||SU_DEF.c2,site:t(d.site)||SU_DEF.site,n3:n3?1:0,s1:[t(d.s1n)||(n3?SU_N3[0]:SU_DEF.s1[0]),suT(h1)],
     s2:[t(d.s2n)||(n3?SU_N3[1]:SU_DEF.s2[0]),n3?suT(h1+8):hm(t(d.s2t),'20:00')],s3:n3?[t(d.s3n)||SU_N3[2],suT(h1+16)]:['',''],
-    groups:[0,1,2,3,4].map(function(i){return t(d.groups[i])||SU_DEF.groups[i]}),lang:(d.lang||c0.lang||'en'),jobs:t(d.jobs)||SU_DEF.jobs,eq:(d.eq||[]).map(t).filter(Boolean),sym:Object.assign({},SU_SYM,sym),tt:tt,done:1,v9:1};
+    groups:[0,1,2,3,4].map(function(i){return t(d.groups[i])||SU_DEF.groups[i]}),lang:(d.lang||c0.lang||'en'),jobs:t(d.jobs)||SU_DEF.jobs,eq:(d.eq||[]).map(t).filter(Boolean),sym:Object.assign({},SU_SYM,sym),tt:tt,done:1,v9:1,v12:1};
   var lch=(cfg.lang||'en')!==(c0.lang||'en');SUD=null;RO.f=Object.assign({},RO.f,{cfg:cfg});saveRO();suApply();document.getElementById('sh').style.display='none';err('Saved','#2f9e5b',2000);if(lch)setTimeout(function(){location.reload()},1500)}
 window.suOpen=suOpen;window.suSave=suSave;window.suPreset=suPreset;window.suN3=suN3;
 
