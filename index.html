@@ -11,7 +11,7 @@
 <html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8">
-<title>Gangahoria v13</title>
+<title>Gangahoria v14</title>
 <script>try{var _t=localStorage.getItem("gv1_theme");if(_t==="light"||_t==="dark")document.documentElement.setAttribute("data-theme",_t)}catch(e){}try{var _g=localStorage.getItem("gv1_glass");if(_g!=="0")document.documentElement.classList.add("glass");if(_g==="2")document.documentElement.classList.add("drift")}catch(e){}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
@@ -384,14 +384,14 @@ td.out{cursor:pointer}td.out1{background:url("data:image/svg+xml,%3Csvg xmlns='h
 </head>
 <body>
 <header>
-<div class="top"><button id="pv">‹</button><div><b id="ttl"></b><div class="vb">Gangahoria v13</div></div><button id="nx">›</button></div>
+<div class="top"><button id="pv">‹</button><div><b id="ttl"></b><div class="vb">Gangahoria v14</div></div><button id="nx">›</button></div>
 <div class="pal" id="pal"></div>
 <div class="hint" id="hst"><span id="st">…</span></div><button id="thm" type="button" aria-label="Dark / light"></button><button id="gls" type="button" aria-label="Glass on / off">◇</button><div id="bkn" class="hint" style="display:none;color:#d2691e"></div>
 </header>
 <div class="w"><table id="tb"></table></div><div id="dash"></div><div id="rv" style="display:none"></div><div id="pgr" class="pgx" style="display:none"></div><div id="pgm" class="pgx" style="display:none"></div>
 <div class="bar" id="tbar"><button id="un" disabled style="opacity:.4">↶ Undo</button><button id="bk">⬇ Backup</button><button id="pd">Month PDF</button><button id="p2">Overtime PDF</button><button id="mm" style="display:none">📊 Monthly</button><button id="tem">👥 Team</button><button id="sad" style="display:none">⭐ Super admin</button><button id="fx">🗂 Create form</button><button id="nm">Names</button><button id="cb">Contacts</button><button id="rc">📒 Roll-call</button><button id="rp">📥 Shift report</button><button id="fu">📊 Follow-up</button><button id="al">🗓 Client archive</button><button id="ar">🔒 Archive</button><button id="xl">📗 Excel</button><button id="tr">📋 Track forms</button><button id="py">💰 Payroll</button><button id="hs">📲 Home Screen</button><button id="tbs">✎ Arrange icons</button><button id="tbr">↺ Original order</button><div id="tbh" style="display:none">Tap one icon, then tap another to swap them. Tap “Done” when finished.</div></div>
 <div id="er"></div><div id="sh"></div><nav id="tab"><button data-t="today"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></i>Today</button><button data-t="roster"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 10h18"/><path d="M8 14h2M14 14h2M8 17h2"/></svg></i>Roster</button><button data-t="reports"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M7 21h10a2 2 0 002-2V9l-6-6H7a2 2 0 00-2 2v14a2 2 0 002 2z"/><path d="M13 3v6h6M9 14h6M9 17h4"/></svg></i>Reports</button><button data-q="rc"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="4" width="14" height="17" rx="2.5"/><path d="M9 4V3h6v1M9 11l1.5 1.5L14 9M9 17h6"/></svg></i>Roll-call</button><button data-t="more"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="19" cy="12" r="1.6"/></svg></i>More</button></nav>
-<div id="lg"><div><b>Gangahoria v13</b><div class="dsg">Designed by Khalid Naguib</div><p>Sign in with Google to open your shift sheets.<br>تسجيل الدخول للوصول إلى البيانات</p><button id="lgb" disabled>Loading…</button><div id="lgm"></div></div></div>
+<div id="lg"><div><b>Gangahoria v14</b><div class="dsg">Designed by Khalid Naguib</div><p>Sign in with Google to open your shift sheets.<br>تسجيل الدخول للوصول إلى البيانات</p><button id="lgb" disabled>Loading…</button><div id="lgm"></div></div></div>
 <script>
 var $=function(i){return document.getElementById(i)};
 var K=[["D","نهاري"],["N","ليلي"],["DS","تطبيق"],["V","إجازة"],["Z","مرضي"],["C","عارضة"],["A","غياب"],["S","طبي"],["SM","راحه تبديل ورديه"],["VDS","راحه بدل تطبيق"],["CG","منحه عميل"]];
@@ -400,7 +400,7 @@ var OWN="";
 
 function pad(n){return n<10?"0"+n:""+n}
 function bizNow(){return new Date(Date.now()-(window.BIZH||8)*36e5)}
-var brush=null,now=bizNow(),Y=now.getFullYear(),M=now.getMonth(),cells={},ready=false,DB=null,UID=null,chain=Promise.resolve(),tk=0,CID=null,CROLE='',CNAME='',RULESBAD=false,COUSER=null;
+var brush=null,now=bizNow(),Y=now.getFullYear(),M=now.getMonth(),cells={},ready=false,DB=null,UID=null,chain=Promise.resolve(),tk=0,CID=null,CROLE='',CNAME='',CPRESET='',RULESBAD=false,COUSER=null;
 function DCOL(){return CID?'companies/'+CID+'/main':'data/users/'+UID+'/s1/main'}
 if(now.getDate()>=26){M++;if(M>11){M=0;Y++}}
 function pid(){return Y+"-"+pad(M+1)}
@@ -4309,7 +4309,7 @@ function coRid(){var a=new Uint8Array(9),o='';(window.crypto||{getRandomValues:f
 var SUPER_EMAIL='gangahoria@gmail.com';
 function coIsSup(){return coMail(COUSER)==SUPER_EMAIL}
 function coMail(u){return String((u&&u.email)||'').trim().toLowerCase()}
-function coEnter(cid,role,name){CID=cid;CROLE=role||'manager';CNAME=name||'';if(CROLE=='viewer')coViewOnly()}
+function coEnter(cid,role,name,preset){CID=cid;CROLE=role||'manager';CNAME=name||'';CPRESET=preset||'';if(CROLE=='viewer')coViewOnly()}
 var VO_T=0;function voNote(){var n=Date.now();if(n-VO_T>4000){VO_T=n;try{err('View only: changes are not saved','#d2691e',3000)}catch(e){}}}
 function coViewOnly(){if(window.__vo||!DB)return;window.__vo=1;var oc=DB.collection.bind(DB);
   DB.collection=function(p){var c=oc(p);if(/^companies\/[^\/]+\/main$/.test(String(p))){var od=c.doc.bind(c);c.doc=function(id){var d=od(id);d.set=function(){voNote();return Promise.resolve()};d.delete=function(){voNote();return Promise.resolve()};return d}}return c};
@@ -4318,13 +4318,13 @@ function coViewOnly(){if(window.__vo||!DB)return;window.__vo=1;var oc=DB.collect
 function coBad(e){var c=e&&e.code||'';if(c=='permission-denied'||/permission/i.test(String(e&&e.message||''))){RULESBAD=true;CID=null;CROLE='';return true}return false}
 function coBoot(user){
   COUSER=user;var up=DB.collection('userco').doc(user.uid),sw=null;try{sw=localStorage.getItem('gv1_cosw')}catch(e){}
-  if(coIsSup()&&sw)return DB.collection('companies').doc(sw).get().then(function(c){if(c.exists){coEnter(sw,'owner',c.data().name);coBanner();return}try{localStorage.removeItem('gv1_cosw')}catch(e){}return coBoot2(user,up)},function(){try{localStorage.removeItem('gv1_cosw')}catch(e){}return coBoot2(user,up)});
+  if(coIsSup()&&sw)return DB.collection('companies').doc(sw).get().then(function(c){if(c.exists){coEnter(sw,'owner',c.data().name,c.data().preset);coBanner();return}try{localStorage.removeItem('gv1_cosw')}catch(e){}return coBoot2(user,up)},function(){try{localStorage.removeItem('gv1_cosw')}catch(e){}return coBoot2(user,up)});
   return coBoot2(user,up)}
 function coBoot2(user,up){
   return up.get().then(function(q){
     if(q.exists&&q.data().cid){var cid=q.data().cid;
       return DB.collection('companies').doc(cid).get().then(function(c){if(!c.exists){return coJoinOrNew(user)}
-        return DB.collection('companies/'+cid+'/members').doc(user.uid).get().then(function(m){coEnter(cid,m.exists?m.data().role:'manager',c.data().name)})})}
+        return DB.collection('companies/'+cid+'/members').doc(user.uid).get().then(function(m){coEnter(cid,m.exists?m.data().role:'manager',c.data().name,c.data().preset)})})}
     return coJoinOrNew(user)
   }).catch(function(e){if(!coBad(e)){RULESBAD=false;console.log('company layer',e)}
     if(RULESBAD)setTimeout(function(){err('Teams need the updated security rules - open More → Team','#d2691e',6000)},2500)})}
@@ -4337,7 +4337,7 @@ function coJoinOrNew(user){
         return DB.collection('userco').doc(user.uid).set({cid:cid})}).then(function(){
         return DB.collection('invites').doc(em).delete().catch(function(){})}).then(function(){
         try{DB.collection('companies/'+cid+'/invites').doc(em).delete().catch(function(){})}catch(e){}
-        return DB.collection('companies').doc(cid).get()}).then(function(c){coEnter(cid,iv.role||'manager',c.exists?c.data().name:'')})}
+        return DB.collection('companies').doc(cid).get()}).then(function(c){coEnter(cid,iv.role||'manager',c.exists?c.data().name:'',c.exists?c.data().preset:'')})}
     return coAskNew(user)})}
 function coAskNew(user){
   if(!coIsSup()){return new Promise(function(){sheet('<b>No access yet</b><div class="lb" style="font-size:13px;margin:8px 0">This Google account ('+esc(coMail(user))+') has not been added to any company. Ask your administrator to invite this email, then sign in again.</div><div class="bar"><button onclick="try{firebase.auth().signOut().then(function(){location.reload()})}catch(e){location.reload()}">Sign out</button></div>')})}
@@ -4376,23 +4376,26 @@ function coBanner(){if(document.getElementById('cosw'))return;var d=document.cre
 function supBack(){try{localStorage.removeItem('gv1_cosw')}catch(e){}location.reload()}
 function supGo(id){try{localStorage.setItem('gv1_cosw',id)}catch(e){}location.reload()}
 function supOpen(){if(!coIsSup()){return}
-  sheet('<b>⭐ Super admin</b><div class="lb" style="font-size:12px;margin:6px 0">All companies. Open one to see and fix its data. Each admin you invite can run only their own company.</div><div id="su_l"><div class="lb">Loading…</div></div><div class="lb" style="font-size:12px;margin-top:8px"><b>New company</b></div><input id="su_nm" placeholder="Company name" dir="auto" style="width:100%;padding:10px;margin:4px 0;border:1px solid var(--bd);border-radius:10px;background:var(--bg);color:var(--tx);font-size:15px;box-sizing:border-box"><input id="su_em" type="email" dir="ltr" placeholder="Admin Google email" style="width:100%;padding:10px;margin:4px 0;border:1px solid var(--bd);border-radius:10px;background:var(--bg);color:var(--tx);font-size:15px;box-sizing:border-box"><div class="bar"><button onclick="supNew()">Create company</button><button data-a="x">Close</button></div><div class="lb" style="font-size:11px">To add an admin to an existing company, type the email above, leave the name empty and tap Invite on that company.</div>');
+  sheet('<b>⭐ Super admin</b><div class="lb" style="font-size:12px;margin:6px 0">All companies. Open one to see and fix its data. Each admin you invite can run only their own company.</div><div id="su_l"><div class="lb">Loading…</div></div><div class="lb" style="font-size:12px;margin-top:8px"><b>New company</b></div><input id="su_nm" placeholder="Company name" dir="auto" style="width:100%;padding:10px;margin:4px 0;border:1px solid var(--bd);border-radius:10px;background:var(--bg);color:var(--tx);font-size:15px;box-sizing:border-box"><input id="su_em" type="email" dir="ltr" placeholder="Admin Google email" style="width:100%;padding:10px;margin:4px 0;border:1px solid var(--bd);border-radius:10px;background:var(--bg);color:var(--tx);font-size:15px;box-sizing:border-box"><select id="su_ps" style="width:100%;padding:10px;margin:4px 0;border:1px solid var(--bd);border-radius:10px;background:var(--bg);color:var(--tx);font-size:15px"><option value="assc">ASSC standard: 2 shifts, ASSC symbols, ready to use</option><option value="custom">Custom: the admin sets everything up</option></select><div class="bar"><button onclick="supNew()">Create company</button><button data-a="x">Close</button></div><div class="lb" style="font-size:11px">To add an admin to an existing company, type the email above, leave the name empty and tap Invite on that company.</div>');
   supList()}
 function supList(){var el=document.getElementById('su_l');if(!el)return;
-  DB.collection('companies').get().then(function(qs){var cs=[];qs.forEach(function(d){cs.push({id:d.id,n:d.data().name||d.id})});
+  DB.collection('companies').get().then(function(qs){var cs=[];qs.forEach(function(d){cs.push({id:d.id,n:d.data().name||d.id,p:d.data().preset})});
     return Promise.all(cs.map(function(c){return Promise.all([DB.collection('companies/'+c.id+'/members').get(),DB.collection('companies/'+c.id+'/invites').get()]).then(function(r){c.m=[];r[0].forEach(function(d){c.m.push(d.data())});c.i=[];r[1].forEach(function(d){c.i.push(d.id+' ('+(d.data().role||'')+')')});return c})}))}).then(function(cs){
     el.innerHTML=cs.map(function(c){var ad=c.m.filter(function(x){return x.role=='owner'}).map(function(x){return esc(x.email||x.name)}).join(', ')||'—';
-      return'<div class="rr" style="align-items:flex-start;gap:6px"><span style="flex:1"><b>'+esc(c.n)+'</b><span class="lb" style="display:block;font-size:12px">Admin: '+ad+(c.i.length?'<br>Invited: '+esc(c.i.join(', ')):'')+' · '+c.m.length+' people</span></span><span><button onclick="supGo(\''+c.id+'\')">Open</button> <button onclick="supInv(\''+c.id+'\')">Invite</button></span></div>'}).join('')||'<div class="lb">No companies yet</div>'},function(e){el.innerHTML='<div class="lb">Could not load: '+esc(e&&e.code||e)+'</div>'})}
+      return'<div class="rr" style="align-items:flex-start;gap:6px"><span style="flex:1"><b>'+esc(c.n)+'</b><span class="lb" style="display:block;font-size:12px">Admin: '+ad+' · '+(c.p=='custom'?'custom':'ASSC standard')+(c.i.length?'<br>Invited: '+esc(c.i.join(', ')):'')+' · '+c.m.length+' people</span></span><span><button onclick="supGo(\''+c.id+'\')">Open</button> <button onclick="supInv(\''+c.id+'\')">Invite</button></span></div>'}).join('')||'<div class="lb">No companies yet</div>'},function(e){el.innerHTML='<div class="lb">Could not load: '+esc(e&&e.code||e)+'</div>'})}
 function supMail(){var e=String((document.getElementById('su_em')||{}).value||'').trim().toLowerCase();return/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(e)?e:''}
 function supInvite(cid,cname,e){var o={cid:cid,role:'owner',by:UID,at:Date.now()};return DB.collection('invites').doc(e).set(Object.assign({cname:cname},o)).then(function(){return DB.collection('companies/'+cid+'/invites').doc(e).set(o)})}
 function supInv(cid){var e=supMail();if(!e){err('Type the admin email first');return}supInvite(cid,'',e).then(function(){err('Admin invite saved for '+e,'#2f9e5b',3000);supList()},function(x){err('Could not invite: '+(x&&x.code||x))})}
 function supNew(){var nm=String((document.getElementById('su_nm')||{}).value||'').trim(),e=supMail();if(!nm){err('Type the company name');return}if(!e){err('Type the admin email');return}
-  var cid=coRid();DB.collection('companies').doc(cid).set({name:nm,owner:UID,created:Date.now(),by:'super'}).then(function(){return supInvite(cid,nm,e)}).then(function(){document.getElementById('su_nm').value='';document.getElementById('su_em').value='';err('Company created. '+e+' becomes its admin when they sign in.','#2f9e5b',4000);supList()},function(x){err('Could not create: '+(x&&x.code||x))})}
+  var cid=coRid();DB.collection('companies').doc(cid).set({name:nm,owner:UID,created:Date.now(),by:'super',preset:(document.getElementById('su_ps')||{}).value=='custom'?'custom':'assc'}).then(function(){return supInvite(cid,nm,e)}).then(function(){document.getElementById('su_nm').value='';document.getElementById('su_em').value='';err('Company created. '+e+' becomes its admin when they sign in.','#2f9e5b',4000);supList()},function(x){err('Could not create: '+(x&&x.code||x))})}
 window.supOpen=supOpen;window.supGo=supGo;window.supInv=supInv;window.supNew=supNew;window.supBack=supBack;
 (function(){var b=document.getElementById('sad');if(b)b.onclick=supOpen})();
 (function(){var b=document.getElementById('tem');if(b)b.onclick=teamOpen})();
 
-var SUB=0;function suBoot(){suApply();if(!(RO&&RO.f&&RO.f.cfg&&RO.f.cfg.done)&&!SUB){SUB=1;setTimeout(function(){suOpen(1)},900)}}window.suBoot=suBoot;
+var SUB=0;function suBoot(){suApply();if(!(RO&&RO.f&&RO.f.cfg&&RO.f.cfg.done)&&!SUB){SUB=1;if(CROLE=='viewer')return;
+  if(CPRESET=='assc'){/* v14: ASSC standard company: 2 shifts, ASSC symbols, no setup screen to get stuck on */
+    RO.f=Object.assign({},RO.f,{cfg:Object.assign({},SU_DEF,{co:CNAME,lg1:'',lg2:'',lg3:'',clf:'',s3:['',''],lang:'en',sym:Object.assign({},SU_SYM),tt:{},eq:SU_DEF.eq.slice(),done:1,v9:1,v12:1})});saveRO();suApply();return}
+  setTimeout(function(){suOpen(1)},900)}}window.suBoot=suBoot;
 </script>
 
 </body>
